@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>MIDAS Precision | CNC Machining & Mill-Turn Parts Manufacturer in China — ±0.01mm, Quote in 12h</title>
+<meta name="description" content="17 years of precision CNC machining. 100+ CNC mill-turn, turning, stamping & grinding machines. ±0.01 mm tolerance for aerospace, railway, medical, oil & gas OEMs. Free DFM review & quote within 12 hours.">
+<meta property="og:title" content="MIDAS Precision — The Midas Touch in Precision Machining">
+<meta property="og:description" content="Mill-turn, CNC turning & stamping. ±0.01 mm. 100+ machines. Free DFM & quote in 12 hours.">
+<meta property="og:image" content="assets/hero.jpg">
+<meta name="theme-color" content="#0a0a0b">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Noto+Serif+SC:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"Huizhou Midas Industrial Co., Ltd.","alternateName":"MIDAS Precision","url":"https://www.example.com","logo":"https://www.example.com/assets/logo.png","address":{"@type":"PostalAddress","addressLocality":"Huizhou","addressRegion":"Guangdong","addressCountry":"CN"},"description":"Precision CNC machining manufacturer: mill-turn, CNC turning, stamping and grinding, ±0.01 mm."}
+</script>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+
+<!-- SVG icon sprite -->
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="i-upload" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4m0 0l-4 4m4-4l4 4"/><path d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6l6 6-6 6"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 018 0v3"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></symbol>
+  <symbol id="i-gear" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 00.3 1.8l.1.1a2 2 0 11-2.8 2.8l-.1-.1a1.7 1.7 0 00-1.8-.3 1.7 1.7 0 00-1 1.5V21a2 2 0 11-4 0v-.1a1.7 1.7 0 00-1.1-1.5 1.7 1.7 0 00-1.8.3l-.1.1a2 2 0 11-2.8-2.8l.1-.1a1.7 1.7 0 00.3-1.8 1.7 1.7 0 00-1.5-1H3a2 2 0 110-4h.1a1.7 1.7 0 001.5-1.1 1.7 1.7 0 00-.3-1.8l-.1-.1a2 2 0 112.8-2.8l.1.1a1.7 1.7 0 001.8.3H9a1.7 1.7 0 001-1.5V3a2 2 0 114 0v.1a1.7 1.7 0 001 1.5 1.7 1.7 0 001.8-.3l.1-.1a2 2 0 112.8 2.8l-.1.1a1.7 1.7 0 00-.3 1.8V9a1.7 1.7 0 001.5 1H21a2 2 0 110 4h-.1a1.7 1.7 0 00-1.5 1z"/></symbol>
+  <symbol id="i-shaft" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="10" width="20" height="4" rx="1"/><path d="M7 8v8M12 7v10M17 8v8"/></symbol>
+  <symbol id="i-disc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><circle cx="12" cy="5.5" r=".8"/><circle cx="12" cy="18.5" r=".8"/><circle cx="5.5" cy="12" r=".8"/><circle cx="18.5" cy="12" r=".8"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 3h6v4H9zM10 7h4v14h-4z"/><path d="M10 11h4M10 15h4"/></symbol>
+  <symbol id="i-thread" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 3h8v18H8z"/><path d="M8 6l8 2M8 10l8 2M8 14l8 2M8 18l8 2"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></symbol>
+  <symbol id="i-plane" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15l-8-4V5a1.5 1.5 0 00-3 0v6l-8 4v2l8-2v4l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-4l8 2v-2z"/></symbol>
+  <symbol id="i-train" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14M9 21l-2-4M15 21l2-4"/><circle cx="9" cy="14" r=".8"/><circle cx="15" cy="14" r=".8"/></symbol>
+  <symbol id="i-med" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8M8 12h8"/></symbol>
+  <symbol id="i-oil" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3s6 7 6 11a6 6 0 01-12 0c0-4 6-11 6-11z"/></symbol>
+  <symbol id="i-chip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></symbol>
+  <symbol id="i-target" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+  <symbol id="i-pinmap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s7-6 7-12a7 7 0 10-14 0c0 6 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2z"/></symbol>
+</svg>
+
+<!-- ============ HOOK #1: Offer bar ============ -->
+<div class="topbar" data-i18n="topbar">
+  <span class="pulse"></span><b>Free DFM review</b> + quote within <b>12 hours</b> on every RFQ · New projects this month qualify for <b>free first-article samples</b>
+  <a href="#quote" data-track="topbar_cta">Claim now →</a>
+</div>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="#" class="logo"><span class="logo-mark">M</span><span>MIDAS<small data-i18n="logo_sub">PRECISION · SINCE 17 YRS</small></span></a>
+    <nav class="nav-links">
+      <a href="#capabilities" data-i18n="nav_cap">Capabilities</a>
+      <a href="#matcher" data-i18n="nav_matcher">Part Matcher</a>
+      <a href="#industries" data-i18n="nav_ind">Industries</a>
+      <a href="#quality" data-i18n="nav_qc">Quality</a>
+      <a href="#faq" data-i18n="nav_faq">FAQ</a>
+    </nav>
+    <div class="nav-cta">
+      <button class="lang-switch" type="button" aria-label="Switch language"><span data-set-lang="zh">中</span><span data-set-lang="en">EN</span></button>
+      <a href="#guide" class="btn btn-ghost" data-track="nav_guide" data-i18n="nav_guide">Free Guide</a>
+      <a href="#quote" class="btn btn-gold" data-track="nav_quote" data-i18n="nav_quote">Get a Quote</a>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero-bg"><div class="img" style="background-image:url(assets/hero.jpg)"></div><div class="hero-grid-lines"></div></div>
+  <div class="container hero-single">
+    <div class="hero-copy">
+      <span class="eyebrow reveal" data-i18n="hero_eyebrow">Precision CNC Machining · Huizhou, China</span>
+      <h1 class="reveal d1" data-i18n="hero_h1">The Midas Touch<br>in <span class="serif gold">Precision.</span></h1>
+      <p class="hero-sub reveal d2" data-i18n="hero_sub">Mill-turn, CNC turning, stamping & grinding for aerospace, railway, medical and energy OEMs. <strong>±0.01 mm tolerance. 100+ machines. Quote in 12 hours.</strong></p>
+      <div class="hero-ctas reveal d3">
+        <a href="#quote" class="btn btn-gold" data-track="hero_quote" data-i18n="hero_cta1">Upload Drawing — Free Quote <svg class="arrow"><use href="#i-arrow"/></svg></a>
+        <a href="#matcher" class="btn btn-ghost" data-track="hero_matcher" data-i18n="hero_cta2">Can you make my part? →</a>
+      </div>
+      <div class="hero-trust reveal d4">
+        <span data-i18n="hero_t1"><svg><use href="#i-lock"/></svg>NDA-protected drawings</span>
+        <span data-i18n="hero_t2"><svg><use href="#i-shield"/></svg>6-step quality control</span>
+        <span data-i18n="hero_t3"><svg><use href="#i-clock"/></svg>17 years in precision parts</span>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-hint" data-i18n="scroll_hint">Scroll<i></i></div>
+</section>
+
+<!-- ============ HOOK #2: Instant RFQ bar ============ -->
+<div class="container rfq-wrap reveal">
+  <form class="rfq-bar js-lead" data-form="hero_rfq" novalidate>
+    <label class="dropzone">
+      <svg><use href="#i-upload"/></svg>
+      <span><b data-i18n="rfq_drop_b">Drop your CAD / PDF drawing</b><small class="hint" data-i18n="rfq_drop_s">STEP, IGES, DWG, PDF · up to 50MB</small><span class="file-name"></span></span>
+      <input type="file" name="drawing" accept=".step,.stp,.igs,.iges,.dwg,.dxf,.pdf,.x_t,.sldprt,.zip">
+    </label>
+    <input class="input" type="email" name="email" placeholder="Work email *" data-i18n-ph="ph_email" required>
+    <input class="input" type="text" name="qty" placeholder="Quantity (e.g. 500 pcs)" data-i18n-ph="ph_qty">
+    <button class="btn btn-gold" type="submit" data-i18n="rfq_btn">Get Free Quote <svg class="arrow"><use href="#i-arrow"/></svg></button>
+    <div class="form-success"><div class="tick"><svg width="22" height="22"><use href="#i-check"/></svg></div><div><h4 data-i18n="rfq_ok_h">Received — an engineer is on it.</h4><p data-i18n="rfq_ok_p">Your DFM review & quote will arrive within 12 hours.</p></div></div>
+  </form>
+  <div class="rfq-meta">
+    <span data-i18n="rfq_m1"><svg><use href="#i-lock"/></svg>Your files are confidential. NDA on request.</span>
+    <span data-i18n="rfq_m2"><svg><use href="#i-check"/></svg>No minimum order for prototypes</span>
+    <span data-i18n="rfq_m3"><svg><use href="#i-clock"/></svg>Real engineer reply — not a bot</span>
+  </div>
+</div>
+
+<!-- ============ STATS ============ -->
+<section class="stats" style="margin-top:90px">
+  <div class="container stats-grid">
+    <div class="stat reveal"><div class="num"><span data-count="17">0</span><sup data-i18n="stat_1_unit">yrs</sup></div><div class="lbl" data-i18n="stat_1_lbl">Precision machining experience</div></div>
+    <div class="stat reveal d1"><div class="num"><span data-count="100">0</span><sup>+</sup></div><div class="lbl" data-i18n="stat_2_lbl">CNC & press machines in-house</div></div>
+    <div class="stat reveal d2"><div class="num">±0.<span data-count="01" data-pad="2">00</span><sup>mm</sup></div><div class="lbl" data-i18n="stat_3_lbl">Standard precision tolerance</div></div>
+    <div class="stat reveal d3"><div class="num"><span data-count="4000" data-sep="1">0</span><sup>m²</sup></div><div class="lbl" data-i18n="stat_4_lbl">Manufacturing floor</div></div>
+    <div class="stat reveal d4"><div class="num"><span data-count="67">0</span><sup data-i18n="stat_5_unit">pros</sup></div><div class="lbl" data-i18n="stat_5_lbl">Engineers, QC & skilled operators</div></div>
+  </div>
+</section>
+
+<div class="marquee">
+  <div class="marquee-track">
+    <span data-i18n="marq_1">Aerospace</span><span data-i18n="marq_2">Railway</span><span data-i18n="marq_3">Defense</span><span data-i18n="marq_4">Medical Devices</span><span data-i18n="marq_5">Oil &amp; Gas</span><span data-i18n="marq_6">Mining</span><span data-i18n="marq_7">Electronics</span><span data-i18n="marq_8">Industrial Machinery</span>
+    <span data-i18n="marq_1">Aerospace</span><span data-i18n="marq_2">Railway</span><span data-i18n="marq_3">Defense</span><span data-i18n="marq_4">Medical Devices</span><span data-i18n="marq_5">Oil &amp; Gas</span><span data-i18n="marq_6">Mining</span><span data-i18n="marq_7">Electronics</span><span data-i18n="marq_8">Industrial Machinery</span>
+  </div>
+</div>
+
+<!-- ============ CAPABILITIES (bento) ============ -->
+<section class="section" id="capabilities">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-i18n="cap_eyebrow">Capabilities</span>
+      <h2 data-i18n="cap_h2">One factory. <span class="serif gold">Every</span> process your part needs.</h2>
+      <p data-i18n="cap_p">From complex mill-turn components to high-volume turned pins and deep-drawn stampings — machined, inspected and packed under one roof. No middlemen, no outsourcing surprises.</p>
+    </div>
+    <div class="bento">
+      <article class="card c-7 r-2 has-media reveal">
+        <div class="card-media" style="background-image:url(assets/millturn.jpg)"></div><div class="shade"></div><div class="spot"></div>
+        <span class="tag" data-i18n="cap1_tag">Flagship · 20 machines</span>
+        <h3 data-i18n="cap1_h3">Live-tool turret mill-turn</h3>
+        <p data-i18n="cap1_p">Complex turned-milled parts — cross holes, flats, slots, off-axis features — finished in one setup for tighter concentricity and lower cost.</p>
+        <ul class="spec-list">
+          <li><span data-i18n="cap1_k1">Tolerance</span><span>±0.01 mm</span></li>
+          <li><span data-i18n="cap1_k2">Best for</span><span data-i18n="cap1_v2">Valve bodies · fittings · connectors</span></li>
+        </ul>
+      </article>
+      <article class="card c-5 flex-col reveal d1"><div class="spot"></div>
+        <span class="tag" data-i18n="cap2_tag">Gang-tool lathes · 53 machines</span>
+        <h3 data-i18n="cap2_h3">High-volume precision turning</h3>
+        <p data-i18n="cap2_p">25 gang-tool turn-mill + 28 gang-tool lathes for pins, bushings, sleeves and shafts at scale.</p>
+        <div class="big" data-i18n="cap2_big">53<small>machines · ±0.01 mm</small></div>
+      </article>
+      <article class="card c-5 flex-col reveal d2"><div class="spot"></div>
+        <span class="tag" data-i18n="cap3_tag">Long & large parts</span>
+        <h3 data-i18n="cap3_h3">Long-shaft & heavy turning</h3>
+        <ul class="spec-list">
+          <li><span data-i18n="cap3_k1">500L turret tailstock ×4</span><span>±0.02 mm</span></li>
+          <li><span data-i18n="cap3_k2">Dual-channel CNC ×2</span><span>±0.02 mm</span></li>
+          <li><span data-i18n="cap3_k3">6150 flat-bed lathe ×4</span><span>±0.03 mm</span></li>
+        </ul>
+      </article>
+      <article class="card c-4 flex-col reveal"><div class="spot"></div>
+        <span class="tag" data-i18n="cap4_tag">Disc & flange · 5 machines</span>
+        <h3 data-i18n="cap4_h3">Turret lathes</h3>
+        <p data-i18n="cap4_p">Efficient, stable production of discs, flanges and rings.</p>
+        <div class="big">±0.01<small>mm</small></div>
+      </article>
+      <article class="card c-4 flex-col reveal d1"><div class="spot"></div>
+        <span class="tag" data-i18n="cap5_tag">Forming</span>
+        <h3 data-i18n="cap5_h3">Stamping & deep drawing</h3>
+        <ul class="spec-list">
+          <li><span data-i18n="cap5_k1">125T pneumatic press</span><span>×3</span></li>
+          <li><span data-i18n="cap5_k2">250T / 500T hydraulic</span><span>×2</span></li>
+          <li><span data-i18n="cap5_k3">Hydraulic thread rolling</span><span>×4</span></li>
+        </ul>
+      </article>
+      <article class="card c-4 flex-col reveal d2"><div class="spot"></div>
+        <span class="tag" data-i18n="cap6_tag">Finishing</span>
+        <h3 data-i18n="cap6_h3">Double-disc surface grinding</h3>
+        <p data-i18n="cap6_p">High flatness, parallelism and mirror-grade surface finish for sealing faces and washers.</p>
+        <div class="big" data-i18n="cap6_big">×2<small>double-disc grinders</small></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INTERACTIVE: Part matcher ============ -->
+<section class="section" id="matcher" style="padding-top:0">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-i18n="mat_eyebrow">Part Matcher</span>
+      <h2 data-i18n="mat_h2">Can you make <span class="serif gold">my</span> part?</h2>
+      <p data-i18n="mat_p">Pick the shape closest to your part. See which line will run it, the tolerance we hold and how many machines are ready.</p>
+    </div>
+    <div class="matcher reveal" id="matcherBox">
+      <div class="m-tabs" role="tablist"></div>
+      <div class="m-panel"><div class="ring"></div><div class="m-content"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INDUSTRIES ============ -->
+<section class="section" id="industries" style="padding-top:0">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-i18n="ind_eyebrow">Industries</span>
+      <h2 data-i18n="ind_h2">Trusted where <span class="serif gold">failure</span> isn't an option.</h2>
+      <p data-i18n="ind_p">Our senior technicians bring military-grade quality experience to every industry we serve.</p>
+    </div>
+    <div class="ind-grid reveal">
+      <div class="ind"><span class="n">01</span><svg><use href="#i-plane"/></svg><h4 data-i18n="ind1_h">Aerospace</h4><p data-i18n="ind1_p">Precision fittings, bushings & fasteners</p></div>
+      <div class="ind"><span class="n">02</span><svg><use href="#i-shield"/></svg><h4 data-i18n="ind2_h">Defense</h4><p data-i18n="ind2_p">Mil-spec turned & milled components</p></div>
+      <div class="ind"><span class="n">03</span><svg><use href="#i-train"/></svg><h4 data-i18n="ind3_h">Railway</h4><p data-i18n="ind3_p">Shafts, pins, couplings & brackets</p></div>
+      <div class="ind"><span class="n">04</span><svg><use href="#i-med"/></svg><h4 data-i18n="ind4_h">Medical</h4><p data-i18n="ind4_p">Device housings, connectors & pins</p></div>
+      <div class="ind"><span class="n">05</span><svg><use href="#i-oil"/></svg><h4 data-i18n="ind5_h">Oil, Gas & Mining</h4><p data-i18n="ind5_p">Valve parts, threaded connectors, long shafts</p></div>
+      <div class="ind"><span class="n">06</span><svg><use href="#i-chip"/></svg><h4 data-i18n="ind6_h">Electronics</h4><p data-i18n="ind6_p">Micro pins, standoffs, terminals</p></div>
+      <div class="ind"><span class="n">07</span><svg><use href="#i-gear"/></svg><h4 data-i18n="ind7_h">Machinery</h4><p data-i18n="ind7_p">Precision mechanical components</p></div>
+      <a href="#quote" class="ind cta-cell" data-track="industries_cta"><span class="n">→</span><h4 data-i18n="ind8_h">Your industry next?</h4><p data-i18n="ind8_p">Send a drawing — get a DFM report free.</p></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ QUALITY ============ -->
+<section class="section" id="quality" style="padding-top:0">
+  <div class="container quality">
+    <div class="quality-media reveal" style="background-image:url(assets/inspection.jpg)">
+      <div class="shade"></div>
+      <div class="overlay"><div class="v gold" data-i18n="qc_ov_v">Every part.</div><p data-i18n="qc_ov_p">Key dimensions measured on every piece. Full-dimension patrol checks every 30 minutes.</p></div>
+    </div>
+    <div>
+      <div class="section-head reveal" style="margin-bottom:30px">
+        <span class="eyebrow" data-i18n="qc_eyebrow">Quality System</span>
+        <h2 data-i18n="qc_h2">Six gates between your drawing and your <span class="serif gold">dock.</span></h2>
+      </div>
+      <ol class="steps">
+        <li class="reveal"><div><h4 data-i18n="qc1_h">Incoming material verification</h4><p data-i18n="qc1_p">Every batch measured and checked for grade and quantity. Third-party material certificates for critical alloys.</p><span class="hl" data-i18n="qc1_hl">Material cert on request</span></div></li>
+        <li class="reveal"><div><h4 data-i18n="qc2_h">Engineered setup & first-article</h4><p data-i18n="qc2_p">Our technical team defines process & tooling; setup technicians optimize; QC must approve the first article before any run.</p><span class="hl" data-i18n="qc2_hl">FAI before production</span></div></li>
+        <li class="reveal"><div><h4 data-i18n="qc3_h">Supervised production start</h4><p data-i18n="qc3_p">A technician supervises operators for the first hour. Key dimensions are measured on every single piece.</p><span class="hl" data-i18n="qc3_hl">100% key-dimension check</span></div></li>
+        <li class="reveal"><div><h4 data-i18n="qc4_h">30-minute patrol inspection</h4><p data-i18n="qc4_p">Inspectors check all dimensions every half hour. Any deviation → the whole day's output is quarantined and 100% inspected.</p><span class="hl" data-i18n="qc4_hl">Zero-escape policy</span></div></li>
+        <li class="reveal"><div><h4 data-i18n="qc5_h">Final 100% inspection</h4><p data-i18n="qc5_p">High-requirement parts go to the QC lab for full dimensional & cosmetic inspection.</p><span class="hl" data-i18n="qc5_hl">Inspection report included</span></div></li>
+        <li class="reveal"><div><h4 data-i18n="qc6_h">Anti-rust & protective packing</h4><p data-i18n="qc6_p">Rust-proofing, anti-oxidation and part-specific packaging, with quantity and carton checks before shipping.</p><span class="hl" data-i18n="qc6_hl">Arrives as it left</span></div></li>
+      </ol>
+      <div class="instruments reveal">
+        <span class="chip" data-i18n="inst_1">2.5D vision measuring</span><span class="chip" data-i18n="inst_2">Profile projector</span><span class="chip" data-i18n="inst_3">Custom air gauges</span><span class="chip" data-i18n="inst_4">Hardness tester</span><span class="chip" data-i18n="inst_5">Surface roughness tester</span><span class="chip" data-i18n="inst_6">Micrometers & height gauges</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ COMPARE ============ -->
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow" data-i18n="cmp_eyebrow">Why MIDAS</span>
+      <h2 data-i18n="cmp_h2">Factory-direct. <span class="serif gold">Not</span> a middleman.</h2>
+      <p data-i18n="cmp_p">Most "suppliers" you find online are trading companies or marketplaces. Here's the difference.</p>
+    </div>
+    <div class="compare reveal">
+      <table>
+        <thead><tr><th></th><th class="us" data-i18n="cmp_h_us">MIDAS Precision</th><th data-i18n="cmp_h_t">Trading company</th><th data-i18n="cmp_h_m">Online marketplace</th></tr></thead>
+        <tbody>
+          <tr><td data-i18n="cmp_r1_k">Who machines your part</td><td class="us y" data-i18n="cmp_r1_u">Our own 100+ machines</td><td class="n" data-i18n="cmp_r1_t">Unknown subcontractor</td><td class="n" data-i18n="cmp_r1_m">Random network shop</td></tr>
+          <tr><td data-i18n="cmp_r2_k">Talk directly to the engineer</td><td class="us y" data-i18n="cmp_r2_u">✓ Yes</td><td class="n" data-i18n="cmp_r2_t">✕ Via sales</td><td class="n" data-i18n="cmp_r2_m">✕ Ticket system</td></tr>
+          <tr><td data-i18n="cmp_r3_k">Free DFM review</td><td class="us y" data-i18n="cmp_r3_u">✓ Every RFQ</td><td class="n" data-i18n="cmp_r3_t">Rarely</td><td class="n" data-i18n="cmp_r3_m">Automated only</td></tr>
+          <tr><td data-i18n="cmp_r4_k">In-process inspection</td><td class="us y" data-i18n="cmp_r4_u">Every piece + 30-min patrol</td><td class="n" data-i18n="cmp_r4_t">Final sampling</td><td class="n" data-i18n="cmp_r4_m">Varies by shop</td></tr>
+          <tr><td data-i18n="cmp_r5_k">Price</td><td class="us y" data-i18n="cmp_r5_u">Factory-direct</td><td class="n" data-i18n="cmp_r5_t">+15–30% margin</td><td class="n" data-i18n="cmp_r5_m">Platform fees</td></tr>
+          <tr><td data-i18n="cmp_r6_k">Consistency on re-orders</td><td class="us y" data-i18n="cmp_r6_u">Same machines, same team</td><td class="n" data-i18n="cmp_r6_t">May change factory</td><td class="n" data-i18n="cmp_r6_m">May change shop</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-i18n="how_eyebrow">How it works</span>
+      <h2 data-i18n="how_h2">From drawing to delivery in <span class="serif gold">four</span> steps.</h2>
+    </div>
+    <div class="how">
+      <div class="how-step reveal"><span class="time" data-i18n="how1_t">2 min</span><div class="k">01</div><h4 data-i18n="how1_h">Upload your drawing</h4><p data-i18n="how1_p">STEP, IGES, DWG or PDF. Tell us material, quantity and finish.</p></div>
+      <div class="how-step reveal d1"><span class="time" data-i18n="how2_t">≤ 12 h</span><div class="k">02</div><h4 data-i18n="how2_h">DFM review & quote</h4><p data-i18n="how2_p">An engineer reviews manufacturability and sends cost-saving suggestions with your quote.</p></div>
+      <div class="how-step reveal d2"><span class="time" data-i18n="how3_t">Fast</span><div class="k">03</div><h4 data-i18n="how3_h">First-article approval</h4><p data-i18n="how3_p">We machine samples with an inspection report. You approve before mass production.</p></div>
+      <div class="how-step reveal d3"><span class="time" data-i18n="how4_t">On time</span><div class="k">04</div><h4 data-i18n="how4_h">Production & shipping</h4><p data-i18n="how4_p">Inspected, rust-proofed and packed. Shipped by air, sea or express to your door.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOOK #3: Lead magnet ============ -->
+<section class="section" id="guide" style="padding-top:0">
+  <div class="container">
+    <div class="magnet reveal">
+      <div>
+        <span class="eyebrow" data-i18n="mag_eyebrow">Free download</span>
+        <h2 data-i18n="mag_h2">Cut your CNC part cost by up to <span class="serif gold">30%</span> — before you order.</h2>
+        <p data-i18n="mag_p">The engineer's guide our team uses to help buyers redesign parts for lower cost and faster lead times.</p>
+        <ul>
+          <li data-i18n="mag_l1">Tolerance traps that silently double your price</li>
+          <li data-i18n="mag_l2">When to choose turning vs. mill-turn vs. stamping</li>
+          <li data-i18n="mag_l3">Material & finish choices that save the most</li>
+          <li data-i18n="mag_l4">RFQ checklist to get accurate quotes the first time</li>
+        </ul>
+        <form class="magnet-form js-lead" data-form="guide_download" novalidate>
+          <div class="form-body" style="display:flex;gap:10px;width:100%;flex-wrap:wrap">
+            <input class="input" style="flex:1;min-width:220px" type="email" name="email" placeholder="Your work email" data-i18n-ph="ph_work_email" required>
+            <button class="btn btn-gold" type="submit" data-i18n="mag_btn">Send me the guide</button>
+          </div>
+          <div class="form-success" style="padding:10px 0;text-align:left"><h4 data-i18n="mag_ok_h">Check your inbox ✦</h4><p data-i18n="mag_ok_p">The guide is on its way. Got a drawing? <a href="#quote" style="color:var(--gold-2)">Get a free DFM review →</a></p></div>
+        </form>
+      </div>
+      <div class="book"><span class="bt" data-i18n="book_t">MIDAS · ENGINEERING GUIDE</span><h5 data-i18n="book_h">Design for Machining: 21 Ways to Cut Cost</h5><span class="bb" data-i18n="book_b">FREE PDF · 24 PAGES</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROMISE ============ -->
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow" data-i18n="pro_eyebrow">Our promise</span>
+      <h2 data-i18n="pro_h2">Zero-risk to <span class="serif gold">try</span> us.</h2>
+    </div>
+    <div class="promise">
+      <div class="card reveal"><div class="spot"></div><div class="ico"><svg><use href="#i-clock"/></svg></div><h3 data-i18n="pro1_h">Quote in 12 hours</h3><p data-i18n="pro1_p">Every RFQ answered by a real engineer, with a free DFM review — even if you don't order.</p></div>
+      <div class="card reveal d1"><div class="spot"></div><div class="ico"><svg><use href="#i-target"/></svg></div><h3 data-i18n="pro2_h">Free remake if out of spec</h3><p data-i18n="pro2_p">If any part fails your drawing's tolerance, we remake it at our cost. Simple.</p></div>
+      <div class="card reveal d2"><div class="spot"></div><div class="ico"><svg><use href="#i-lock"/></svg></div><h3 data-i18n="pro3_h">Your IP stays yours</h3><p data-i18n="pro3_p">NDA signed on request before you share files. Drawings never leave our engineering team.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section" id="faq" style="padding-top:0">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow" data-i18n="faq_eyebrow">FAQ</span>
+      <h2 data-i18n="faq_h2">Questions buyers <span class="serif gold">ask</span> first.</h2>
+    </div>
+    <div class="faq reveal">
+      <details open><summary data-i18n="faq1_q">What's your minimum order quantity?<i></i></summary><p data-i18n="faq1_a">No MOQ for prototypes and first articles. For production, our gang-tool and turret lines are most cost-effective from a few hundred to hundreds of thousands of pieces.</p></details>
+      <details><summary data-i18n="faq2_q">What tolerances can you hold?<i></i></summary><p data-i18n="faq2_a">±0.01 mm standard on our mill-turn, gang-tool and turret lines; ±0.02 mm on long-shaft and dual-channel machines; ±0.03 mm on large flat-bed parts. Tighter features are possible with grinding — send us your drawing.</p></details>
+      <details><summary data-i18n="faq3_q">Which materials do you machine?<i></i></summary><p data-i18n="faq3_a">Stainless steels, carbon & alloy steels, aluminum, brass, copper, titanium and engineering plastics. Material certificates are available on request.</p></details>
+      <details><summary data-i18n="faq4_q">How fast is your lead time?<i></i></summary><p data-i18n="faq4_a">Quotes within 12 hours. Samples and production lead times depend on complexity and quantity — we'll commit to a date in your quote and keep you updated with photos during production.</p></details>
+      <details><summary data-i18n="faq5_q">Will my drawings be kept confidential?<i></i></summary><p data-i18n="faq5_a">Yes. We'll sign your NDA before you send files. Drawings are accessed only by our engineering and QC team.</p></details>
+      <details><summary data-i18n="faq6_q">How do you ship and what payment terms do you accept?<i></i></summary><p data-i18n="faq6_a">We ship worldwide by express (DHL/FedEx/UPS), air or sea freight, under EXW, FOB or DDP terms. T/T, PayPal and other common methods accepted.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section class="section final" id="quote" style="padding-top:0">
+  <div class="container">
+    <div class="final-box reveal">
+      <div>
+        <span class="eyebrow" data-i18n="fin_eyebrow">Start your project</span>
+        <h2 data-i18n="fin_h2">Send a drawing.<br>Get the <span class="serif gold">Midas touch.</span></h2>
+        <p data-i18n="fin_p">Free DFM review and a detailed quote within 12 hours. Qualified new projects get first-article samples free this month.</p>
+        <ul class="contact-list">
+          <li><span class="ci"><svg><use href="#i-wa"/></svg></span><div><small data-i18n="ct_wa">WhatsApp / WeChat</small><a href="#" class="js-wa">+86 000 0000 0000</a></div></li>
+          <li><span class="ci"><svg><use href="#i-mail"/></svg></span><div><small data-i18n="ct_mail">Email</small><a href="mailto:sales@example.com" class="js-mail">sales@example.com</a></div></li>
+          <li><span class="ci"><svg><use href="#i-pinmap"/></svg></span><div><small data-i18n="ct_addr_k">Factory</small><span data-i18n="ct_addr_v">Huizhou, Guangdong, China · Visits welcome</span></div></li>
+        </ul>
+      </div>
+      <form class="quote-card js-lead" data-form="main_quote" novalidate>
+        <div class="form-body">
+          <div class="qc-head"><div><h3 data-i18n="qc_form_h">Request a quote</h3><p data-i18n="qc_form_p">Average engineer reply: under 12 hours</p></div><span class="badge" data-i18n="qc_badge">Free DFM</span></div>
+          <label class="dropzone"><svg><use href="#i-upload"/></svg><b data-i18n="qc_drop_b">Upload drawing</b><small>STEP · IGES · DWG · PDF · ZIP</small><span class="file-name"></span><input type="file" name="drawing" multiple></label>
+          <div class="field-row field"><input class="input" name="name" placeholder="Full name *" data-i18n-ph="ph_name" required><input class="input" type="email" name="email" placeholder="Work email *" data-i18n-ph="ph_email" required></div>
+          <div class="field-row field"><input class="input" name="company" placeholder="Company" data-i18n-ph="ph_company"><input class="input" name="country" placeholder="Country" data-i18n-ph="ph_country"></div>
+          <div class="field-row field">
+            <select class="input" name="process">
+              <option value="" data-i18n="opt_proc">Process</option>
+              <option data-i18n="opt_p1">CNC mill-turn</option>
+              <option data-i18n="opt_p2">CNC turning</option>
+              <option data-i18n="opt_p3">Long shaft</option>
+              <option data-i18n="opt_p4">Stamping / deep drawing</option>
+              <option data-i18n="opt_p5">Grinding</option>
+              <option data-i18n="opt_p6">Not sure</option>
+            </select>
+            <input class="input" name="qty" placeholder="Quantity" data-i18n-ph="ph_qty_s">
+          </div>
+          <div class="field"><textarea class="input" name="message" placeholder="Material, finish, target lead time…" data-i18n-ph="ph_msg"></textarea></div>
+          <button class="btn btn-gold btn-block" type="submit" data-i18n="qc_btn">Get My Free Quote <svg class="arrow"><use href="#i-arrow"/></svg></button>
+          <div class="qc-foot" data-i18n="qc_foot"><svg><use href="#i-lock"/></svg>Confidential · NDA available · No spam, ever</div>
+        </div>
+        <div class="form-success"><div class="tick"><svg width="26" height="26"><use href="#i-check"/></svg></div><h4 data-i18n="qc_ok_h">Thank you — request received.</h4><p data-i18n="qc_ok_p">An engineer will send your DFM review & quote within 12 hours. Need it faster? Message us on WhatsApp.</p></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div><a href="#" class="logo"><span class="logo-mark">M</span><span>MIDAS<small>PRECISION</small></span></a><p class="about" data-i18n="ft_about">Huizhou Midas Industrial Co., Ltd. — 17 years of precision CNC machining for global OEMs.</p></div>
+      <div><h6 data-i18n="ft_h1">Capabilities</h6><ul><li><a href="#capabilities" data-i18n="ft_c1">CNC Mill-Turn</a></li><li><a href="#capabilities" data-i18n="ft_c2">CNC Turning</a></li><li><a href="#capabilities" data-i18n="ft_c3">Long-Shaft Machining</a></li><li><a href="#capabilities" data-i18n="ft_c4">Stamping</a></li><li><a href="#capabilities" data-i18n="ft_c5">Surface Grinding</a></li></ul></div>
+      <div><h6 data-i18n="ft_h2">Industries</h6><ul><li><a href="#industries" data-i18n="ind1_h">Aerospace</a></li><li><a href="#industries" data-i18n="ind3_h">Railway</a></li><li><a href="#industries" data-i18n="ind4_h">Medical</a></li><li><a href="#industries" data-i18n="marq_5">Oil &amp; Gas</a></li><li><a href="#industries" data-i18n="ind6_h">Electronics</a></li></ul></div>
+      <div><h6 data-i18n="ft_h3">Company</h6><ul><li><a href="#quality" data-i18n="nav_qc">Quality</a></li><li><a href="#guide" data-i18n="nav_guide">Free Guide</a></li><li><a href="#faq" data-i18n="nav_faq">FAQ</a></li><li><a href="#quote" data-i18n="ft_co4">Contact</a></li></ul></div>
+    </div>
+    <div class="giant">MIDAS</div>
+    <div class="foot-bottom"><span data-i18n="ft_copy">© <span id="yr"></span> Huizhou Midas Industrial Co., Ltd. All rights reserved.</span><span data-i18n="ft_legal">Privacy Policy · Terms</span></div>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp -->
+<a class="wa js-wa" href="#" target="_blank" rel="noopener" data-track="whatsapp_float" aria-label="WhatsApp"><span class="tip" data-i18n="wa_tip">👋 Chat with an engineer</span><svg><use href="#i-wa"/></svg></a>
+
+<!-- Info toast -->
+<div class="toast" id="toast"><div class="ti"><svg><use href="#i-upload"/></svg></div><div><b data-i18n="toast_b">Free DFM report</b><small data-i18n="toast_s">Upload a drawing — an engineer reviews it within 12 h.</small></div></div>
+
+<!-- Mobile sticky CTA bar -->
+<div class="m-bar"><a class="btn btn-ghost js-wa" href="#" data-track="mbar_whatsapp">WhatsApp</a><a class="btn btn-gold" href="#quote" data-track="mbar_quote" data-i18n="mbar_quote">Free Quote</a></div>
+
+<!-- HOOK #4: Exit-intent modal -->
+<div class="modal" id="exitModal" aria-hidden="true">
+  <div class="modal-box">
+    <button class="modal-close" data-close aria-label="Close">×</button>
+    <div class="modal-img" style="background-image:url(assets/millturn.jpg)"></div>
+    <div class="modal-body">
+      <span class="badge" data-i18n="ex_badge">This month only</span>
+      <h3 data-i18n="ex_h3">Before you go — your first sample is <span class="serif gold">on us.</span></h3>
+      <p data-i18n="ex_p">Leave your email and we'll reserve a free first-article sample for your next qualified project, plus our Design-for-Machining guide.</p>
+      <div class="timer" id="timer"><div><b data-t="d">00</b><small data-i18n="t_d">days</small></div><div><b data-t="h">00</b><small data-i18n="t_h">hrs</small></div><div><b data-t="m">00</b><small data-i18n="t_m">min</small></div><div><b data-t="s">00</b><small data-i18n="t_s">sec</small></div></div>
+      <form class="js-lead" data-form="exit_offer" novalidate>
+        <div class="form-body"><div class="field"><input class="input" type="email" name="email" placeholder="Work email *" data-i18n-ph="ph_email" required></div><button class="btn btn-gold btn-block" type="submit" data-i18n="ex_btn">Reserve My Free Sample</button></div>
+        <div class="form-success"><h4 data-i18n="ex_ok_h">Reserved ✦</h4><p data-i18n="ex_ok_p">We'll be in touch shortly with details.</p></div>
+      </form>
+      <button class="modal-skip" data-close data-i18n="ex_skip">No thanks, I'll pay full price</button>
+    </div>
+  </div>
+</div>
+
+<script src="i18n.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
