@@ -1,0 +1,30 @@
+# MIDAS Precision (Huizhou Midas Industrial Co., Ltd.)
+
+> Factory-direct precision CNC machining manufacturer in Huizhou, Guangdong, China with 17 years of experience, 100+ in-house CNC & press machines, ±0.01 mm standard tolerance, and 6-gate quality control for global OEMs.
+
+## Core Pages
+- [Homepage (EN/ZH Bilingual)](https://ayuzhuo8-del.github.io/midas-precision/): Full overview of CNC capabilities, interactive Part Matcher, 6-gate quality control, industries served, FAQ, and instant CAD/PDF RFQ upload.
+- [Fast Quote Landing Page](https://ayuzhuo8-del.github.io/midas-precision/lp.html): Dedicated RFQ page with free DFM review and 12-hour engineer quote turnaround.
+
+## Manufacturing Capabilities (100+ In-House Machines)
+- Live-tool turret mill-turn (20 machines): Complex turned-milled components (valve bodies, fittings, aerospace connectors), ±0.01 mm tolerance, finished in one setup.
+- Gang-tool turn-mill & CNC turning (53 machines — 25 turn-mill + 28 lathes): High-volume pins, bushings, sleeves, electronic terminals, ±0.01 mm tolerance.
+- Precision turret lathes (5 machines): Discs, flanges, bearing rings, ±0.01 mm tolerance.
+- Long-shaft & heavy turning (10 machines — 4× 500L turret tailstock, 2× dual-channel CNC, 4× 6150 flat-bed): Drive shafts, railway pins, oil & gas rods, ±0.02 mm (±0.03 mm large parts).
+- Forming & thread rolling (9 machines — 3× 125T pneumatic press, 1× 250T & 1× 500T hydraulic press, 4× hydraulic thread rolling): Stamping, deep drawing, high-volume rolled threads.
+- Surface finishing (2 double-disc surface grinders): High flatness, parallelism, and fine surface finish.
+
+## Quality Control & Metrology
+- 6-gate process: incoming material inspection (third-party material certs available), engineered setup + first-article inspection (FAI), 1-hour supervised launch with 100% key-dimension checks, 30-minute full-dimension patrol with full-day quarantine on any deviation, final 100% QC lab inspection for critical parts, and anti-rust/protective packaging.
+- Measuring instruments: 2.5D vision measuring system, profile projector, custom pneumatic air gauges, hardness tester, surface roughness tester, micrometers, height gauges, calipers.
+- Team: 67 professionals including 4 senior managers (15+ yrs), 4 senior technicians with military-grade quality experience, 6 QC inspectors, 8 backup technicians, and 45 trained operators.
+
+## Industries Served
+- Aerospace, Defense, Railway, Medical Devices, Oil & Gas, Mining, Electronics, Industrial Machinery.
+
+## Commercial Terms
+- Location: Huizhou, Guangdong, China (4,000+ m² factory floor).
+- MOQ: No MOQ for prototypes/first articles; scalable to hundreds of thousands of pieces.
+- Quote turnaround: Within 12 hours with free DFM (Design for Manufacturability) review.
+- IP protection: NDA signed on request before drawing transfer.
+- Shipping: Worldwide via DHL/FedEx/UPS, air, or sea freight (EXW, FOB, DDP).
