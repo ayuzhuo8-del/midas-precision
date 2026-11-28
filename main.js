@@ -1,5 +1,5 @@
 /* ==========================================================
-   MIDAS Precision — site behavior + i18n + ad/conversion tracking
+   MIDAS Precision — site behavior + 3-lang i18n + ad tracking
    ========================================================== */
 
 /* ---- 1. CONFIG: fill these before launching ads ---- */
@@ -10,12 +10,14 @@ window.MIDAS_CONFIG = Object.assign({
   metaPixel: "",      // e.g. "123456789012345"
   linkedin: "",       // LinkedIn Insight partner id
   linkedinConv: "",   // LinkedIn conversion id
+  yandexMetrika: "",  // Yandex Metrika counter ID for Russia ads, e.g. "12345678"
+  telegram: "midas_precision",        // Telegram username without @
   whatsapp: "8600000000000",          // digits only, with country code
   email: "sales@example.com",
   formEndpoint: ""    // e.g. Formspree / your backend URL. Empty = demo mode
 }, window.MIDAS_CONFIG || {});
 const C = window.MIDAS_CONFIG;
-const I18N = window.MIDAS_I18N || { en: {}, zh: {} };
+const I18N = window.MIDAS_I18N || { en: {}, zh: {}, ru: {} };
 const IS_LP = !!document.querySelector("[data-dki]");
 
 /* ---- 2. Load ad pixels only when IDs are set ---- */
@@ -38,6 +40,13 @@ const IS_LP = !!document.querySelector("[data-dki]");
     window._linkedin_partner_id=C.linkedin; window._linkedin_data_partner_ids=[C.linkedin];
     const s=document.createElement("script"); s.async=true; s.src="https://snap.licdn.com/li.lms-analytics/insight.min.js"; document.head.appendChild(s);
   }
+  if (C.yandexMetrika){
+    const id=Number(C.yandexMetrika);
+    window.ym=window.ym||function(){(window.ym.a=window.ym.a||[]).push(arguments)};
+    window.ym.l=1*new Date();
+    const s=document.createElement("script"); s.async=true; s.src="https://mc.yandex.ru/metrika/tag.js"; document.head.appendChild(s);
+    window.ym(id,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:true});
+  }
 })();
 
 function track(event, params={}){
@@ -45,6 +54,7 @@ function track(event, params={}){
     dataLayer.push(Object.assign({event}, params));
     if (window.gtag && (C.ga4||C.googleAdsId)) gtag("event", event, params);
     if (window.fbq) fbq("trackCustom", event, params);
+    if (window.ym && C.yandexMetrika) ym(Number(C.yandexMetrika), "reachGoal", event, params);
   }catch(e){}
 }
 function trackLead(formName){
@@ -54,8 +64,8 @@ function trackLead(formName){
   if (window.lintrk && C.linkedinConv) lintrk("track",{conversion_id:C.linkedinConv});
 }
 
-/* ---- 3. UTM / click-id capture ---- */
-const ATTR_KEYS=["utm_source","utm_medium","utm_campaign","utm_term","utm_content","gclid","fbclid","li_fat_id"];
+/* ---- 3. UTM / click-id capture (Google, Meta, LinkedIn, Yandex yclid) ---- */
+const ATTR_KEYS=["utm_source","utm_medium","utm_campaign","utm_term","utm_content","gclid","fbclid","li_fat_id","yclid"];
 (function captureAttribution(){
   const q=new URLSearchParams(location.search); const saved=JSON.parse(localStorage.getItem("midas_attr")||"{}");
   let changed=false;
@@ -65,13 +75,17 @@ const ATTR_KEYS=["utm_source","utm_medium","utm_campaign","utm_term","utm_conten
 })();
 function getAttr(){ return JSON.parse(localStorage.getItem("midas_attr")||"{}"); }
 
-/* ---- 4. Bilingual engine (URL ?lang=zh|en > localStorage > browser language) ---- */
+/* ---- 4. Trilingual engine (URL ?lang=zh|en|ru > localStorage > browser language) ---- */
+const SUPPORTED = ["zh","en","ru"];
 function detectLang(){
-  const q=new URLSearchParams(location.search).get("lang");
-  if(q==="zh" || q==="en") return q;
+  const q=(new URLSearchParams(location.search).get("lang")||"").toLowerCase();
+  if(SUPPORTED.includes(q)) return q;
   const saved=localStorage.getItem("midas_lang");
-  if(saved==="zh" || saved==="en") return saved;
-  return (navigator.language||"").toLowerCase().startsWith("zh") ? "zh" : "en";
+  if(SUPPORTED.includes(saved)) return saved;
+  const navLang=(navigator.language||"").toLowerCase();
+  if(navLang.startsWith("ru")) return "ru";
+  if(navLang.startsWith("zh")) return "zh";
+  return "en";
 }
 let currentLang = detectLang();
 let matcherIdx = 0;
@@ -79,8 +93,11 @@ let matcherIdx = 0;
 function updateContactLinks(){
   const dict = I18N[currentLang] || I18N.en;
   const waUrl = "https://wa.me/"+C.whatsapp+"?text="+encodeURIComponent(dict._wa_text || "Hi MIDAS");
-  document.querySelectorAll(".js-wa").forEach(a=>{
-    a.href=waUrl; a.target="_blank"; a.rel="noopener";
+  const tgUrl = "https://t.me/"+String(C.telegram||"midas_precision").replace(/^@/,"");
+  document.querySelectorAll(".js-wa").forEach(a=>{ a.href=waUrl; a.target="_blank"; a.rel="noopener"; });
+  document.querySelectorAll(".js-tg").forEach(a=>{
+    a.href=tgUrl; a.target="_blank"; a.rel="noopener";
+    if(a.classList.contains("js-tg-text")) a.textContent="@"+String(C.telegram||"midas_precision").replace(/^@/,"");
   });
   document.querySelectorAll(".js-mail").forEach(a=>{ a.href="mailto:"+C.email; a.textContent=C.email; });
 }
@@ -94,7 +111,7 @@ function renderMatcher(i){
   const tabs=box.querySelector(".m-tabs"), content=box.querySelector(".m-content");
   tabs.innerHTML=parts.map((p,idx)=>`<button class="m-tab${idx===i?" active":""}" role="tab" data-i="${idx}"><span class="ic"><svg><use href="#${p.icon}"/></svg></span><span><b>${p.t}</b><small>${p.s}</small></span></button>`).join("");
   const p=parts[i];
-  const ctaLabel = currentLang==="zh" ? (dict.mat_cta_pre + p.t) : (dict.mat_cta_pre + p.t.toLowerCase());
+  const ctaLabel = currentLang==="en" ? (dict.mat_cta_pre + p.t.toLowerCase()) : (dict.mat_cta_pre + p.t);
   content.innerHTML=`<div class="fade-swap"><span class="eyebrow">${dict.mat_rec}</span><h3 style="margin-top:16px">${p.h}</h3><p>${p.p}</p>
     <div class="m-metrics">${p.m.map(x=>`<div class="m-metric"><div class="v gold">${x[0]}</div><div class="k">${x[1]}</div></div>`).join("")}</div>
     <div class="m-parts">${p.parts.map(x=>`<span class="chip">${x}</span>`).join("")}</div>
@@ -113,9 +130,9 @@ function applyDki(){
 }
 
 function applyLang(lang, save){
-  currentLang = (lang==="zh") ? "zh" : "en";
+  currentLang = SUPPORTED.includes(lang) ? lang : "en";
   if(save) localStorage.setItem("midas_lang", currentLang);
-  document.documentElement.lang = currentLang==="zh" ? "zh-CN" : "en";
+  document.documentElement.lang = currentLang==="zh" ? "zh-CN" : currentLang;
   const dict = I18N[currentLang] || I18N.en;
   document.title = IS_LP ? (dict._title_lp || document.title) : (dict._title_home || document.title);
 
@@ -144,7 +161,7 @@ function applyLang(lang, save){
 document.querySelectorAll(".lang-switch").forEach(sw=>{
   sw.addEventListener("click", e=>{
     const target = e.target.closest("[data-set-lang]");
-    const next = target ? target.dataset.setLang : (currentLang==="zh" ? "en" : "zh");
+    const next = target ? target.dataset.setLang : SUPPORTED[(SUPPORTED.indexOf(currentLang)+1)%SUPPORTED.length];
     if(next !== currentLang){
       applyLang(next, true);
       track("language_switch", {lang: next});
@@ -164,10 +181,12 @@ if(matcherBox){
 }
 
 document.addEventListener("click", e=>{
+  const tg=e.target.closest(".js-tg");
+  if(tg){ track("contact_telegram",{place:tg.dataset.track||"link"}); return; }
   const wa=e.target.closest(".js-wa");
-  if(wa) track("contact_whatsapp",{place:wa.dataset.track||"link"});
+  if(wa){ track("contact_whatsapp",{place:wa.dataset.track||"link"}); return; }
   const tr=e.target.closest("[data-track]");
-  if(tr && !wa) track("cta_click",{cta:tr.dataset.track});
+  if(tr) track("cta_click",{cta:tr.dataset.track});
 });
 
 /* ---- 5. Forms ---- */
@@ -245,7 +264,10 @@ document.querySelectorAll(".card").forEach(c=>c.addEventListener("pointermove",e
 })();
 
 /* ---- 8. Gentle nudges + scroll depth ---- */
-setTimeout(()=>{ const w=document.querySelector(".wa"); if(w){ w.classList.add("show-tip"); setTimeout(()=>w.classList.remove("show-tip"),6000);} },12000);
+setTimeout(()=>{
+  const el = currentLang==="ru" ? document.querySelector(".tg") : document.querySelector(".wa");
+  if(el){ el.classList.add("show-tip"); setTimeout(()=>el.classList.remove("show-tip"),6000); }
+},12000);
 setTimeout(()=>{ const t=document.getElementById("toast"); if(t && !sessionStorage.getItem("midas_lead")){ t.classList.add("show"); setTimeout(()=>t.classList.remove("show"),7000);} },25000);
 
 (function depth(){ const marks=[25,50,75,90], hit={};

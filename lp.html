@@ -8,7 +8,7 @@
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#0a0a0b">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Noto+Serif+SC:wght@500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,400;1,500&family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Noto+Serif+SC:wght@500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -25,6 +25,7 @@
   <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></symbol>
   <symbol id="i-target" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
   <symbol id="i-wa" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2z"/></symbol>
+  <symbol id="i-tg" viewBox="0 0 24 24" fill="currentColor"><path d="M20.665 3.717l-17.73 6.837c-1.21.486-1.203 1.161-.222 1.462l4.552 1.42 10.532-6.645c.498-.303.953-.14.579.192l-8.533 7.701-.314 4.692c.46 0 .663-.211.921-.46l2.211-2.15 4.599 3.397c.848.467 1.457.227 1.668-.785l3.019-14.228c.309-1.239-.473-1.8-1.282-1.434z"/></symbol>
 </svg>
 
 <div class="topbar" data-i18n="lp_topbar"><span class="pulse"></span>This month: <b>free first-article samples</b> for qualified new projects · Free DFM review on every RFQ</div>
@@ -33,8 +34,8 @@
   <div class="container nav-inner">
     <span class="logo"><span class="logo-mark">M</span><span>MIDAS<small data-i18n="lp_logo_sub">PRECISION · 17 YRS</small></span></span>
     <div class="nav-cta">
-      <button class="lang-switch" type="button" aria-label="Switch language"><span data-set-lang="zh">中</span><span data-set-lang="en">EN</span></button>
-      <a class="btn btn-ghost js-wa" href="#" data-track="lp_nav_whatsapp"><svg><use href="#i-wa"/></svg>WhatsApp</a>
+      <button class="lang-switch" type="button" aria-label="Switch language"><span data-set-lang="zh">中</span><span data-set-lang="en">EN</span><span data-set-lang="ru">RU</span></button>
+      <a class="btn btn-ghost js-tg" href="#" data-track="lp_nav_telegram"><svg><use href="#i-tg"/></svg>Telegram</a>
     </div>
   </div>
 </header>
@@ -126,8 +127,9 @@
 
 <footer style="margin-top:0"><div class="container"><div class="foot-bottom" style="margin-top:0;border:0"><span data-i18n="ft_copy">© <span id="yr"></span> Huizhou Midas Industrial Co., Ltd.</span><span data-i18n="ft_legal">Privacy Policy</span></div></div></footer>
 
+<a class="tg js-tg" href="#" data-track="lp_telegram_float" aria-label="Telegram"><span class="tip" data-i18n="tg_tip">✈️ Message us on Telegram</span><svg><use href="#i-tg"/></svg></a>
 <a class="wa js-wa" href="#" data-track="lp_whatsapp_float" aria-label="WhatsApp"><span class="tip" data-i18n="wa_tip">👋 Chat with an engineer</span><svg><use href="#i-wa"/></svg></a>
-<div class="m-bar"><a class="btn btn-ghost js-wa" href="#" data-track="lp_mbar_whatsapp">WhatsApp</a><a class="btn btn-gold" href="#quote" data-track="lp_mbar_quote" data-i18n="mbar_quote">Free Quote</a></div>
+<div class="m-bar"><a class="btn btn-ghost js-tg" href="#" data-track="lp_mbar_telegram">Telegram</a><a class="btn btn-gold" href="#quote" data-track="lp_mbar_quote" data-i18n="mbar_quote">Free Quote</a></div>
 
 <script src="i18n.js"></script>
 <script src="main.js"></script>
