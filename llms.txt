@@ -28,3 +28,12 @@
 - Quote turnaround: Within 12 hours with free DFM (Design for Manufacturability) review.
 - IP protection: NDA signed on request before drawing transfer.
 - Shipping: Worldwide via DHL/FedEx/UPS, air, or sea freight (EXW, FOB, DDP).
+
+## Russian / GOST Material Equivalents Supported
+- Stainless: 12Х18Н10Т (AISI 304), 10Х17Н13М2Т (AISI 316L), 20Х13/40Х13 (AISI 420), 14Х17Н2 (AISI 431)
+- Carbon & Alloy Steel: Сталь 45 (AISI 1045), 40Х (40Cr), Сталь 20 (AISI 1020), А12 (12L14)
+- Aluminum: АД33 (6061-T6), Д16Т (2024-T4), В95 (7075-T6)
+- Copper/Brass/Bronze: ЛС59-1 (C36000), БрАЖ9-4 (C95400), М1 (C11000)
+- Titanium & Plastics: ВТ6 (Ti-6Al-4V), ПОМ-С (Delrin), Фторопласт Ф-4 (PTFE)
+- Drawing formats accepted: STEP, IGES, DWG, KOMPAS-3D (.m3d/.cdw), PDF.
+- Russian logistics & settlement: Auto/Rail/Air freight (EXW, FCA, DDP Russia), CNY/RUB settlement via agreed banking channels, 15-minute live video factory audit available.
