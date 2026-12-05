@@ -205,7 +205,7 @@ window.MIDAS_V20 = {
       "投产前免费 DFM 工艺评审：帮您减少二次装夹、优化结构、直降加工成本",
       "独立品质室：2.5 次元影像仪、投影仪、定制气动测仪、硬度仪、粗糙度仪齐全",
       "每批随货附全尺寸检测报告，关键合金支持第三方材质证明",
-      "4 名具备军工产品品质经验的高级技术师把关工艺与首件"
+      "4 名具备高可靠性主机厂工艺经验的高级技术师把关工艺与首件"
     ],
     dual_e_cta: "查看 GOST / 国标材料对照表 →",
     dual_p_tag: "面向采购经理 / 企业老板",
@@ -321,7 +321,7 @@ window.MIDAS_V20 = {
       sub: "Huizhou Midas Industrial Co., Ltd. · 广东惠州 · 临近深圳港",
       items: [
         "自有 4,000㎡ 现代化厂区，实配 100+ 台动力刀塔车铣、排刀机及 500T 油压深拉伸设备",
-        "67 人稳定实产团队：4 名军工级经验高级技师、6 名专职品检、45 名熟手操作员",
+        "67 人稳定实产团队：4 名资深高级工艺技师、6 名专职品检、45 名熟手操作员",
         "独立品质实验室配备 2.5 次元影像仪、投影仪、气动量仪、硬度与粗糙度仪",
         "支持随时预约 15 分钟 WhatsApp 实时视频云验厂或亲临惠州厂区实地考察"
       ]
@@ -333,7 +333,7 @@ window.MIDAS_V20 = {
     ],
     team: [
       ["4 名", "上级管理人员", "全面应变能力，具备 15 年以上五金加工管理经验"],
-      ["4 名", "高级技术师", "具备军工产品品质与复杂工艺技术经验"],
+      ["4 名", "高级技术师", "具备严苛零缺陷主机厂与复杂工艺技术经验"],
       ["6 名", "专职品质检验", "精通 2.5 次元、气动仪等各类精密测量手法"],
       ["8 名", "储备技师", "均有 3 年及以上跟班调机与稳定生产经验"],
       ["45 名", "熟手操作员", "全员经过专业培训，具备 2 年以上一线实操经验"],
@@ -379,7 +379,7 @@ window.MIDAS_V20 = {
       "Free DFM review on every RFQ to eliminate extra setups and cut unit cost",
       "In-house metrology lab: 2.5D vision system, profile projector, air gauges, hardness & roughness testers",
       "Dimensional QC report and third-party material certificates available per batch",
-      "Senior technicians with military-grade quality backgrounds oversee tooling & first articles"
+      "Senior process technicians with zero-defect OEM metrology backgrounds oversee tooling & first articles"
     ],
     dual_e_cta: "Inspect GOST / ISO material chart →",
     dual_p_tag: "FOR SOURCING & PROCUREMENT MANAGERS",
@@ -495,7 +495,7 @@ window.MIDAS_V20 = {
       sub: "Huizhou Midas Industrial Co., Ltd. · Huizhou, Guangdong (Near Shenzhen Port)",
       items: [
         "4,000 m² in-house floor with 100+ live-tool mill-turn, gang-tool CNC & 500T hydraulic presses",
-        "67 permanent staff: 4 military-grade senior technicians, 6 QC inspectors & 45 trained operators",
+        "67 permanent staff: 4 senior process technicians, 6 QC inspectors & 45 trained operators",
         "Dedicated 6-gate metrology lab: 2.5D vision CMM, profile projector, air gauges & hardness testers",
         "Open anytime for 15-minute live WhatsApp video floor audits or in-person factory visits"
       ]
@@ -507,7 +507,7 @@ window.MIDAS_V20 = {
     ],
     team: [
       ["4", "Senior Managers", "15+ years hands-on precision machining management"],
-      ["4", "Senior Technicians", "Military-grade quality & complex process expertise"],
+      ["4", "Senior Technicians", "Zero-defect OEM quality & complex mill-turn expertise"],
       ["6", "QC Inspectors", "Full incoming, 30-min patrol & 2.5D lab inspection"],
       ["8", "Backup Technicians", "3+ years shift setup and process optimization"],
       ["45", "Skilled Operators", "Professionally trained with 2+ years CNC experience"],

@@ -18,10 +18,10 @@
 ## Quality Control & Metrology
 - 6-gate process: incoming material inspection (third-party material certs available), engineered setup + first-article inspection (FAI), 1-hour supervised launch with 100% key-dimension checks, 30-minute full-dimension patrol with full-day quarantine on any deviation, final 100% QC lab inspection for critical parts, and anti-rust/protective packaging.
 - Measuring instruments: 2.5D vision measuring system, profile projector, custom pneumatic air gauges, hardness tester, surface roughness tester, micrometers, height gauges, calipers.
-- Team: 67 professionals including 4 senior managers (15+ yrs), 4 senior technicians with military-grade quality experience, 6 QC inspectors, 8 backup technicians, and 45 trained operators.
+- Team: 67 professionals including 4 senior managers (15+ yrs), 4 senior process technicians with zero-defect OEM metrology experience, 6 QC inspectors, 8 backup technicians, and 45 trained operators.
 
 ## Industries Served
-- Aerospace, Defense, Railway, Medical Devices, Oil & Gas, Mining, Electronics, Industrial Machinery.
+- Hydraulics & Cartridge Valves, Power Transmission (3-Jaw Clutches & Gearboxes), Pneumatics & Brass Fluid Control, Heavy & Agricultural Machinery (500T Deep Drawing), Shock Absorbers & 680 mm Cylinder Tubes, Industrial Pumps & Electric Motor Liners, Railway & Commercial Vehicles.
 
 ## Commercial Terms
 - Location: Huizhou, Guangdong, China (4,000+ m² factory floor).

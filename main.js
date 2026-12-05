@@ -11,9 +11,12 @@ window.MIDAS_CONFIG = Object.assign({
   linkedin: "",       // LinkedIn Insight partner id
   linkedinConv: "",   // LinkedIn conversion id
   yandexMetrika: "",  // Yandex Metrika counter ID for Russia ads, e.g. "12345678"
+  cfBeaconToken: "",  // Optional Cloudflare Web Analytics token
   whatsapp: "8613760460848",          // digits only, with country code (+86 137 6046 0848)
   email: "ayuzhuo8@iikunm.online",
-  formEndpoint: "https://formsubmit.co/ajax/ayuzhuo8@iikunm.online"
+  formToken: "26c63ee6065c0d53ed9a8b6587c6db0b", // Activated FormSubmit anonymous token for ayuzhuo8@iikunm.online
+  formEndpoint: "https://formsubmit.co/ajax/26c63ee6065c0d53ed9a8b6587c6db0b",
+  formMultipartEndpoint: "https://formsubmit.co/26c63ee6065c0d53ed9a8b6587c6db0b"
 }, window.MIDAS_CONFIG || {});
 const C = window.MIDAS_CONFIG;
 const I18N = window.MIDAS_I18N || { en: {}, zh: {}, ru: {} };
@@ -45,6 +48,11 @@ const IS_LP = !!document.querySelector("[data-dki]");
     window.ym.l=1*new Date();
     const s=document.createElement("script"); s.async=true; s.src="https://mc.yandex.ru/metrika/tag.js"; document.head.appendChild(s);
     window.ym(id,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:true});
+  }
+  if (C.cfBeaconToken){
+    const s=document.createElement("script"); s.defer=true; s.src="https://static.cloudflareinsights.com/beacon.min.js";
+    s.setAttribute("data-cf-beacon", JSON.stringify({token: C.cfBeaconToken}));
+    document.head.appendChild(s);
   }
 })();
 
@@ -249,12 +257,19 @@ function buildLeadFormData(form, includeFiles){
   return { fd, hasFiles: attachedFiles.length > 0 };
 }
 
-async function postLead(endpoint, fd){
+async function postLeadAjax(endpoint, fd){
   const res = await fetch(endpoint, { method: "POST", body: fd, headers: { Accept: "application/json" } });
   let data = {};
   try{ data = await res.json(); }catch(_){}
   const ok = res.ok && (data.success === true || data.success === "true" || data.ok === true);
   return { ok, status: res.status, data };
+}
+
+async function postLeadMultipart(endpoint, fd){
+  // FormSubmit standard non-AJAX endpoint supports real binary file attachments (up to 8 MB)
+  fd.append("_next", location.origin + location.pathname + "?submitted=1");
+  const res = await fetch(endpoint, { method: "POST", body: fd, redirect: "follow" });
+  return { ok: res.ok || res.status === 200 || res.type === "opaque", status: res.status };
 }
 
 document.querySelectorAll("form.js-lead").forEach(form=>{
@@ -284,15 +299,28 @@ document.querySelectorAll("form.js-lead").forEach(form=>{
     if(C.formEndpoint){
       try{
         const first = buildLeadFormData(form, true);
-        let r = await postLead(C.formEndpoint, first.fd);
-        if(!r.ok && first.hasFiles){
-          // Fallback without binary attachment so buyer's email/specs are never lost
-          const retry = buildLeadFormData(form, false);
-          r = await postLead(C.formEndpoint, retry.fd);
+        const hasAttachableBinary = first.hasFiles && first.fd.has("attachment");
+        if(hasAttachableBinary && C.formMultipartEndpoint){
+          // Send real binary CAD/PDF attachment via FormSubmit standard multipart endpoint
+          let r = await postLeadMultipart(C.formMultipartEndpoint, first.fd);
+          if(!r.ok){
+            const retry = buildLeadFormData(form, false);
+            r = await postLeadAjax(C.formEndpoint, retry.fd);
+          }
+          delivered = r.ok;
+        } else {
+          const r = await postLeadAjax(C.formEndpoint, first.fd);
+          delivered = r.ok;
         }
-        delivered = r.ok;
       }catch(err){
-        console.warn("Lead submit error:", err);
+        console.warn("Lead submit primary error, trying AJAX text fallback:", err);
+        try{
+          const retry = buildLeadFormData(form, false);
+          const r2 = await postLeadAjax(C.formEndpoint, retry.fd);
+          delivered = r2.ok;
+        }catch(err2){
+          console.warn("Lead submit fallback error:", err2);
+        }
       }
     }
 
@@ -357,7 +385,19 @@ document.querySelectorAll(".card").forEach(c=>c.addEventListener("pointermove",e
     [["d",D],["h",H],["m",M],["s",S]].forEach(([k,v])=>{ const el=T(k); if(el) el.textContent=String(v).padStart(2,"0"); }); setTimeout(tick,1000); })();
 })();
 
-/* ---- 8. Gentle nudges + scroll depth ---- */
+/* ---- 8. Privacy & NDA modal + gentle nudges + scroll depth ---- */
+(function legalModalInit(){
+  const btn = document.getElementById("openLegalBtn");
+  const modal = document.getElementById("legalModal");
+  if(!btn || !modal) return;
+  const open = ()=>{ modal.classList.add("open"); modal.setAttribute("aria-hidden","false"); track("legal_modal_open"); };
+  const close = ()=>{ modal.classList.remove("open"); modal.setAttribute("aria-hidden","true"); };
+  btn.addEventListener("click", open);
+  modal.querySelectorAll("[data-legal-close]").forEach(b=>b.addEventListener("click", close));
+  modal.addEventListener("click", e=>{ if(e.target===modal) close(); });
+  addEventListener("keydown", e=>{ if(e.key==="Escape" && modal.classList.contains("open")) close(); });
+})();
+
 setTimeout(()=>{
   const el = document.querySelector(".wa");
   if(el){ el.classList.add("show-tip"); setTimeout(()=>el.classList.remove("show-tip"),6000); }

@@ -6,7 +6,8 @@
 <title>IIK × MIDAS | Precision CNC Machining Direct from Huizhou Midas Factory — Quote in 12 Hours</title>
 <meta name="description" content="Factory-direct precision CNC turning & mill-turn parts. ±0.01 mm, 100+ machines, GOST/ISO/DIN, every piece inspected. Upload your drawing for a free DFM review and quote within 12 hours.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#08090b">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<meta name="theme-color" content="#06070a">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,400;1,500&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&family=Noto+Serif+SC:wght@500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
@@ -129,7 +130,22 @@
   </div>
 </section>
 
-<footer style="margin-top:0"><div class="container"><div class="foot-bottom" style="margin-top:0;border:0"><span data-i18n="ft_copy">© <span id="yr"></span> IIKUNM Industrial Co., Ltd. · Huizhou Midas Manufacturing Base.</span><span data-i18n="ft_legal">Privacy Policy</span></div></div></footer>
+<footer style="margin-top:0"><div class="container"><div class="foot-bottom" style="margin-top:0;border:0"><span data-i18n="ft_copy">© <span id="yr"></span> IIK (IIKUNM Industrial Co., Ltd.) — Global Commercial Division of Huizhou Midas Industrial Co., Ltd.</span><button type="button" class="legal-link" id="openLegalBtn" data-i18n="ft_legal">Privacy Policy · NDA &amp; Terms</button></div></div></footer>
+
+<div class="modal" id="legalModal" aria-hidden="true" role="dialog" aria-labelledby="legalTitle">
+  <div class="modal-box legal-box">
+    <button class="modal-close" data-legal-close aria-label="Close">×</button>
+    <div class="modal-body" style="grid-column:1/-1;padding:38px 36px">
+      <span class="eyebrow" data-i18n="legal_eyebrow">PRIVACY · GDPR · NDA</span>
+      <h3 id="legalTitle" data-i18n="legal_h" style="font-size:26px;margin:12px 0 14px">Privacy Policy &amp; Drawing Confidentiality (NDA)</h3>
+      <div class="legal-content" data-i18n="legal_body"></div>
+      <div style="margin-top:22px;display:flex;gap:10px;flex-wrap:wrap">
+        <a href="mailto:ayuzhuo8@iikunm.online?subject=NDA%20Request%20-%20IIK%20x%20Midas" class="btn btn-gold btn-sm" data-i18n="legal_cta">Request Signed NDA via Email</a>
+        <button type="button" class="btn btn-ghost btn-sm" data-legal-close data-i18n="legal_close">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
 
 <a class="wa js-wa" href="https://wa.me/8613760460848" target="_blank" rel="noopener" data-track="lp_whatsapp_float" aria-label="WhatsApp +86 137 6046 0848"><span class="tip" data-i18n="wa_tip">👋 WhatsApp Aaronz · +86 137 6046 0848</span><svg><use href="#i-wa"/></svg></a>
 <div class="m-bar"><a class="btn btn-ghost js-wa" href="https://wa.me/8613760460848" target="_blank" rel="noopener" data-track="lp_mbar_whatsapp"><svg><use href="#i-wa"/></svg>WhatsApp</a><a class="btn btn-gold" href="#quote" data-track="lp_mbar_quote" data-i18n="mbar_quote">Free Quote</a></div>
