@@ -12,8 +12,8 @@ window.MIDAS_CONFIG = Object.assign({
   linkedinConv: "",   // LinkedIn conversion id
   yandexMetrika: "",  // Yandex Metrika counter ID for Russia ads, e.g. "12345678"
   telegram: "midas_precision",        // Telegram username without @
-  whatsapp: "8600000000000",          // digits only, with country code
-  email: "sales@example.com",
+  whatsapp: "8613760460848",          // digits only, with country code (+86 137 6046 0848)
+  email: "ayuzhuo8@iikunm.online",
   formEndpoint: ""    // e.g. Formspree / your backend URL. Empty = demo mode
 }, window.MIDAS_CONFIG || {});
 const C = window.MIDAS_CONFIG;
