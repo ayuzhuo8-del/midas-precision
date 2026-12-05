@@ -32,7 +32,7 @@ window.MIDAS_I18N = {
     scroll_hint: "Scroll<i></i>",
 
     rfq_drop_b: "Drop your CAD / PDF drawing",
-    rfq_drop_s: "STEP, IGES, DWG, PDF · up to 50MB",
+    rfq_drop_s: "STEP, IGES, DWG, PDF · up to 8MB",
     ph_email: "Work email *",
     ph_qty: "Quantity (e.g. 500 pcs)",
     rfq_btn: 'Get Free Quote <svg class="arrow"><use href="#i-arrow"/></svg>',
@@ -292,7 +292,7 @@ window.MIDAS_I18N = {
     scroll_hint: "向下探索<i></i>",
 
     rfq_drop_b: "拖入或点击上传图纸",
-    rfq_drop_s: "支持 STEP / IGES / DWG / PDF · 最大 50MB",
+    rfq_drop_s: "支持 STEP / IGES / DWG / PDF · 最大 8MB",
     ph_email: "工作邮箱 *",
     ph_qty: "预计数量（如 500 件）",
     rfq_btn: '免费获取报价 <svg class="arrow"><use href="#i-arrow"/></svg>',
@@ -552,7 +552,7 @@ window.MIDAS_I18N = {
     scroll_hint: "Листайте вниз<i></i>",
 
     rfq_drop_b: "Прикрепите чертёж (STEP / PDF)",
-    rfq_drop_s: "STEP, IGES, DWG, PDF · до 50 МБ",
+    rfq_drop_s: "STEP, IGES, DWG, PDF · до 8 МБ",
     ph_email: "Рабочий email *",
     ph_qty: "Тираж (напр. 500 шт)",
     rfq_btn: 'Получить расчёт <svg class="arrow"><use href="#i-arrow"/></svg>',

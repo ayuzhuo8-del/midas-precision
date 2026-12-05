@@ -7,7 +7,7 @@ window.MIDAS_V20 = {
   ru: {
     hero_coord: "23.11°N · 114.41°E · ХУЭЙЧЖОУ · ПРЯМОЙ ЗАВОД",
     sp1: "±0,01 мм · H7/h7", sp2: "Ra 0,4–1,6 мкм", sp3: "100+ станков ЧПУ", sp4: "ГОСТ / ISO / DIN", sp5: "ОТК 6 рубежей",
-    rfq_drop_s: "STEP, IGES, DWG, КОМПАС-3D, PDF · до 50 МБ",
+    rfq_drop_s: "STEP, IGES, DWG, КОМПАС-3D, PDF · до 8 МБ",
 
     dual_eyebrow: "SEC.01 // ДЛЯ ДВУХ РОЛЕЙ",
     dual_h2: 'Прозрачные условия для <span class="serif gold">инженера</span> и отдела снабжения.',
@@ -137,7 +137,7 @@ window.MIDAS_V20 = {
   zh: {
     hero_coord: "23.11°N · 114.41°E · 广东惠州 · 17年源头实体工厂",
     sp1: "±0.01mm · H7/h7", sp2: "Ra 0.4–1.6", sp3: "100+ 台自有设备", sp4: "GOST / ISO / DIN", sp5: "6道全流程品控",
-    rfq_drop_s: "支持 STEP / IGES / DWG / KOMPAS-3D / PDF · 最大 50MB",
+    rfq_drop_s: "支持 STEP / IGES / DWG / KOMPAS-3D / PDF · 最大 8MB",
 
     dual_eyebrow: "SEC.01 // 面向双方核心决策角色",
     dual_h2: '同时满足<span class="serif gold">总工程师</span>的技术严苛与采购部的交付底线。',
@@ -267,7 +267,7 @@ window.MIDAS_V20 = {
   en: {
     hero_coord: "23.11°N · 114.41°E · HUIZHOU · DIRECT FACTORY",
     sp1: "±0.01 mm · H7/h7", sp2: "Ra 0.4–1.6 µm", sp3: "100+ CNC Machines", sp4: "ISO / DIN / GOST", sp5: "6-Gate QC Lab",
-    rfq_drop_s: "STEP, IGES, DWG, KOMPAS-3D, PDF · up to 50MB",
+    rfq_drop_s: "STEP, IGES, DWG, KOMPAS-3D, PDF · up to 8MB",
 
     dual_eyebrow: "SEC.01 // BUILT FOR BOTH DECISION MAKERS",
     dual_h2: 'Engineered for your <span class="serif gold">chief engineer</span> and procurement team.',

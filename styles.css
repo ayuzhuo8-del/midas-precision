@@ -181,6 +181,8 @@ textarea.input{height:86px;padding:12px 14px;resize:vertical}
 .form-success p{color:var(--muted);font-size:14px}
 form.sent .form-body{display:none}
 form.sent .form-success{display:block}
+.form-err{grid-column:1/-1;margin-top:10px;padding:10px 12px;border-radius:var(--radius);background:rgba(224,106,94,.12);border:1px solid rgba(224,106,94,.45);color:#f6b4ac;font-size:13px;line-height:1.5}
+.form-err a{color:var(--gold-2);text-decoration:underline}
 
 /* ---------- Stats Strip (Constructivist numbered telemetry) ---------- */
 .stats{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg-2)}

@@ -131,10 +131,10 @@
 
 <!-- ============ HOOK #2: Instant RFQ bar (supports KOMPAS-3D / STEP / PDF) ============ -->
 <div class="container rfq-wrap reveal">
-  <form class="rfq-bar cad-frame js-lead" data-form="hero_rfq" novalidate>
+  <form class="rfq-bar cad-frame js-lead" data-form="hero_rfq" enctype="multipart/form-data" novalidate>
     <label class="dropzone">
       <svg><use href="#i-upload"/></svg>
-      <span><b data-i18n="rfq_drop_b">Drop your CAD / PDF drawing</b><small class="hint" data-v20="rfq_drop_s">STEP, IGES, DWG, KOMPAS-3D, PDF · up to 50MB</small><span class="file-name"></span></span>
+      <span><b data-i18n="rfq_drop_b">Drop your CAD / PDF drawing</b><small class="hint" data-v20="rfq_drop_s">STEP, IGES, DWG, KOMPAS-3D, PDF · up to 8MB</small><span class="file-name"></span></span>
       <input type="file" name="drawing" accept=".step,.stp,.igs,.iges,.dwg,.dxf,.pdf,.x_t,.sldprt,.m3d,.cdw,.zip">
     </label>
     <input class="input" type="email" name="email" placeholder="Work email *" data-i18n-ph="ph_email" required>
@@ -543,7 +543,7 @@
           <li><span class="ci"><svg><use href="#i-pinmap"/></svg></span><div><small data-i18n="ct_addr_k">Factory</small><span data-i18n="ct_addr_v">Huizhou, Guangdong, China · Visits welcome</span></div></li>
         </ul>
       </div>
-      <form class="quote-card js-lead" data-form="main_quote" novalidate>
+      <form class="quote-card js-lead" data-form="main_quote" enctype="multipart/form-data" novalidate>
         <div class="form-body">
           <div class="qc-head"><div><h3 data-i18n="qc_form_h">Request a quote</h3><p data-i18n="qc_form_p">Average engineer reply: under 12 hours</p></div><span class="badge" data-i18n="qc_badge">Free DFM</span></div>
           <label class="dropzone"><svg><use href="#i-upload"/></svg><b data-i18n="qc_drop_b">Upload drawing</b><small>STEP · IGES · DWG · KOMPAS-3D · PDF · ZIP</small><span class="file-name"></span><input type="file" name="drawing" multiple></label>

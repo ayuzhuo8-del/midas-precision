@@ -13,7 +13,7 @@ window.MIDAS_CONFIG = Object.assign({
   yandexMetrika: "",  // Yandex Metrika counter ID for Russia ads, e.g. "12345678"
   whatsapp: "8613760460848",          // digits only, with country code (+86 137 6046 0848)
   email: "ayuzhuo8@iikunm.online",
-  formEndpoint: ""    // e.g. Formspree / your backend URL. Empty = demo mode
+  formEndpoint: "https://formsubmit.co/ajax/ayuzhuo8@iikunm.online"
 }, window.MIDAS_CONFIG || {});
 const C = window.MIDAS_CONFIG;
 const I18N = window.MIDAS_I18N || { en: {}, zh: {}, ru: {} };
@@ -182,15 +182,81 @@ document.addEventListener("click", e=>{
   if(tr) track("cta_click",{cta:tr.dataset.track});
 });
 
-/* ---- 5. Forms ---- */
+/* ---- 5. Forms (connected to ayuzhuo8@iikunm.online via FormSubmit AJAX) ---- */
+const FORM_SUBJECTS = {
+  hero_rfq: "【官网新询盘 · 顶部快询】IIKUNM Website RFQ",
+  main_quote: "【官网新询盘 · 详细报价】IIKUNM Website Quote",
+  lp_quote: "【着陆页新询盘】IIKUNM Landing Page RFQ",
+  guide_download: "【官网留资 · 领取降本指南】IIKUNM Guide Lead",
+  exit_offer: "【官网留资 · 免费首件打样】IIKUNM Sample Lead"
+};
+const MAX_UPLOAD_BYTES = 8 * 1024 * 1024; // 8 MB safe limit for email delivery
+
 document.querySelectorAll(".dropzone input[type=file]").forEach(inp=>{
   const dz=inp.closest(".dropzone"), out=dz.querySelector(".file-name");
   inp.addEventListener("change",()=>{
-    if(inp.files.length){ out.style.display="block"; out.textContent="✓ "+[...inp.files].map(f=>f.name).join(", "); track("file_attached"); }
+    if(inp.files.length){
+      const total=[...inp.files].reduce((s,f)=>s+f.size,0);
+      const names=[...inp.files].map(f=>`${f.name} (${(f.size/1048576).toFixed(2)}MB)`).join(", ");
+      out.style.display="block";
+      out.textContent = total > MAX_UPLOAD_BYTES
+        ? `✓ ${names} — >8MB file: contact info sends now; please also email CAD to ${C.email}`
+        : `✓ ${names}`;
+      track("file_attached");
+    }
   });
   ["dragenter","dragover"].forEach(e=>dz.addEventListener(e,()=>dz.classList.add("drag")));
   ["dragleave","drop"].forEach(e=>dz.addEventListener(e,()=>dz.classList.remove("drag")));
 });
+
+function buildLeadFormData(form, includeFiles){
+  const fd = new FormData();
+  const formName = form.dataset.form || "website_form";
+  const emailVal = (form.querySelector("input[type=email]")?.value || "").trim();
+  const subjBase = FORM_SUBJECTS[formName] || "【官网新询盘】IIKUNM Website Lead";
+  fd.append("_subject", emailVal ? `${subjBase} — ${emailVal}` : subjBase);
+  fd.append("_template", "table");
+  fd.append("_captcha", "false");
+  fd.append("_honey", "");
+  if(emailVal) fd.append("_replyto", emailVal);
+
+  const raw = new FormData(form);
+  const attachedFiles = [];
+  for(const [k, v] of raw.entries()){
+    if(v instanceof File){
+      if(v.name && v.size > 0) attachedFiles.push(v);
+    } else if(String(v).trim()){
+      fd.append(k, String(v).trim());
+    }
+  }
+  fd.append("form_source", formName);
+  fd.append("language", currentLang);
+  fd.append("page_url", location.href);
+  fd.append("submitted_at", new Date().toISOString());
+  Object.entries(getAttr()).forEach(([k,v])=>{ if(v) fd.append(k,v); });
+
+  if(attachedFiles.length){
+    const totalBytes = attachedFiles.reduce((s,f)=>s+f.size,0);
+    fd.append("attached_files", attachedFiles.map(f=>`${f.name} (${(f.size/1024).toFixed(1)} KB)`).join(", "));
+    if(includeFiles && totalBytes <= MAX_UPLOAD_BYTES){
+      attachedFiles.forEach(f=>fd.append("attachment", f, f.name));
+    } else if(totalBytes > MAX_UPLOAD_BYTES){
+      fd.append("attachment_note", `Files exceed 8MB email limit (${(totalBytes/1048576).toFixed(2)} MB); reply to buyer to receive CAD files.`);
+    } else {
+      fd.append("attachment_note", "Submitted without binary attachment fallback; reply to buyer to request CAD drawing.");
+    }
+  }
+  return { fd, hasFiles: attachedFiles.length > 0 };
+}
+
+async function postLead(endpoint, fd){
+  const res = await fetch(endpoint, { method: "POST", body: fd, headers: { Accept: "application/json" } });
+  let data = {};
+  try{ data = await res.json(); }catch(_){}
+  const ok = res.ok && (data.success === true || data.success === "true" || data.ok === true);
+  return { ok, status: res.status, data };
+}
+
 document.querySelectorAll("form.js-lead").forEach(form=>{
   let started=false;
   form.addEventListener("input",()=>{ if(!started){ started=true; track("form_start",{form:form.dataset.form}); } });
@@ -203,14 +269,49 @@ document.querySelectorAll("form.js-lead").forEach(form=>{
       f.style.borderColor=bad?"#e06a5e":""; if(bad) ok=false;
     });
     if(!ok){ (form.querySelector("[required][style*='e06a5e']")||email).focus(); return; }
-    const btn=form.querySelector("button[type=submit]"); if(btn){ btn.disabled=true; btn.style.opacity=.7; }
-    const fd=new FormData(form);
-    fd.append("form", form.dataset.form); fd.append("lang", currentLang); fd.append("page", location.href);
-    Object.entries(getAttr()).forEach(([k,v])=>fd.append(k,v));
-    try{ if(C.formEndpoint) await fetch(C.formEndpoint,{method:"POST",body:fd,headers:{Accept:"application/json"}}); }catch(err){ console.warn(err); }
-    form.classList.add("sent");
-    trackLead(form.dataset.form);
-    sessionStorage.setItem("midas_lead","1");
+
+    let errEl = form.querySelector(".form-err");
+    if(errEl) errEl.remove();
+
+    const btn=form.querySelector("button[type=submit]");
+    const origHtml = btn ? btn.innerHTML : "";
+    if(btn){
+      btn.disabled=true; btn.style.opacity=.7;
+      btn.textContent = currentLang==="zh" ? "正在发送至邮箱..." : (currentLang==="ru" ? "Отправка..." : "Sending...");
+    }
+
+    let delivered = false;
+    if(C.formEndpoint){
+      try{
+        const first = buildLeadFormData(form, true);
+        let r = await postLead(C.formEndpoint, first.fd);
+        if(!r.ok && first.hasFiles){
+          // Fallback without binary attachment so buyer's email/specs are never lost
+          const retry = buildLeadFormData(form, false);
+          r = await postLead(C.formEndpoint, retry.fd);
+        }
+        delivered = r.ok;
+      }catch(err){
+        console.warn("Lead submit error:", err);
+      }
+    }
+
+    if(delivered){
+      form.classList.add("sent");
+      trackLead(form.dataset.form);
+      sessionStorage.setItem("midas_lead","1");
+    } else {
+      if(btn){ btn.disabled=false; btn.style.opacity=1; btn.innerHTML=origHtml; }
+      const box = document.createElement("div");
+      box.className = "form-err";
+      const waLink = `https://wa.me/${String(C.whatsapp||"8613760460848").replace(/\D/g,"")}`;
+      box.innerHTML = currentLang==="zh"
+        ? `提交暂时遇阻，请直接发送至 <a href="mailto:${C.email}">${C.email}</a> 或点击 <a href="${waLink}" target="_blank" rel="noopener">WhatsApp</a> 联系我们。`
+        : (currentLang==="ru"
+          ? `Ошибка отправки. Пожалуйста, напишите напрямую на <a href="mailto:${C.email}">${C.email}</a> или в <a href="${waLink}" target="_blank" rel="noopener">WhatsApp</a>.`
+          : `Submission hiccup — please email directly to <a href="mailto:${C.email}">${C.email}</a> or message us on <a href="${waLink}" target="_blank" rel="noopener">WhatsApp</a>.`);
+      form.appendChild(box);
+    }
   });
 });
 
