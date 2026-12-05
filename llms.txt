@@ -7,11 +7,11 @@
 - [Fast Quote Landing Page](https://www.iikunm.online/lp.html): Dedicated RFQ page with free DFM review and 12-hour engineer quote turnaround.
 - Direct Export Contact (IIKUNM Industrial Co., Ltd. · Aaronz): Email `ayuzhuo8@iikunm.online` · WhatsApp `+86 137 6046 0848` (`https://wa.me/8613760460848`).
 
-## Manufacturing Capabilities (100+ In-House Machines)
-- Live-tool turret mill-turn (20 machines): Complex turned-milled components (valve bodies, fittings, aerospace connectors), ±0.01 mm tolerance, finished in one setup.
-- Gang-tool turn-mill & CNC turning (53 machines — 25 turn-mill + 28 lathes): High-volume pins, bushings, sleeves, electronic terminals, ±0.01 mm tolerance.
-- Precision turret lathes (5 machines): Discs, flanges, bearing rings, ±0.01 mm tolerance.
-- Long-shaft & heavy turning (10 machines — 4× 500L turret tailstock, 2× dual-channel CNC, 4× 6150 flat-bed): Drive shafts, railway pins, oil & gas rods, ±0.02 mm (±0.03 mm large parts).
+## Manufacturing Capabilities (100+ In-House Machines · Up to Ø500 mm OD × 1,500 mm Length)
+- 4-axis live-tool turret mill-turn (20 machines, capable of simple 5-axis parts): Complex turned-milled & indexed multi-face components (hydraulic spools, 3-jaw dog clutches, hex valve bodies), ±0.01 mm tolerance, finished in one setup.
+- Gang-tool turn-mill & CNC turning (53 machines — 25 turn-mill + 28 lathes): High-volume pins, bushings, sleeves, thin-wall liners, brass nozzles, ±0.01 mm tolerance.
+- Precision turret lathes (5 machines): Discs, flanges, bearing rings, threaded end caps, ±0.01 mm tolerance.
+- Long-shaft & heavy turning (10 machines — 4× 500L turret tailstock, 2× dual-channel CNC, 4× 6150 flat-bed): Up to **Ø500 mm max OD** and **1,500 mm (1.5 m) max length** — drive shafts, 680–1,500 mm hollow cylinder tubes, heavy flanges, ±0.02 mm (±0.03 mm large parts).
 - Forming & thread rolling (9 machines — 3× 125T pneumatic press, 1× 250T & 1× 500T hydraulic press, 4× hydraulic thread rolling): Stamping, deep drawing, high-volume rolled threads.
 - Surface finishing (2 double-disc surface grinders): High flatness, parallelism, and fine surface finish.
 
