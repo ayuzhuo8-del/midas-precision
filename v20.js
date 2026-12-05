@@ -111,7 +111,7 @@
     }
     if(e.target.closest("#bookAuditBtn")){
       const l = lang();
-      const note = l==="ru" ? "Запрос: 15-минутный онлайн видео-аудит цеха (Telegram / WhatsApp)." : (l==="zh" ? "预约：15分钟视频连线云验厂（查看设备与品质室）。" : "Request: 15-minute live video factory audit (Telegram / WhatsApp).");
+      const note = l==="ru" ? "Запрос: 15-минутный онлайн видео-аудит цеха (WhatsApp)." : (l==="zh" ? "预约：15分钟视频连线云验厂（WhatsApp / 微信查看设备与品质室）。" : "Request: 15-minute live video factory audit (WhatsApp).");
       const msg = document.querySelector("#quote textarea[name='message']");
       if(msg && !msg.value.includes("15")){ msg.value = note + (msg.value ? "\n" + msg.value : ""); msg.style.borderColor="#d1ae6c"; }
       const qEl = document.getElementById("quote");

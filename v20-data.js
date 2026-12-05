@@ -28,7 +28,7 @@ window.MIDAS_V20 = {
       "Расчёт стоимости и сроков за 12 часов (в юанях CNY или рублях RUB)",
       "Поддержка белой/карго авто- и ж/д доставки до вашего склада в РФ (EXW / FCA / DDP)",
       "Полный комплект документов: договор, спецификация, CI, упаковочный лист, паспорт ОТК",
-      "Онлайн видео-аудит цеха (15 мин в Telegram/WhatsApp) до оплаты первого аванса"
+      "Онлайн видео-аудит цеха (15 мин в WhatsApp) до оплаты первого аванса"
     ],
     dual_p_cta: "Записаться на видео-аудит цеха →",
 
@@ -253,7 +253,7 @@ window.MIDAS_V20 = {
     ],
     audit_badge: "实时视频云验厂",
     audit_h: "下单前，15 分钟视频直击迈达斯实景车间",
-    audit_p: "支持 Telegram / WhatsApp / 微信实时视频连线，带您直看 100+ 台机床运行、2.5 次元品质室和成品包装，合作零盲区。",
+    audit_p: "支持 WhatsApp / 微信实时视频连线，带您直看 100+ 台机床运行、2.5 次元品质室和成品包装，合作零盲区。",
     audit_req: [
       ["企业全称", "惠州市迈达斯有限公司"],
       ["工厂坐标", "中国 · 广东省惠州市"],
@@ -288,7 +288,7 @@ window.MIDAS_V20 = {
       "Human-engineered quote within 12 hours (USD / CNY / RUB settlement options)",
       "Worldwide express, air, sea, plus Russia rail & truck freight (EXW / FCA / DDP)",
       "Complete closing package: Contract, Commercial Invoice, Packing List, QC Report",
-      "15-minute live video factory audit on Telegram or WhatsApp before your first deposit"
+      "15-minute live video factory audit on WhatsApp before your first deposit"
     ],
     dual_p_cta: "Book a 15-min live video audit →",
 
@@ -383,7 +383,7 @@ window.MIDAS_V20 = {
     ],
     audit_badge: "LIVE VIDEO FACTORY AUDIT",
     audit_h: "Tour our live CNC floor in 15 minutes over video call",
-    audit_p: "Connect on Telegram or WhatsApp for a live walkthrough of our 100+ machines, 2.5D QC lab, and packing line before any deposit.",
+    audit_p: "Connect on WhatsApp for a live walkthrough of our 100+ machines, 2.5D QC lab, and packing line before any deposit.",
     audit_req: [
       ["Legal Entity", "Huizhou Midas Industrial Co., Ltd."],
       ["Location", "Huizhou, Guangdong, China"],

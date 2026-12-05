@@ -3,8 +3,9 @@
 > Factory-direct precision CNC machining manufacturer in Huizhou, Guangdong, China with 17 years of experience, 100+ in-house CNC & press machines, ±0.01 mm standard tolerance, and 6-gate quality control for global OEMs.
 
 ## Core Pages
-- [Homepage (EN/ZH Bilingual)](https://ayuzhuo8-del.github.io/midas-precision/): Full overview of CNC capabilities, interactive Part Matcher, 6-gate quality control, industries served, FAQ, and instant CAD/PDF RFQ upload.
-- [Fast Quote Landing Page](https://ayuzhuo8-del.github.io/midas-precision/lp.html): Dedicated RFQ page with free DFM review and 12-hour engineer quote turnaround.
+- [Homepage (EN/ZH/RU Trilingual)](https://www.iikunm.online/): Full overview of CNC capabilities, 19 verified shop-floor photos & batch videos, interactive Part Matcher, 6-gate quality control, industries served, FAQ, and instant CAD/PDF RFQ upload.
+- [Fast Quote Landing Page](https://www.iikunm.online/lp.html): Dedicated RFQ page with free DFM review and 12-hour engineer quote turnaround.
+- Direct Export Contact (IIKUNM Industrial Co., Ltd. · Aaronz): Email `ayuzhuo8@iikunm.online` · WhatsApp `+86 137 6046 0848` (`https://wa.me/8613760460848`).
 
 ## Manufacturing Capabilities (100+ In-House Machines)
 - Live-tool turret mill-turn (20 machines): Complex turned-milled components (valve bodies, fittings, aerospace connectors), ±0.01 mm tolerance, finished in one setup.

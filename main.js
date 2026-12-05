@@ -11,7 +11,6 @@ window.MIDAS_CONFIG = Object.assign({
   linkedin: "",       // LinkedIn Insight partner id
   linkedinConv: "",   // LinkedIn conversion id
   yandexMetrika: "",  // Yandex Metrika counter ID for Russia ads, e.g. "12345678"
-  telegram: "midas_precision",        // Telegram username without @
   whatsapp: "8613760460848",          // digits only, with country code (+86 137 6046 0848)
   email: "ayuzhuo8@iikunm.online",
   formEndpoint: ""    // e.g. Formspree / your backend URL. Empty = demo mode
@@ -92,13 +91,9 @@ let matcherIdx = 0;
 
 function updateContactLinks(){
   const dict = I18N[currentLang] || I18N.en;
-  const waUrl = "https://wa.me/"+C.whatsapp+"?text="+encodeURIComponent(dict._wa_text || "Hi MIDAS");
-  const tgUrl = "https://t.me/"+String(C.telegram||"midas_precision").replace(/^@/,"");
+  const waDigits = String(C.whatsapp || "8613760460848").replace(/\D/g, "");
+  const waUrl = "https://wa.me/" + waDigits + "?text=" + encodeURIComponent(dict._wa_text || "Hi Aaronz (IIKUNM / MIDAS), I'd like a quote for precision CNC / stamping parts.");
   document.querySelectorAll(".js-wa").forEach(a=>{ a.href=waUrl; a.target="_blank"; a.rel="noopener"; });
-  document.querySelectorAll(".js-tg").forEach(a=>{
-    a.href=tgUrl; a.target="_blank"; a.rel="noopener";
-    if(a.classList.contains("js-tg-text")) a.textContent="@"+String(C.telegram||"midas_precision").replace(/^@/,"");
-  });
   document.querySelectorAll(".js-mail").forEach(a=>{ a.href="mailto:"+C.email; a.textContent=C.email; });
 }
 
@@ -181,8 +176,6 @@ if(matcherBox){
 }
 
 document.addEventListener("click", e=>{
-  const tg=e.target.closest(".js-tg");
-  if(tg){ track("contact_telegram",{place:tg.dataset.track||"link"}); return; }
   const wa=e.target.closest(".js-wa");
   if(wa){ track("contact_whatsapp",{place:wa.dataset.track||"link"}); return; }
   const tr=e.target.closest("[data-track]");
@@ -265,7 +258,7 @@ document.querySelectorAll(".card").forEach(c=>c.addEventListener("pointermove",e
 
 /* ---- 8. Gentle nudges + scroll depth ---- */
 setTimeout(()=>{
-  const el = currentLang==="ru" ? document.querySelector(".tg") : document.querySelector(".wa");
+  const el = document.querySelector(".wa");
   if(el){ el.classList.add("show-tip"); setTimeout(()=>el.classList.remove("show-tip"),6000); }
 },12000);
 setTimeout(()=>{ const t=document.getElementById("toast"); if(t && !sessionStorage.getItem("midas_lead")){ t.classList.add("show"); setTimeout(()=>t.classList.remove("show"),7000);} },25000);

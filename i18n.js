@@ -5,7 +5,7 @@ window.MIDAS_I18N = {
   en: {
     _title_home: "MIDAS Precision | CNC Machining & Mill-Turn Parts Manufacturer in China — ±0.01mm, Quote in 12h",
     _title_lp: "Precision CNC Machining Parts from China — Free Quote in 12 Hours | MIDAS",
-    _wa_text: "Hi MIDAS, I'd like a quote for a precision part.",
+    _wa_text: "Hi Aaronz (IIKUNM / MIDAS), I'd like a quote for precision CNC / stamping parts.",
 
     topbar: '<span class="pulse"></span><b>Free DFM review</b> + quote within <b>12 hours</b> on every RFQ · New projects this month qualify for <b>free first-article samples</b> <a href="#quote" data-track="topbar_cta">Claim now →</a>',
     lp_topbar: '<span class="pulse"></span>This month: <b>free first-article samples</b> for qualified new projects · Free DFM review on every RFQ',
@@ -166,9 +166,8 @@ window.MIDAS_I18N = {
     fin_eyebrow: "Start your project",
     fin_h2: 'Send a drawing.<br>Get the <span class="serif gold">Midas touch.</span>',
     fin_p: "Free DFM review and a detailed quote within 12 hours. Qualified new projects get first-article samples free this month.",
-    ct_wa: "WhatsApp / WeChat",
-    ct_tg: "Telegram (fast reply)",
-    ct_mail: "Email",
+    ct_wa: "WhatsApp (Direct Chat · Aaronz)",
+    ct_mail: "Export Email (IIKUNM Industrial)",
     ct_addr_k: "Factory", ct_addr_v: "Huizhou, Guangdong, China · Visits welcome",
 
     qc_form_h: "Request a quote", qc_form_p: "Average engineer reply: under 12 hours", qc_badge: "Free DFM",
@@ -180,16 +179,15 @@ window.MIDAS_I18N = {
     qc_btn: 'Get My Free Quote <svg class="arrow"><use href="#i-arrow"/></svg>',
     qc_foot: '<svg><use href="#i-lock"/></svg>Confidential · NDA available · No spam, ever',
     qc_ok_h: "Thank you — request received.",
-    qc_ok_p: "An engineer will send your DFM review & quote within 12 hours. Need it faster? Message us on WhatsApp.",
+    qc_ok_p: 'An engineer will send your DFM review & quote within 12 hours. Need it faster? <a class="js-wa" href="https://wa.me/8613760460848" target="_blank" rel="noopener" style="color:var(--gold-2)">Chat on WhatsApp →</a>',
 
     ft_about: "Huizhou Midas Industrial Co., Ltd. — 17 years of precision CNC machining for global OEMs.",
     ft_h1: "Capabilities", ft_c1: "CNC Mill-Turn", ft_c2: "CNC Turning", ft_c3: "Long-Shaft Machining", ft_c4: "Stamping", ft_c5: "Surface Grinding",
     ft_h2: "Industries", ft_h3: "Company", ft_co4: "Contact",
-    ft_copy: '© <span id="yr"></span> Huizhou Midas Industrial Co., Ltd. All rights reserved.',
+    ft_copy: '© <span id="yr"></span> IIKUNM Industrial Co., Ltd. · Huizhou Midas Manufacturing Base. All rights reserved.',
     ft_legal: "Privacy Policy · Terms",
 
-    wa_tip: "👋 Chat with an engineer",
-    tg_tip: "✈️ Message us on Telegram",
+    wa_tip: "👋 WhatsApp Aaronz · +86 137 6046 0848",
     toast_b: "Free DFM report", toast_s: "Upload a drawing — an engineer reviews it within 12 h.",
     mbar_quote: "Free Quote",
 
@@ -216,7 +214,7 @@ window.MIDAS_I18N = {
     ph_name_s: "Name *", ph_mat: "Material", ph_lp_msg: "Tell us about your part (optional)",
     lp_ffoot: '<svg><use href="#i-lock"/></svg>Confidential · No spam · Reply within 12 h',
     lp_ok_h: "Request received.",
-    lp_ok_p: 'An engineer will send your DFM review & quote within 12 hours. Want it faster? <a class="js-wa" href="#" style="color:var(--gold-2)">Message us on WhatsApp →</a>',
+    lp_ok_p: 'An engineer will send your DFM review & quote within 12 hours. Want it faster? <a class="js-wa" href="https://wa.me/8613760460848" target="_blank" rel="noopener" style="color:var(--gold-2)">Message us on WhatsApp →</a>',
     lp_m_eyebrow: "What we make", lp_m_h2: 'Built for parts that <span class="serif gold">must</span> fit.',
     lp_b1_tag: "20 mill-turn · 53 gang-tool · 5 turret", lp_b1_h: "CNC turning & mill-turn", lp_b1_p: "Valve bodies, fittings, connectors, pins, bushings, flanges — done-in-one setup, ±0.01 mm.",
     lp_b2_tag: "Zero-escape QC", lp_b2_h: "Inspection report with every order",
@@ -267,7 +265,7 @@ window.MIDAS_I18N = {
   zh: {
     _title_home: "迈达斯精密 MIDAS | 17年CNC精密五金机加工源头工厂 — ±0.01mm，12小时出报价",
     _title_lp: "精密CNC车铣加工源头工厂 — 12小时极速报价与免费DFM评审 | 迈达斯精密",
-    _wa_text: "您好迈达斯，我想咨询精密零件加工报价。",
+    _wa_text: "您好 Aaronz（IIKUNM / 迈达斯），我想咨询精密 CNC / 冲压件加工报价。",
 
     topbar: '<span class="pulse"></span>每份询盘享 <b>免费DFM工艺评审</b> + <b>12小时内</b>出报价 · 本月新项目可享 <b>首件免费打样</b> <a href="#quote" data-track="topbar_cta">立即领取 →</a>',
     lp_topbar: '<span class="pulse"></span>本月专享：符合条件的新项目享 <b>首件免费打样</b> · 每份询盘均含免费DFM工艺评审',
@@ -428,9 +426,8 @@ window.MIDAS_I18N = {
     fin_eyebrow: "开启合作",
     fin_h2: '发来图纸，<br>见证<span class="serif gold">迈达斯精度</span>。',
     fin_p: "12 小时内获取免费 DFM 评审与精准报价。本月符合条件的新项目，首件打样免费。",
-    ct_wa: "WhatsApp / 微信直连",
-    ct_tg: "Telegram（俄语/海外直连）",
-    ct_mail: "工程报价邮箱",
+    ct_wa: "WhatsApp 直连（点击添加 Aaronz）",
+    ct_mail: "外贸报价邮箱（IIKUNM Industrial）",
     ct_addr_k: "工厂地址", ct_addr_v: "中国 · 广东省惠州市 · 随时欢迎验厂参观",
 
     qc_form_h: "提交询盘获取报价", qc_form_p: "工程师平均回复时间：12 小时内", qc_badge: "免费 DFM",
@@ -442,16 +439,15 @@ window.MIDAS_I18N = {
     qc_btn: '免费获取工程报价 <svg class="arrow"><use href="#i-arrow"/></svg>',
     qc_foot: '<svg><use href="#i-lock"/></svg>图纸严格保密 · 可签 NDA · 绝无垃圾邮件',
     qc_ok_h: "感谢提交 —— 我们已收到您的询盘。",
-    qc_ok_p: "工程师将在 12 小时内发送 DFM 评估与详细报价。加急项目可直接点击右下角 WhatsApp 联系。",
+    qc_ok_p: '工程师将在 12 小时内发送 DFM 评估与详细报价。加急项目？<a class="js-wa" href="https://wa.me/8613760460848" target="_blank" rel="noopener" style="color:var(--gold-2)">直接 WhatsApp 联系 →</a>',
 
     ft_about: "惠州市迈达斯有限公司 —— 深耕精密五金机加工 17 载，服务全球高端制造业。",
     ft_h1: "核心工艺", ft_c1: "CNC 车铣复合", ft_c2: "精密数控车削", ft_c3: "长轴精密加工", ft_c4: "冲压拉伸", ft_c5: "双平面研磨",
     ft_h2: "服务行业", ft_h3: "关于我们", ft_co4: "联系报价",
-    ft_copy: '© <span id="yr"></span> 惠州市迈达斯有限公司 版权所有。',
+    ft_copy: '© <span id="yr"></span> IIKUNM Industrial Co., Ltd. · 惠州迈达斯精密制造基地 版权所有。',
     ft_legal: "隐私政策 · 服务条款",
 
-    wa_tip: "👋 联系工程师极速报价",
-    tg_tip: "✈️ Telegram 联系工程师",
+    wa_tip: "👋 添加 WhatsApp · +86 137 6046 0848",
     toast_b: "免费 DFM 工艺评审", toast_s: "上传图纸，12 小时内由工程师出具降本建议与报价。",
     mbar_quote: "免费报价",
 
@@ -478,7 +474,7 @@ window.MIDAS_I18N = {
     ph_name_s: "您的称呼 *", ph_mat: "材料牌号", ph_lp_msg: "简述零件要求或目标交期（选填）",
     lp_ffoot: '<svg><use href="#i-lock"/></svg>严格保密 · 12 小时内工程师回复',
     lp_ok_h: "询盘已收到。",
-    lp_ok_p: '工程师将在 12 小时内发送 DFM 评审与报价。加急？<a class="js-wa" href="#" style="color:var(--gold-2)">直接 WhatsApp 沟通 →</a>',
+    lp_ok_p: '工程师将在 12 小时内发送 DFM 评审与报价。加急？<a class="js-wa" href="https://wa.me/8613760460848" target="_blank" rel="noopener" style="color:var(--gold-2)">直接 WhatsApp 沟通 →</a>',
     lp_m_eyebrow: "核心加工范围", lp_m_h2: '专为<span class="serif gold">严苛装配</span>而造的精密零件。',
     lp_b1_tag: "20台车铣复合 · 53台排刀 · 5台刀塔", lp_b1_h: "CNC 精密车削与车铣复合", lp_b1_p: "阀体、接头、连接器、销轴、衬套、法兰——一次装夹成型，精度稳定 ±0.01mm。",
     lp_b2_tag: "不良品零流出", lp_b2_h: "每批订单随货附检测报告",
@@ -529,7 +525,7 @@ window.MIDAS_I18N = {
   ru: {
     _title_home: "MIDAS Precision | Завод точной ЧПУ-обработки в Китае — ±0,01 мм, расчёт за 12 ч",
     _title_lp: "Детали ЧПУ на заказ с завода в Китае — расчёт цены за 12 часов | MIDAS",
-    _wa_text: "Здравствуйте, MIDAS! Хочу запросить расчёт стоимости изготовления деталей по чертежу.",
+    _wa_text: "Здравствуйте, Aaronz (IIKUNM / MIDAS)! Хочу запросить расчёт стоимости изготовления деталей по чертежу.",
 
     topbar: '<span class="pulse"></span><b>Бесплатный DFM-анализ</b> + расчёт цены за <b>12 часов</b> · Новым проектам в этом месяце — <b>первый образец бесплатно</b> <a href="#quote" data-track="topbar_cta">Получить →</a>',
     lp_topbar: '<span class="pulse"></span>В этом месяце: <b>первый образец бесплатно</b> для новых серийных проектов · Бесплатный DFM-анализ каждого чертежа',
@@ -690,9 +686,8 @@ window.MIDAS_I18N = {
     fin_eyebrow: "Начать проект",
     fin_h2: 'Пришлите чертёж.<br>Оцените <span class="serif gold">точность MIDAS.</span>',
     fin_p: "Бесплатный DFM-анализ и подробный заводской расчёт за 12 часов. Для новых серийных проектов в этом месяце — первый образец бесплатно.",
-    ct_wa: "WhatsApp / WeChat",
-    ct_tg: "Telegram (быстрый ответ)",
-    ct_mail: "Почта для чертежей",
+    ct_wa: "WhatsApp (прямой чат · Aaronz)",
+    ct_mail: "Почта для чертежей (IIKUNM)",
     ct_addr_k: "Производство", ct_addr_v: "г. Хуэйчжоу, пров. Гуандун, Китай · Ждём на аудит цеха",
 
     qc_form_h: "Запросить расчёт цены", qc_form_p: "Средний ответ инженера: до 12 часов", qc_badge: "DFM бесплатно",
@@ -704,16 +699,15 @@ window.MIDAS_I18N = {
     qc_btn: 'Получить расчёт цены <svg class="arrow"><use href="#i-arrow"/></svg>',
     qc_foot: '<svg><use href="#i-lock"/></svg>Конфиденциально · NDA по запросу · Без спама',
     qc_ok_h: "Спасибо — заявка получена.",
-    qc_ok_p: "Инженер отправит DFM-анализ и расчёт в течение 12 часов. Нужно срочно? Напишите нам в Telegram или WhatsApp.",
+    qc_ok_p: 'Инженер отправит DFM-анализ и расчёт в течение 12 часов. Нужно срочно? <a class="js-wa" href="https://wa.me/8613760460848" target="_blank" rel="noopener" style="color:var(--gold-2)">Напишите нам в WhatsApp →</a>',
 
     ft_about: "Huizhou Midas Industrial Co., Ltd. — 17 лет точной металлообработки ЧПУ для промышленных предприятий.",
     ft_h1: "Процессы", ft_c1: "Токарно-фрезерная ЧПУ", ft_c2: "Токарная ЧПУ", ft_c3: "Длинные валы", ft_c4: "Штамповка 500Т", ft_c5: "Плоская шлифовка",
     ft_h2: "Отрасли", ft_h3: "Компания", ft_co4: "Контакты",
-    ft_copy: '© <span id="yr"></span> Huizhou Midas Industrial Co., Ltd. Все права защищены.',
+    ft_copy: '© <span id="yr"></span> IIKUNM Industrial Co., Ltd. · Производственная база Huizhou Midas. Все права защищены.',
     ft_legal: "Политика конфиденциальности",
 
-    wa_tip: "👋 Написать инженеру в WhatsApp",
-    tg_tip: "✈️ Написать инженеру в Telegram",
+    wa_tip: "👋 Написать в WhatsApp · +86 137 6046 0848",
     toast_b: "Бесплатный DFM-анализ", toast_s: "Загрузите чертёж — инженер проверит его за 12 ч.",
     mbar_quote: "Расчёт цены",
 
@@ -740,7 +734,7 @@ window.MIDAS_I18N = {
     ph_name_s: "Имя *", ph_mat: "Материал", ph_lp_msg: "Опишите деталь, тираж или требования (необязательно)",
     lp_ffoot: '<svg><use href="#i-lock"/></svg>Конфиденциально · Без спама · Ответ за 12 ч',
     lp_ok_h: "Заявка принята.",
-    lp_ok_p: 'Инженер пришлёт DFM-анализ и расчёт в течение 12 часов. Нужно быстрее? <a class="js-tg" href="#" style="color:var(--gold-2)">Напишите в Telegram →</a>',
+    lp_ok_p: 'Инженер пришлёт DFM-анализ и расчёт в течение 12 часов. Нужно быстрее? <a class="js-wa" href="https://wa.me/8613760460848" target="_blank" rel="noopener" style="color:var(--gold-2)">Напишите нам в WhatsApp →</a>',
     lp_m_eyebrow: "Что мы изготавливаем", lp_m_h2: 'Детали, которые <span class="serif gold">встают</span> с первого раза.',
     lp_b1_tag: "20 токарно-фрезерных · 53 линейных · 5 револьверных", lp_b1_h: "Токарная и токарно-фрезерная ЧПУ", lp_b1_p: "Корпуса клапанов, фитинги, БРС, штифты, втулки, фланцы — за один установ, ±0,01 мм.",
     lp_b2_tag: "Контроль ОТК", lp_b2_h: "Протокол замеров с каждой партией",
