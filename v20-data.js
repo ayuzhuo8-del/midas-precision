@@ -6,6 +6,19 @@
 window.MIDAS_V20 = {
   ru: {
     hero_coord: "23.11°N · 114.41°E · ХУЭЙЧЖОУ · ПРЯМОЙ ЗАВОД",
+    hero_div_pill: '<span class="dot"></span><span><b>IIK</b> — официальный международный коммерческий департамент завода <b>Huizhou Midas</b></span>',
+    hero_cta_div: "Структура IIK × Завод Midas →",
+    hd_tag: "ДОСЬЕ ГРУППЫ · ПРЯМОЙ ЭКСПОРТ",
+    hd_live: "ЦЕХ ХУЭЙЧЖОУ В РАБОТЕ",
+    hd_rows: [
+      ["Коммерч. отдел", "IIK (www.iikunm.online)", true],
+      ["Завод-изготовитель", "Huizhou Midas (17 лет)", true],
+      ["Станочный парк", "100+ ЧПУ · прессы 500Т", false],
+      ["Точность и ОТК", "±0,01 мм · 2.5D ОТК", false],
+      ["Условия ВЭД", "Расчёт 12ч · EXW/FOB/DDP", false]
+    ],
+    hd_note: "IIK — собственный экспортный и коммерческий отдел завода Huizhou Midas. Вы получаете прямую цену цеха без наценки посредников плюс профессиональное сопровождение ВЭД.",
+    hd_cta: "Смотреть 19 реальных фото и видео цеха",
     sp1: "±0,01 мм · H7/h7", sp2: "Ra 0,4–1,6 мкм", sp3: "100+ станков ЧПУ", sp4: "ГОСТ / ISO / DIN", sp5: "ОТК 6 рубежей",
     rfq_drop_s: "STEP, IGES, DWG, КОМПАС-3D, PDF · до 8 МБ",
 
@@ -110,9 +123,40 @@ window.MIDAS_V20 = {
     calc_qtys: ["Образцы 1–50 шт", "Малая серия 100–500", "Серия 500–5 000", "Крупная 5 000+"],
     calc_tols: ["±0,05 мм", "±0,02 мм", "±0,01 мм"],
 
-    org_eyebrow: "SEC.08 // ПРЕДПРИЯТИЕ И ПРОЗРАЧНОСТЬ",
+    org_eyebrow: "SEC.08 // СТРУКТУРА ГРУППЫ И АУДИТ",
     org_h2: '67 штатных специалистов. <span class="serif gold">Реальный</span> завод, открытый для аудита.',
-    org_p: "Никаких виртуальных посредников: стабильная команда управленцев, технологов, контролёров ОТК и обученных операторов в Хуэйчжоу.",
+    org_p: "Никаких виртуальных посредников: стабильная команда завода Huizhou Midas и собственный международный коммерческий департамент IIK.",
+    div_eyebrow: "АРХИТЕКТУРА // ПОЧЕМУ ПОРТАЛ IIK, А ЗАВОД — MIDAS?",
+    div_h3: 'Завод <span class="serif gold">Midas</span> производит детали. Департамент <span class="serif gold">IIK</span> ведёт экспорт и ВЭД.',
+    div_p: "По стандарту крупных промышленных групп производство и международные продажи разделены на два профильных подразделения внутри одной связки: цех полностью сосредоточен на точности и сроках, а коммерческий отдел IIK — на расчётах, DFM, контрактах и доставке.",
+    div_bridge: "ПРЯМАЯ СВЯЗКА<br>БЕЗ ПОСРЕДНИКОВ",
+    div_p1: {
+      code: "ПОДРАЗДЕЛЕНИЕ 01 // КОММЕРЧЕСКИЙ ОТДЕЛ",
+      title: "IIK (IIKUNM Industrial)",
+      sub: "Официальный портал: www.iikunm.online · ayuzhuo8@iikunm.online",
+      items: [
+        "Прямой инженерный расчёт и DFM-анализ за 12 часов (EN / RU / ZH)",
+        "Полный пакет экспортных документов: NDA, контракт, PI, CI, PL, сертификаты",
+        "Международные расчёты (USD / EUR / CNY / RUB) и доставка EXW / FCA / FOB / DDP",
+        "Единый персональный менеджер (Aaronz · WhatsApp) от образца FAI до серийных поставок"
+      ]
+    },
+    div_p2: {
+      code: "ПОДРАЗДЕЛЕНИЕ 02 // ПРОИЗВОДСТВЕННАЯ БАЗА",
+      title: "Завод Huizhou Midas",
+      sub: "Huizhou Midas Industrial Co., Ltd. · 17 лет · Хуэйчжоу, КНР",
+      items: [
+        "Собственный цех 4 000 м²: 100+ станков ЧПУ, линейные автоматы и гидропрессы 500Т",
+        "67 штатных специалистов: 4 технолога с опытом строгой приёмки, 6 контролёров ОТК, 45 операторов",
+        "6 рубежей контроля качества: лаборатория 2.5D, проектор, пневмокалибры, твёрдомер",
+        "Открыт для 15-минутного онлайн видео-аудита по WhatsApp или очного визита"
+      ]
+    },
+    div_verify: [
+      "<b>Портал / Коммерч. отдел:</b> IIK (www.iikunm.online)",
+      "<b>Завод-изготовитель:</b> Huizhou Midas Industrial Co., Ltd.",
+      "<b>Модель цены:</b> 100% заводская прямая себестоимость"
+    ],
     team: [
       ["4", "Руководители производства", "Опыт управления металлообработкой более 15 лет"],
       ["4", "Ведущие инженеры-технологи", "Опыт контроля качества особо ответственных изделий"],
@@ -123,19 +167,32 @@ window.MIDAS_V20 = {
     ],
     audit_badge: "ОНЛАЙН ВИДЕО-АУДИТ ЦЕХА",
     audit_h: "Убедитесь в реальности завода за 15 минут по видеосвязи",
-    audit_p: "Покажем в прямом эфире станочный парк, лабораторию 2.5D ОТК и готовые детали. Никакого риска работать вслепую.",
+    audit_p: "Покажем в прямом эфире станочный парк завода Midas, лабораторию 2.5D ОТК и готовые детали. Никакого риска работать вслепую.",
     audit_req: [
-      ["Юр. наименование", "Huizhou Midas Industrial Co., Ltd."],
-      ["Локация", "г. Хуэйчжоу, пров. Гуандун, КНР"],
+      ["Коммерческий отдел", "IIK (IIKUNM · www.iikunm.online)"],
+      ["Завод-изготовитель", "Huizhou Midas Industrial Co., Ltd."],
+      ["Локация цеха", "г. Хуэйчжоу, пров. Гуандун, КНР"],
       ["Стаж на рынке", "17 лет (прямое производство)"],
-      ["Документы", "NDA · Договор · CI · PL · Отчёт ОТК"],
-      ["Доставка в РФ", "Авто / Ж/Д / Авиа (EXW · FCA · DDP)"]
+      ["Документы и ВЭД", "NDA · Договор · CI · PL · Отчёт ОТК"]
     ],
     audit_cta: "Запросить видео-экскурсию по цеху →"
   },
 
   zh: {
-    hero_coord: "23.11°N · 114.41°E · 广东惠州 · 17年源头实体工厂",
+    hero_coord: "23.11°N · 114.41°E · 惠州迈达斯实厂 × IIK 商务部",
+    hero_div_pill: '<span class="dot"></span><span><b>IIK（www.iikunm.online）</b>· 惠州<b>迈达斯精密制造工厂</b>直属国际商务部</span>',
+    hero_cta_div: "了解 IIK × 迈达斯直营架构 →",
+    hd_tag: "集团产销直营档案 · DIRECT EXPORT",
+    hd_live: "惠州实厂正常排产中",
+    hd_rows: [
+      ["直属国际商务部", "IIK（www.iikunm.online）", true],
+      ["实体制造工厂", "惠州市迈达斯有限公司（17年）", true],
+      ["自有核心产线", "100+ 台CNC · 500T深拉伸", false],
+      ["公差与实验室", "±0.01 mm · 2.5次元全检", false],
+      ["外贸商务响应", "12h 核价 · 全球合规出口", false]
+    ],
+    hd_note: "IIK 为惠州迈达斯实体工厂直属国际商务部：工厂专注 100+ 台设备精加工与 6 道品控，IIK 专责海外工程对接、合规出口单证与全球门到门交付，无中间商加价。",
+    hd_cta: "查看 19 项车间全景与实拍成品",
     sp1: "±0.01mm · H7/h7", sp2: "Ra 0.4–1.6", sp3: "100+ 台自有设备", sp4: "GOST / ISO / DIN", sp5: "6道全流程品控",
     rfq_drop_s: "支持 STEP / IGES / DWG / KOMPAS-3D / PDF · 最大 8MB",
 
@@ -240,32 +297,76 @@ window.MIDAS_V20 = {
     calc_qtys: ["打样 1–50 件", "小批 100–500 件", "中批 500–5,000 件", "大批 5,000+ 件"],
     calc_tols: ["±0.05 mm", "±0.02 mm", "±0.01 mm"],
 
-    org_eyebrow: "SEC.08 // 实力团队与透明验厂",
-    org_h2: '67 人稳定实产团队，随时接受<span class="serif gold">视频与实地</span>验厂。',
-    org_p: "绝非空壳贸易公司：4,000 余平方现代化厂区，从管理层、军工背景技师到一线熟手全员稳定在岗。",
+    org_eyebrow: "SEC.08 // 产销一体架构与透明验厂",
+    org_h2: '迈达斯实厂制造 × <span class="serif gold">IIK</span> 国际商务部，前店后厂直供全球。',
+    org_p: "绝非转手加价的贸易中介：后端为 4,000㎡ 惠州迈达斯实体工厂，前端为直属国际商务部 IIK，所有报价、工程评审与出货全程透明直连。",
+    div_eyebrow: "CORPORATE ARCHITECTURE // 为什么官网是 IIK，工厂叫迈达斯？",
+    div_h3: '<span class="serif gold">迈达斯</span>专注 100+ 台设备精密实产，<span class="serif gold">IIK</span> 专责直属国际商务与全球交付。',
+    div_p: "采用国际工业制造集团通行的“实体生产基地 + 独立国际商务部”直营模式：惠州迈达斯厂区 100% 聚焦 CNC 车铣、500T 冲压与 6 道品控，IIK 国际商务部专责海外客户 DFM 工程对接、12 小时核价、合规出口单证与多币种收汇，让您既拿源头出厂价，又享专业外贸交付体验。",
+    div_bridge: "厂部直连<br>零中间商",
+    div_p1: {
+      code: "DIVISION 01 // 工厂直属国际商务部",
+      title: "IIK（IIKUNM 国际商务部）",
+      sub: "官方网站：www.iikunm.online · 报价邮箱：ayuzhuo8@iikunm.online",
+      items: [
+        "12 小时内直连工艺团队出具 DFM 降本建议与出厂直供报价（中/英/俄三语）",
+        "独立负责出口合规单证：NDA 保密协议、形式发票 PI、商业发票 CI、装箱单 PL",
+        "支持多币种结算（USD / EUR / CNY / RUB）及全球 EXW / FOB / DDP 门到门交付",
+        "专属海外商务负责人（Aaronz · WhatsApp 直连）从首件打样跟进至大货复购"
+      ]
+    },
+    div_p2: {
+      code: "DIVISION 02 // 17 年实体精密制造基地",
+      title: "惠州市迈达斯有限公司（迈达斯工厂）",
+      sub: "Huizhou Midas Industrial Co., Ltd. · 广东惠州 · 临近深圳港",
+      items: [
+        "自有 4,000㎡ 现代化厂区，实配 100+ 台动力刀塔车铣、排刀机及 500T 油压深拉伸设备",
+        "67 人稳定实产团队：4 名军工级经验高级技师、6 名专职品检、45 名熟手操作员",
+        "独立品质实验室配备 2.5 次元影像仪、投影仪、气动量仪、硬度与粗糙度仪",
+        "支持随时预约 15 分钟 WhatsApp 实时视频云验厂或亲临惠州厂区实地考察"
+      ]
+    },
+    div_verify: [
+      "<b>官方商务门户：</b>IIK（www.iikunm.online）",
+      "<b>实体制造工厂：</b>惠州市迈达斯有限公司（Midas）",
+      "<b>合作性质：</b>工厂直属国际商务部 · 源头出厂直供"
+    ],
     team: [
       ["4 名", "上级管理人员", "全面应变能力，具备 15 年以上五金加工管理经验"],
       ["4 名", "高级技术师", "具备军工产品品质与复杂工艺技术经验"],
       ["6 名", "专职品质检验", "精通 2.5 次元、气动仪等各类精密测量手法"],
       ["8 名", "储备技师", "均有 3 年及以上跟班调机与稳定生产经验"],
       ["45 名", "熟手操作员", "全员经过专业培训，具备 2 年以上一线实操经验"],
-      ["4,000 m²", "自有生产厂区", "广东惠州实体厂区，100 余台机加设备 + 独立品质室"]
+      ["4,000 m²", "自有生产厂区", "惠州迈达斯实体厂区，100 余台机加设备 + 独立品质室"]
     ],
     audit_badge: "实时视频云验厂",
     audit_h: "下单前，15 分钟视频直击迈达斯实景车间",
-    audit_p: "支持 WhatsApp / 微信实时视频连线，带您直看 100+ 台机床运行、2.5 次元品质室和成品包装，合作零盲区。",
+    audit_p: "由 IIK 商务部为您安排 WhatsApp / 微信实时视频连线，直看迈达斯 100+ 台机床运行、2.5 次元品质室和成品包装，合作零盲区。",
     audit_req: [
-      ["企业全称", "惠州市迈达斯有限公司"],
-      ["工厂坐标", "中国 · 广东省惠州市"],
-      ["行业深耕", "17 年精密五金机加工"],
-      ["商务单证", "NDA · 合同 · CI · PL · 全检报告"],
-      ["中俄物流", "卡航 / 铁运 / 空海运 (EXW·FCA·DDP)"]
+      ["直属商务部", "IIK（IIKUNM · www.iikunm.online）"],
+      ["实体工厂全称", "惠州市迈达斯有限公司（Midas）"],
+      ["工厂坐标", "中国 · 广东省惠州市（近深圳港）"],
+      ["行业深耕", "17 年精密五金机加工实产"],
+      ["单证与交付", "NDA · PI/CI/PL · 2.5D 报告 · 全球直发"]
     ],
     audit_cta: "立即预约 15 分钟视频验厂 →"
   },
 
   en: {
-    hero_coord: "23.11°N · 114.41°E · HUIZHOU · DIRECT FACTORY",
+    hero_coord: "23.11°N · 114.41°E · HUIZHOU MIDAS PLANT × IIK EXPORT",
+    hero_div_pill: '<span class="dot"></span><span><b>IIK (www.iikunm.online)</b> — Official Global Commercial &amp; Export Division of <b>Huizhou Midas Factory</b></span>',
+    hero_cta_div: "IIK × Midas Group Structure →",
+    hd_tag: "DIRECT GROUP DOSSIER · EXPORT DESK",
+    hd_live: "HUIZHOU PLANT LIVE",
+    hd_rows: [
+      ["Commercial Div.", "IIK (www.iikunm.online)", true],
+      ["Manufacturing Plant", "Huizhou Midas (17 Yrs)", true],
+      ["In-House Capacity", "100+ CNC · 500T Press", false],
+      ["Tolerance & Lab", "±0.01 mm · 2.5D CMM", false],
+      ["Export Commercial SLA", "12h Quote · EXW / FOB / DDP", false]
+    ],
+    hd_note: "IIK is the dedicated overseas commercial & export department of Huizhou Midas Factory — factory-direct pricing backed by responsive international engineering, customs, and global logistics.",
+    hd_cta: "Explore 19 Real Shop-Floor Proofs",
     sp1: "±0.01 mm · H7/h7", sp2: "Ra 0.4–1.6 µm", sp3: "100+ CNC Machines", sp4: "ISO / DIN / GOST", sp5: "6-Gate QC Lab",
     rfq_drop_s: "STEP, IGES, DWG, KOMPAS-3D, PDF · up to 8MB",
 
@@ -370,26 +471,57 @@ window.MIDAS_V20 = {
     calc_qtys: ["Prototype 1–50 pcs", "Small 100–500 pcs", "Medium 500–5,000", "Volume 5,000+ pcs"],
     calc_tols: ["±0.05 mm", "±0.02 mm", "±0.01 mm"],
 
-    org_eyebrow: "SEC.08 // FACTORY & TEAM",
-    org_h2: '67 in-house specialists. <span class="serif gold">Real</span> factory, open for audit.',
-    org_p: "No shell trading office — a dedicated manufacturing team across 4,000+ m² in Huizhou, Guangdong.",
+    org_eyebrow: "SEC.08 // CORPORATE ARCHITECTURE & AUDIT",
+    org_h2: 'Huizhou Midas Plant × <span class="serif gold">IIK</span> Global Commercial Division.',
+    org_p: "Not a trading middleman — an integrated 4,000 m² precision manufacturing plant in Huizhou paired with its dedicated international commercial and export division.",
+    div_eyebrow: "CORPORATE ARCHITECTURE // WHY IIK PORTAL & HUIZHOU MIDAS FACTORY",
+    div_h3: 'Huizhou Midas manufactures your parts. <span class="serif gold">IIK</span> runs global commercial &amp; export delivery.',
+    div_p: "Following the standard structure of export-oriented industrial groups, our Huizhou Midas plant focuses 100% on machining, tooling, and 6-gate QC, while our dedicated Commercial Department — IIK (www.iikunm.online) — handles global DFM quoting, export compliance, multi-currency billing, and door-to-door logistics with zero trading markup.",
+    div_bridge: "DIRECT GROUP<br>ZERO MIDDLEMAN",
+    div_p1: {
+      code: "DIVISION 01 // COMMERCIAL & EXPORT DEPT.",
+      title: "IIK (IIKUNM Industrial)",
+      sub: "Official Portal: www.iikunm.online · ayuzhuo8@iikunm.online",
+      items: [
+        "12-hour engineering quoting & free DFM review across English, Russian, and Chinese",
+        "Full export compliance & documentation: NDA, Proforma Invoice (PI), CI, Packing List, CO",
+        "Multi-currency settlement (USD / EUR / CNY / RUB) & worldwide EXW / FOB / DDP delivery",
+        "Single dedicated account director (Aaronz · WhatsApp) from prototype FAI to repeat production"
+      ]
+    },
+    div_p2: {
+      code: "DIVISION 02 // 17-YEAR MANUFACTURING BASE",
+      title: "Huizhou Midas Factory",
+      sub: "Huizhou Midas Industrial Co., Ltd. · Huizhou, Guangdong (Near Shenzhen Port)",
+      items: [
+        "4,000 m² in-house floor with 100+ live-tool mill-turn, gang-tool CNC & 500T hydraulic presses",
+        "67 permanent staff: 4 military-grade senior technicians, 6 QC inspectors & 45 trained operators",
+        "Dedicated 6-gate metrology lab: 2.5D vision CMM, profile projector, air gauges & hardness testers",
+        "Open anytime for 15-minute live WhatsApp video floor audits or in-person factory visits"
+      ]
+    },
+    div_verify: [
+      "<b>Official Commercial Portal:</b> IIK (www.iikunm.online)",
+      "<b>Manufacturing Plant:</b> Huizhou Midas Industrial Co., Ltd.",
+      "<b>Pricing Model:</b> 100% Factory-Direct · Integrated Export Division"
+    ],
     team: [
       ["4", "Senior Managers", "15+ years hands-on precision machining management"],
       ["4", "Senior Technicians", "Military-grade quality & complex process expertise"],
       ["6", "QC Inspectors", "Full incoming, 30-min patrol & 2.5D lab inspection"],
       ["8", "Backup Technicians", "3+ years shift setup and process optimization"],
       ["45", "Skilled Operators", "Professionally trained with 2+ years CNC experience"],
-      ["4,000 m²", "Manufacturing Floor", "100+ in-house machines & dedicated metrology lab"]
+      ["4,000 m²", "Manufacturing Floor", "Huizhou Midas plant: 100+ machines & metrology lab"]
     ],
     audit_badge: "LIVE VIDEO FACTORY AUDIT",
-    audit_h: "Tour our live CNC floor in 15 minutes over video call",
-    audit_p: "Connect on WhatsApp for a live walkthrough of our 100+ machines, 2.5D QC lab, and packing line before any deposit.",
+    audit_h: "Tour our live Huizhou Midas CNC floor in 15 minutes",
+    audit_p: "Arranged directly by IIK Commercial Dept. over WhatsApp video — walk through our 100+ machines, 2.5D QC lab, and packing line live before any deposit.",
     audit_req: [
-      ["Legal Entity", "Huizhou Midas Industrial Co., Ltd."],
-      ["Location", "Huizhou, Guangdong, China"],
+      ["Commercial Dept.", "IIK (IIKUNM · www.iikunm.online)"],
+      ["Manufacturing Plant", "Huizhou Midas Industrial Co., Ltd."],
+      ["Factory Location", "Huizhou, Guangdong (Near Shenzhen Port)"],
       ["Track Record", "17 years direct precision manufacturing"],
-      ["Documents", "NDA · Contract · CI · PL · QC Report"],
-      ["Logistics", "Express / Air / Sea / RU Rail & Truck"]
+      ["Documents & Trade", "NDA · PI/CI/PL · 2.5D QC · EXW/FOB/DDP"]
     ],
     audit_cta: "Book a 15-min live video tour →"
   }

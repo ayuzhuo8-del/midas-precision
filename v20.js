@@ -51,6 +51,38 @@
     // Production & Lead-Time Estimator
     renderEstimator();
 
+    // Hero Executive Dossier rows
+    const hdRows = document.getElementById("hdRows");
+    if(hdRows && d.hd_rows){
+      hdRows.innerHTML = d.hd_rows.map(r=>`<li${r[2]?' class="hd-highlight"':''}><span>${r[0]}</span><span>${r[1]}</span></li>`).join("");
+    }
+
+    // Corporate Architecture Pillars (IIK Commercial Division x Huizhou Midas Factory)
+    const corpPillars = document.getElementById("corpPillars");
+    if(corpPillars && d.div_p1 && d.div_p2){
+      corpPillars.innerHTML = `
+        <div class="corp-pillar is-iik">
+          <span class="cp-code">${d.div_p1.code}</span>
+          <h4>${d.div_p1.title}</h4>
+          <span class="cp-sub">${d.div_p1.sub}</span>
+          <ul>${d.div_p1.items.map(x=>`<li>${x}</li>`).join("")}</ul>
+        </div>
+        <div class="corp-bridge" aria-hidden="true">
+          <div class="corp-bridge-icon">⇄</div>
+          <span>${d.div_bridge || "DIRECT GROUP"}</span>
+        </div>
+        <div class="corp-pillar">
+          <span class="cp-code">${d.div_p2.code}</span>
+          <h4>${d.div_p2.title}</h4>
+          <span class="cp-sub">${d.div_p2.sub}</span>
+          <ul>${d.div_p2.items.map(x=>`<li>${x}</li>`).join("")}</ul>
+        </div>`;
+    }
+    const corpVerify = document.getElementById("corpVerifyBar");
+    if(corpVerify && d.div_verify){
+      corpVerify.innerHTML = d.div_verify.map(x=>`<span>${x}</span>`).join("");
+    }
+
     // Enterprise Team + Requisites
     const teamGrid = document.getElementById("teamCards");
     if(teamGrid && d.team){
