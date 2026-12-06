@@ -1,17 +1,17 @@
 :root{
   --bg:#ffffff;
-  --bg2:#f5f7fa;
-  --bg3:#eef2f7;
-  --dark:#0f172a;
-  --line:#e2e8f0;
-  --line-2:#cbd5e1;
-  --line-gold:#bfdbfe;
-  --text:#0f172a;
-  --muted:#475569;
-  --gold:#1d4ed8;
-  --gold2:#1e40af;
-  --ok:#047857;
-  --radius:10px;
+  --bg2:#f7f7f5;
+  --bg3:#efefec;
+  --dark:#111315;
+  --line:#e4e6ea;
+  --line-2:#cfd4dc;
+  --line-gold:#bdd4ea;
+  --text:#111315;
+  --muted:#5a616e;
+  --gold:#0b3d6b;
+  --gold2:#082e52;
+  --ok:#0f766e;
+  --radius:8px;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;overflow-x:clip;background:var(--bg);color:var(--text)}
