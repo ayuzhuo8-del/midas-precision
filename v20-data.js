@@ -7,7 +7,7 @@ window.MIDAS_V20 = {
   ru: {
     hero_coord: "23.11°N · 114.41°E · ХУЭЙЧЖОУ · ПРЯМОЙ ЗАВОД",
     hero_div_pill: '<span class="dot"></span><span><b>IIK</b> — официальный международный коммерческий департамент завода <b>Huizhou Midas</b></span>',
-    hero_cta_div: "Структура IIK × Завод Midas →",
+    hero_cta_div: "8 отраслевых решений →",
     hd_tag: "ДОСЬЕ ГРУППЫ · ПРЯМОЙ ЭКСПОРТ",
     hd_live: "ЦЕХ ХУЭЙЧЖОУ В РАБОТЕ",
     hd_rows: [
@@ -182,7 +182,7 @@ window.MIDAS_V20 = {
   zh: {
     hero_coord: "23.11°N · 114.41°E · 惠州迈达斯实厂 × IIK 商务部",
     hero_div_pill: '<span class="dot"></span><span><b>IIK（www.iikunm.online）</b>· 惠州<b>迈达斯精密制造工厂</b>直属国际商务部</span>',
-    hero_cta_div: "了解 IIK × 迈达斯直营架构 →",
+    hero_cta_div: "查看 8 大行业方案 →",
     hd_tag: "集团产销直营档案 · DIRECT EXPORT",
     hd_live: "惠州实厂正常排产中",
     hd_rows: [
@@ -357,7 +357,7 @@ window.MIDAS_V20 = {
   en: {
     hero_coord: "23.11°N · 114.41°E · HUIZHOU MIDAS PLANT × IIK EXPORT",
     hero_div_pill: '<span class="dot"></span><span><b>IIK (www.iikunm.online)</b> — Official Global Commercial &amp; Export Division of <b>Huizhou Midas Factory</b></span>',
-    hero_cta_div: "IIK × Midas Group Structure →",
+    hero_cta_div: "Explore 8 Solutions →",
     hd_tag: "DIRECT GROUP DOSSIER · EXPORT DESK",
     hd_live: "HUIZHOU PLANT LIVE",
     hd_rows: [

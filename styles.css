@@ -666,3 +666,62 @@ a.ind-link:hover{border-color:rgba(212,175,55,.45)}
   .sol-banner{padding:16px}
   .sol-banner .btn{width:100%}
 }
+
+
+/* ============ VISUAL COMFORT & SWISS-INDUSTRIAL ERGONOMICS POLISH ============ */
+:root{
+  --bg:#080a0f;
+  --bg-2:#0f1219;
+  --text:#f2f4f8;
+  --muted:#b0b8c7;
+  --line:rgba(255,255,255,.085);
+  --line-2:rgba(255,255,255,.14);
+}
+body{line-height:1.65;background:radial-gradient(1100px 560px at 78% -8%,rgba(212,175,55,.075),transparent 62%),var(--bg)}
+.hero{padding:92px 0 84px}
+.hero-meta-bar{margin-bottom:20px}
+.hero h1{font-size:clamp(36px,4.1vw,54px);line-height:1.1;letter-spacing:-.025em;margin-bottom:20px}
+html[lang^="zh"] .hero h1{font-size:clamp(32px,3.7vw,48px);line-height:1.16;letter-spacing:.01em}
+.hero-sub{font-size:16.5px;line-height:1.68;max-width:560px;color:#c3cbd9;margin-bottom:24px}
+.hero-sub strong{color:#fff;font-weight:600}
+.spec-ribbon{gap:9px;margin-bottom:28px}
+.spec-pill{padding:7px 12px;border-radius:8px;font-size:11.5px;background:rgba(15,18,25,.85)}
+.hero-dossier{
+  background:linear-gradient(180deg,rgba(19,23,32,.92),rgba(13,16,23,.92));
+  border-color:rgba(212,175,55,.26);
+  box-shadow:0 24px 60px rgba(0,0,0,.52), inset 0 1px 0 rgba(240,214,138,.18);
+  padding:26px 26px 22px;
+}
+.hd-rows li{padding:10px 0;font-size:13.2px}
+.hd-thumbs img{border-radius:8px;aspect-ratio:16/10;object-fit:cover;border:1px solid rgba(255,255,255,.1)}
+.quote-card{
+  background:linear-gradient(180deg,#121621,#0d1018);
+  border:1px solid rgba(212,175,55,.28);
+  box-shadow:0 24px 56px rgba(0,0,0,.45), inset 0 1px 0 rgba(240,214,138,.16);
+}
+.quote-card .input, .rfq-bar .input, .magnet-form .input{
+  background:rgba(255,255,255,.045);
+  border:1px solid rgba(255,255,255,.15);
+  color:#f5f7fb;
+  transition:border-color .18s ease, box-shadow .18s ease, background .18s ease;
+}
+.quote-card .input::placeholder, .rfq-bar .input::placeholder, .magnet-form .input::placeholder{color:#8e97a8}
+.quote-card .input:focus, .rfq-bar .input:focus, .magnet-form .input:focus{
+  background:rgba(255,255,255,.07);
+  border-color:rgba(212,175,55,.65);
+  box-shadow:0 0 0 3px rgba(212,175,55,.14);
+}
+.quote-card .dropzone{
+  background:rgba(212,175,55,.05);
+  border:1.5px dashed rgba(212,175,55,.4);
+  border-radius:12px;
+  transition:.2s ease;
+}
+.quote-card .dropzone:hover{background:rgba(212,175,55,.09);border-color:rgba(240,214,138,.7)}
+.section-head p{color:#b4bccb;line-height:1.7}
+.card{border-radius:14px}
+.card p{color:#b0b8c7;line-height:1.65}
+@media (max-width:640px){
+  .hero{padding:64px 0 56px}
+  .hero h1,html[lang="ru"] .hero h1{font-size:32px;line-height:1.12}
+}
