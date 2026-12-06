@@ -18,6 +18,8 @@
 - [Mining DTH Hammer Cylinders, Pistons & Alloy Steel Sleeves](https://www.iikunm.online/solutions/mining-dth-hammer-cnc-parts/): Heavy 42CrMo4 / 20CrNiMo / 35CrMo alloy steel turning up to Ø500 × 1,500 mm with API/buttress threads and heat-treat control.
 - [316L Stainless Steel & Brass Valves, Nozzles & Marine Fittings](https://www.iikunm.online/solutions/316l-stainless-valves-food-marine/): 53 high-speed gang-tool lathes + 20 mill-turn centers for Ra 0.8 sanitary filling nozzles, marine hydraulic fittings, and CW614N/C3604 hex brass valve bodies.
 - [Thin-Wall Liners, Slotted Sleeves & Double-Disc Ground Bearing Rings](https://www.iikunm.online/solutions/thin-wall-sleeves-bearing-rings/): Distortion-free turning down to 0.5 mm wall thickness using full-wrap soft jaws + 2 in-house double-disc surface grinders holding ±0.005–0.01 mm parallelism.
+- [Direct China CNC Factory vs. Online CNC Brokers (Honest Comparison)](https://www.iikunm.online/solutions/china-direct-cnc-vs-online-brokers/): Side-by-side OEM evaluation of factory-direct CNC turning & 500T forming vs. online marketplaces and local shops on pricing, repeatability, and NDA IP control.
+- [500T Deep Drawing vs. Billet CNC Turning Break-Even Cost Calculator](https://www.iikunm.online/solutions/500t-deep-drawing-vs-cnc-turning-cost/): Interactive engineering calculator computing tooling NRE payback and unit savings across OD, depth, alloy, and annual volume.
 
 ## Manufacturing Capabilities (100+ In-House Machines · Up to Ø500 mm OD × 1,500 mm Length)
 - 4-axis live-tool turret mill-turn (20 machines, capable of simple 5-axis parts): Complex turned-milled & indexed multi-face components (hydraulic spools, 3-jaw dog clutches, hex valve bodies), ±0.01 mm tolerance, finished in one setup.
