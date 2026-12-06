@@ -8,20 +8,8 @@
   const AJAX_URL = "https://formsubmit.co/ajax/" + FORMSUBMIT_TOKEN;
   const MAX_BYTES = 8 * 1024 * 1024;
 
-  /* ---------- 19 REAL SHOP-FLOOR ASSETS (UNRETOUCHED) ---------- */
+  /* ---------- 19 REAL SHOP-FLOOR ASSETS (UNRETOUCHED, MUSEUM SHOWROOM ORDER) ---------- */
   const GALLERY = [
-    { cat: "hyd", type: "img", img: "assets/real/part-long-hollow-shaft.jpg", tag: "Ø500×1,500mm · HYDRAULICS",
-      en: ["Long Hollow Cylinder Barrel (680–1,500 mm)", "Precision bored alloy steel hollow tube with stepped internal threads and protective EPE sleeve packing."],
-      zh: ["680–1,500 mm 超长精密空心缸筒", "合金钢深孔精镗与端面内螺纹加工，出厂逐支珍珠棉套管保护，适配液压油缸与重型避震。"],
-      ru: ["Длинная полая гильза цилиндра (680–1 500 мм)", "Прецизионная расточка легированной трубы с резьбой и защитной упаковкой из вспененного полиэтилена."] },
-    { cat: "500t", type: "img", img: "assets/real/part-500t-flanged-housing.jpg", tag: "500T PRESS + CNC",
-      en: ["500T Deep-Drawn Flanged Pump Housing", "Multi-stage 500-ton hydraulic deep drawing followed by in-house CNC flange facing and bolt-circle drilling."],
-      zh: ["500T 液压深拉伸法兰泵壳", "厂内 500 吨液压机多道拉伸成型，直接转入 CNC 车床精车法兰密封面与钻孔攻牙。"],
-      ru: ["Фланцевый корпус насоса (пресс 500Т + ЧПУ)", "Глубокая гидравлическая вытяжка 500Т с последующей чистовой ЧПУ-обработкой фланца на том же заводе."] },
-    { cat: "mill", type: "img", img: "assets/real/part-spool-valve.jpg", tag: "4-AXIS MILL-TURN · ±0.01mm",
-      en: ["Multi-Land Hydraulic Spool Valve", "Sharp metering lands and O-ring seal grooves finished in one chucking on our 4-axis mill-turn line."],
-      zh: ["多台肩高精度液压滑阀芯（±0.01 mm）", "四轴动力刀塔一次装夹车铣成型，保证各密封台肩同轴度 ≤0.01 mm 与清晰节流棱边。"],
-      ru: ["Многопоясковый золотник гидроклапана (±0,01 мм)", "Токарно-фрезерная обработка за один установ с жёсткой соосностью и острыми кромками."] },
     { cat: "mill", type: "video", img: "assets/real/vid-05-complex-millturn-shaft.jpg", vid: "assets/real/vid-05-complex-millturn-shaft.mp4", tag: "BATCH VIDEO · 4-AXIS",
       en: ["Complex Mill-Turn Drive Shafts", "Batch of stepped alloy shafts with milled flats, cross-drilled oil bores, and tight bearing journals."],
       zh: ["四轴车铣复合多特征传动轴（批量实拍）", "外圆台阶、扁位铣削、径向油孔与退刀槽一次装夹完工，适配变速箱与工业传动。"],
@@ -30,10 +18,22 @@
       en: ["Zero-Ovality Thin-Wall Mirror Liners", "Distortion-free thin-wall stainless liners machined with full-wrap soft jaws to Ra 0.4–0.8 μm."],
       zh: ["零椭圆超薄壁镜面不锈钢缸套（批量实拍）", "采用整圆软爪与低切削力精镗工艺，内孔镜面 Ra 0.4–0.8 μm，专供屏蔽泵与电机定子套。"],
       ru: ["Тонкостенные зеркальные гильзы без овальности", "Чистовая расточка тонкостенной нержавейки до Ra 0,4–0,8 мкм для герметичных насосов."] },
+    { cat: "500t", type: "img", img: "assets/real/part-500t-flanged-housing.jpg", tag: "500T PRESS + CNC",
+      en: ["500T Deep-Drawn Flanged Pump Housing", "Multi-stage 500-ton hydraulic deep drawing followed by in-house CNC flange facing and bolt-circle drilling."],
+      zh: ["500T 液压深拉伸法兰泵壳", "厂内 500 吨液压机多道拉伸成型，直接转入 CNC 车床精车法兰密封面与钻孔攻牙。"],
+      ru: ["Фланцевый корпус насоса (пресс 500Т + ЧПУ)", "Глубокая гидравлическая вытяжка 500Т с последующей чистовой ЧПУ-обработкой фланца на том же заводе."] },
     { cat: "fluid", type: "video", img: "assets/real/vid-09-brass-hex-valve-body.jpg", vid: "assets/real/vid-09-brass-hex-valve-body.mp4", tag: "BATCH VIDEO · FLUID CONTROL",
       en: ["Hex Brass Multi-Port Valve Bodies", "High-volume CW614N/C3604 brass valve bodies with crisp BSPP/NPT threads and burr-free cross ports."],
       zh: ["六角黄铜多孔液压/气动阀体（批量实拍）", "六角棒料直接上机车铣复合，内交叉流道无毛刺，100% 螺纹通止规全检。"],
       ru: ["Шестигранные латунные корпуса клапанов", "Серийная обработка из шестигранника с чистыми каналами и контролем резьбы калибрами."] },
+    { cat: "hyd", type: "img", img: "assets/real/part-long-hollow-shaft.jpg", tag: "Ø500×1,500mm · HYDRAULICS",
+      en: ["Long Hollow Cylinder Barrel (680–1,500 mm)", "Precision bored alloy steel hollow tube with stepped internal threads and protective EPE sleeve packing."],
+      zh: ["680–1,500 mm 超长精密空心缸筒", "合金钢深孔精镗与端面内螺纹加工，出厂逐支珍珠棉套管保护，适配液压油缸与重型避震。"],
+      ru: ["Длинная полая гильза цилиндра (680–1 500 мм)", "Прецизионная расточка легированной трубы с резьбой и защитной упаковкой из вспененного полиэтилена."] },
+    { cat: "thin", type: "video", img: "assets/real/vid-02-bearing-rings.jpg", vid: "assets/real/vid-02-bearing-rings.mp4", tag: "BATCH VIDEO · DOUBLE-DISC GRIND",
+      en: ["Ground Steel Bearing Rings & Bushings", "Turned on turret lathes and finish-ground on double-disc grinders to ±0.005–0.01 mm parallelism."],
+      zh: ["精密轴承环与双端面精磨套圈（批量实拍）", "刀塔车削配厂内双端面磨床一次双面精磨，厚度与平行度稳定达 ±0.005–0.01 mm。"],
+      ru: ["Прецизионные кольца подшипников", "Токарная обработка и двухстороннее шлифование с параллельностью ±0,005–0,01 мм."] },
     { cat: "mill", type: "video", img: "assets/real/vid-01-3jaw-clutch.jpg", vid: "assets/real/vid-01-3jaw-clutch.mp4", tag: "BATCH VIDEO · TRANSMISSION",
       en: ["3-Jaw Dog Clutch Couplings", "Symmetric jaw teeth milled via C-axis live tooling for agricultural PTO and industrial gearboxes."],
       zh: ["三爪牙嵌式离合器齿套（批量实拍）", "C 轴动力头等分精铣端面三爪，齿面平滑对称，用于农机 PTO 与工业减速箱。"],
@@ -50,14 +50,14 @@
       en: ["Alloy Steel Square-Drive Torque Hubs", "High-strength 42CrMo4 drive hubs engineered for hydraulic torque wrenches and heavy power transmission."],
       zh: ["高强合金钢内方孔扭矩驱动毂（批量实拍）", "42CrMo4 合金钢车铣+精密内方加工，适配液压扭矩扳手与高载荷传动机构。"],
       ru: ["Силовые ступицы с квадратным приводом", "Легированная сталь 42CrMo4 для гидравлических гайковёртов и тяжёлых приводов."] },
-    { cat: "thin", type: "video", img: "assets/real/vid-02-bearing-rings.jpg", vid: "assets/real/vid-02-bearing-rings.mp4", tag: "BATCH VIDEO · DOUBLE-DISC GRIND",
-      en: ["Ground Steel Bearing Rings & Bushings", "Turned on turret lathes and finish-ground on double-disc grinders to ±0.005–0.01 mm parallelism."],
-      zh: ["精密轴承环与双端面精磨套圈（批量实拍）", "刀塔车削配厂内双端面磨床一次双面精磨，厚度与平行度稳定达 ±0.005–0.01 mm。"],
-      ru: ["Прецизионные кольца подшипников", "Токарная обработка и двухстороннее шлифование с параллельностью ±0,005–0,01 мм."] },
     { cat: "hyd", type: "video", img: "assets/real/vid-07-threaded-endcaps.jpg", vid: "assets/real/vid-07-threaded-endcaps.mp4", tag: "BATCH VIDEO · THREADING",
       en: ["Heavy Precision Threaded End Caps", "Concentric multi-start and fine-pitch internal threads checked via profile projector and Go/No-Go gauges."],
       zh: ["高同心度内螺纹油缸端盖/矿山接头（批量实拍）", "端面密封槽与精密内螺纹一次加工完成，投影仪与螺纹规双重检验。"],
       ru: ["Прецизионные резьбовые крышки цилиндров", "Высокая соосность и контроль профиля резьбы на оптическом проекторе."] },
+    { cat: "mill", type: "img", img: "assets/real/part-spool-valve.jpg", tag: "4-AXIS MILL-TURN · ±0.01mm",
+      en: ["Multi-Land Hydraulic Spool Valve", "Sharp metering lands and O-ring seal grooves finished in one chucking on our 4-axis mill-turn line."],
+      zh: ["多台肩高精度液压滑阀芯（±0.01 mm）", "四轴动力刀塔一次装夹车铣成型，保证各密封台肩同轴度 ≤0.01 mm 与清晰节流棱边。"],
+      ru: ["Многопоясковый золотник гидроклапана (±0,01 мм)", "Токарно-фрезерная обработка за один установ с жёсткой соосностью и острыми кромками."] },
     { cat: "hyd", type: "img", img: "assets/real/part-long-shaft-measure.jpg", tag: "IN-PROCESS QC",
       en: ["Long-Shaft Dimensional Verification", "Every 30 minutes our QC patrol verifies overall length, cross-hole position, and OD runout at the machine."],
       zh: ["长轴车间现场尺寸复核实拍", "每 30 分钟巡检实测总长、外径跳动与横孔位置，出货随附 2.5D 影像仪检测单。"],
@@ -99,7 +99,13 @@
       hero_h1: "Custom CNC Turning, 4-Axis Mill-Turn & 500T Deep Drawing.",
       hero_lead: "Direct from our 17-year Huizhou factory: <strong>100+ in-house machines</strong> handling parts up to <strong>Ø500 × 1,500 mm</strong> at <strong>±0.01 mm</strong>, backed by 2.5D CMM metrology and 12-hour engineer DFM quoting.",
       hero_cta1: "Upload CAD Drawing", hero_cta2: "Download 6-Page Machine Deck (PDF)",
-      m1: "Direct OEM Plant", m2: "In-House Machines", m3: "Standard Tolerance", m4: "Engineer DFM Quote",
+      m1: "Direct OEM Plant", m2: "In-House Machines", m3: "Standard Tolerance", m4: "Engineer DFM Quote", m5: "Max Machining Envelope",
+      fb_k: "Single-Facility Vertical Integration",
+      fb_h: "From 500T Deep-Drawn Blank to ±0.01 mm Finished Assembly.",
+      fb_p: "Eliminate multi-vendor handoffs and tolerance stack-ups. Heavy stamping, CNC turning, 4-axis milling, thread rolling, double-disc grinding, and 2.5D CMM inspection run under one roof in Huizhou.",
+      fb_s1_l: "Standard", fb_s2_l: "Material Certs", fb_s3_l: "Facility", fb_s4_l: "Export Port",
+      fac_bar_l: "HUIZHOU MIDAS INDUSTRIAL CO., LTD. · 4,000 M² PRODUCTION HALL",
+      fac_bar_r: "100+ ACTIVE MACHINES · 67 STAFF · 60 MIN TO SHENZHEN PORT",
       hero_cap_main: "Huizhou Midas Plant · 4,000 m² Shop Floor",
       hero_cap_meta: "67 Staff · 60 min to Shenzhen Port",
       hero_cap_1: "500T Deep Drawing + Secondary CNC", hero_cap_2: "4-Axis Mill-Turn Spools (±0.01 mm)",
@@ -250,7 +256,13 @@
       hero_h1: "精密数控车铣、四轴复合与 500T 液压深拉伸源头工厂",
       hero_lead: "惠州 17 年实厂直产：自有 <strong>100+ 台精密设备</strong>，覆盖最大 <strong>Ø500 × 1,500 mm</strong> 重型长轴与 <strong>±0.01 mm</strong> 精密件，配备 2.5D 影像仪全检，12 小时出工程师 DFM 报价。",
       hero_cta1: "上传图纸获取报价", hero_cta2: "下载 6 页工厂与设备手册 (PDF)",
-      m1: "实体源头工厂", m2: "自有 CNC 与压机", m3: "常规稳定精度", m4: "工程师 DFM 核价",
+      m1: "实体源头工厂", m2: "自有 CNC 与压机", m3: "常规稳定精度", m4: "工程师 DFM 核价", m5: "最大加工包络",
+      fb_k: "全工序厂内闭环制造",
+      fb_h: "从 500T 深拉毛坯到 ±0.01 mm 精加工成品，零外协周转。",
+      fb_p: "彻底省去冲压厂、机加厂、磨床厂之间的多次转运与基准误差。惠州 4,000 m² 单一厂区内一站式完成深拉伸、数控车铣、滚丝、双端面精磨与 2.5D 影像仪终检。",
+      fb_s1_l: "执行标准", fb_s2_l: "材质证明", fb_s3_l: "实厂规模", fb_s4_l: "出口口岸",
+      fac_bar_l: "惠州市迈达斯有限公司 · 4,000 m² 现代化精密生产车间",
+      fac_bar_r: "100+ 台自有设备 · 67 名员工 · 距深圳港 60 分钟车程",
       hero_cap_main: "惠州迈达斯实景 · 4,000 m² 现代化车间",
       hero_cap_meta: "67 名员工 · 距深圳港 60 分钟",
       hero_cap_1: "500T 液压深拉 + 厂内 CNC 二次精车", hero_cap_2: "四轴车铣复合液压滑阀 (±0.01 mm)",
@@ -401,7 +413,13 @@
       hero_h1: "Токарно-фрезерная ЧПУ-обработка и гидравлическая вытяжка 500Т.",
       hero_lead: "Напрямую с 17-летнего завода в Хуэйчжоу: <strong>100+ собственных станков</strong> для деталей до <strong>Ø500 × 1 500 мм</strong> с допуском <strong>±0,01 мм</strong>, контролем 2.5D КИМ и расчётом с DFM за 12 часов.",
       hero_cta1: "Загрузить чертёж", hero_cta2: "Скачать презентацию завода (PDF)",
-      m1: "Прямой завод OEM", m2: "Собственных станков", m3: "Стандартный допуск", m4: "Расчёт и DFM",
+      m1: "Прямой завод OEM", m2: "Собственных станков", m3: "Стандартный допуск", m4: "Расчёт и DFM", m5: "Макс. габарит",
+      fb_k: "Полный цикл на одном заводе",
+      fb_h: "От заготовки пресса 500Т до чистовой детали ±0,01 мм.",
+      fb_p: "Без потерь на переброску между подрядчиками: глубокая вытяжка 500Т, ЧПУ-токарка, 4-осевое фрезерование, накатка резьбы, шлифование и контроль 2.5D КИМ под одной крышей в Хуэйчжоу.",
+      fb_s1_l: "Стандарты", fb_s2_l: "Сертификаты", fb_s3_l: "Площадь", fb_s4_l: "Порт отгрузки",
+      fac_bar_l: "HUIZHOU MIDAS INDUSTRIAL CO., LTD. · ЦЕХ 4 000 М²",
+      fac_bar_r: "100+ СТАНКОВ · 67 СОТРУДНИКОВ · 60 МИН ДО ПОРТА ШЭНЬЧЖЭНЬ",
       hero_cap_main: "Цех Huizhou Midas · 4 000 м²",
       hero_cap_meta: "67 сотрудников · 60 мин до порта Шэньчжэнь",
       hero_cap_1: "Глубокая вытяжка 500Т + ЧПУ", hero_cap_2: "4-осевые золотники (±0,01 мм)",
@@ -574,12 +592,14 @@
     setPh("fName", d.ph.name); setPh("fEmail", d.ph.email); setPh("fComp", d.ph.comp);
     setPh("fCountry", d.ph.country); setPh("fQty", d.ph.qty); setPh("fMsg", d.ph.msg);
 
-    // Capabilities 4-pillar grid
+    // Capabilities 4-pillar architectural hairline grid
     const cg = document.getElementById("capGrid");
-    if (cg) cg.innerHTML = d.caps.map(c => `
+    const capCounts = ["20", "53", "10", "11"];
+    if (cg) cg.innerHTML = d.caps.map((c, idx) => `
       <article class="cap-item">
         <div>
           <span class="cap-num">${c[0]}</span>
+          <span class="cap-big">${capCounts[idx] || ""}</span>
           <h3>${c[1]}</h3>
           <p>${c[2]}</p>
         </div>
