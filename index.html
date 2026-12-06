@@ -21,37 +21,73 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,400;1,500&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&family=Noto+Serif+SC:wght@500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <script type="application/ld+json">
-[
-  {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "IIK (IIKUNM Industrial Co., Ltd.) — Global Commercial Division of Huizhou Midas Industrial Co., Ltd.",
-    "alternateName": ["IIK", "IIK × MIDAS", "Huizhou Midas Industrial Co., Ltd.", "MIDAS Precision"],
-    "url": "https://www.iikunm.online/",
-    "email": "ayuzhuo8@iikunm.online",
-    "telephone": "+86-137-6046-0848",
-    "image": "https://www.iikunm.online/assets/hero.jpg",
-    "numberOfEmployees": { "@type": "QuantitativeValue", "value": 67 },
-    "address": { "@type": "PostalAddress", "addressLocality": "Huizhou", "addressRegion": "Guangdong", "addressCountry": "CN" },
-    "description": "IIK (www.iikunm.online) is the official international commercial and export division of Huizhou Midas Industrial Co., Ltd., a 17-year precision CNC machining and 500T stamping factory in Huizhou, China with 100+ in-house machines (up to Ø500 mm OD × 1,500 mm length, 4-axis live-tool mill-turn capable of simple 5-axis parts), ±0.01 mm standard tolerance, GOST/ISO/DIN materials, and 6-gate 2.5D CMM QC."
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "IIK × MIDAS — Factory Commercial Portal",
-    "url": "https://www.iikunm.online/"
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      { "@type": "Question", "name": "What's your minimum order quantity?", "acceptedAnswer": { "@type": "Answer", "text": "No MOQ for prototypes and first articles. For production, our gang-tool and turret lines are most cost-effective from a few hundred to hundreds of thousands of pieces." } },
-      { "@type": "Question", "name": "What tolerances can you hold?", "acceptedAnswer": { "@type": "Answer", "text": "±0.01 mm standard on our mill-turn, gang-tool and turret lines; ±0.02 mm on long-shaft and dual-channel machines; ±0.03 mm on large flat-bed parts." } },
-      { "@type": "Question", "name": "Which materials and standards do you support?", "acceptedAnswer": { "@type": "Answer", "text": "Stainless steels (12Х18Н10Т/304, 316L), carbon & alloy steels (St45, 40Cr/40Х), aluminum (6061, D16T, 7075), brass (LS59-1), titanium (VT6) and POM/PTFE across GOST, ISO and DIN." } },
-      { "@type": "Question", "name": "Will my drawings be kept confidential?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We sign your NDA before you send files. Drawings are accessed only by our engineering and QC team." } }
-    ]
-  }
-]
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.iikunm.online/#organization",
+      "name": "IIK (IIKUNM Industrial Co., Ltd.) — Global Commercial Division of Huizhou Midas Industrial Co., Ltd.",
+      "alternateName": ["IIK", "IIK × MIDAS", "Huizhou Midas Industrial Co., Ltd.", "MIDAS Precision"],
+      "url": "https://www.iikunm.online/",
+      "logo": "https://www.iikunm.online/assets/favicon.svg",
+      "image": "https://www.iikunm.online/assets/hero.jpg",
+      "email": "ayuzhuo8@iikunm.online",
+      "telephone": "+86-137-6046-0848",
+      "numberOfEmployees": { "@type": "QuantitativeValue", "value": 67 },
+      "address": { "@type": "PostalAddress", "addressLocality": "Huizhou", "addressRegion": "Guangdong", "addressCountry": "CN" },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "ayuzhuo8@iikunm.online",
+        "telephone": "+86-137-6046-0848",
+        "availableLanguage": ["en", "zh", "ru"]
+      },
+      "knowsAbout": [
+        "Precision CNC Turning",
+        "4-Axis Live-Tool Mill-Turn Machining",
+        "500T Hydraulic Deep Drawing",
+        "Long Shaft CNC Machining up to Ø500mm x 1500mm",
+        "Hydraulic Cylinder Barrels and Spool Valves",
+        "Mining DTH Hammer Alloy Steel Parts",
+        "316L Stainless Steel Sanitary Nozzles",
+        "Double-Disc Surface Grinding"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "IIK × Midas Precision CNC & 500T Stamping Solutions",
+        "url": "https://www.iikunm.online/solutions/",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Hydraulic Cylinder Barrels & Spool Valves Machining (Ø500×1500mm)", "url": "https://www.iikunm.online/solutions/hydraulic-cylinder-barrels-machining/" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "500T Hydraulic Deep Drawn Pump & Filter Housings", "url": "https://www.iikunm.online/solutions/500t-deep-drawn-pump-housings/" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "4-Axis Live-Tool CNC Mill-Turn Shafts & Clutches", "url": "https://www.iikunm.online/solutions/4-axis-mill-turn-shafts-manifolds/" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mining DTH Hammer Cylinders & Alloy Steel Sleeves", "url": "https://www.iikunm.online/solutions/mining-dth-hammer-cnc-parts/" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "316L Stainless & Brass Fluid Valves & Nozzles", "url": "https://www.iikunm.online/solutions/316l-stainless-valves-food-marine/" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Thin-Wall Liners, Slotted Sleeves & Ground Bearing Rings", "url": "https://www.iikunm.online/solutions/thin-wall-sleeves-bearing-rings/" } }
+        ]
+      },
+      "description": "IIK (www.iikunm.online) is the official international commercial and export division of Huizhou Midas Industrial Co., Ltd., a 17-year precision CNC machining and 500T stamping factory in Huizhou, China with 100+ in-house machines (up to Ø500 mm OD × 1,500 mm length, 4-axis live-tool mill-turn capable of simple 5-axis parts), ±0.01 mm standard tolerance, GOST/ISO/DIN materials, and 6-gate 2.5D CMM QC."
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.iikunm.online/#website",
+      "name": "IIK × MIDAS — Factory Commercial Portal",
+      "url": "https://www.iikunm.online/",
+      "publisher": { "@id": "https://www.iikunm.online/#organization" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "What's your minimum order quantity?", "acceptedAnswer": { "@type": "Answer", "text": "No MOQ for prototypes and first articles. For production, our gang-tool and turret lines are most cost-effective from a few hundred to hundreds of thousands of pieces." } },
+        { "@type": "Question", "name": "What tolerances can you hold?", "acceptedAnswer": { "@type": "Answer", "text": "±0.01 mm standard on our 20 four-axis mill-turn, 53 gang-tool and 5 turret lines; ±0.02 mm on long-shaft machines up to Ø500 mm × 1,500 mm; ±0.005–0.01 mm flatness on double-disc grinders." } },
+        { "@type": "Question", "name": "Which materials and standards do you support?", "acceptedAnswer": { "@type": "Answer", "text": "Stainless steels (304/12Х18Н10Т, 316L), carbon & alloy steels (C45/1045, 42CrMo4/4140, 20CrNiMo, St52), aluminum (6061, 7075), brass (CW614N/C3604), bronze (C95400), titanium (Ti-6Al-4V) and POM/PTFE across DIN, ISO, ASTM and GOST." } },
+        { "@type": "Question", "name": "How fast is your lead time?", "acceptedAnswer": { "@type": "Answer", "text": "Quotes with free DFM review are returned within 12 hours. Prototypes ship in 7–12 business days; repeat production orders run 18–28 days depending on surface treatment." } },
+        { "@type": "Question", "name": "Will my drawings be kept confidential?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We sign your mutual NDA before you send files. Drawings are accessed only by our Huizhou engineering and QC team." } },
+        { "@type": "Question", "name": "How do you ship and what payment terms do you accept?", "acceptedAnswer": { "@type": "Answer", "text": "Worldwide delivery via DHL/FedEx/UPS express, air freight, or ocean freight (EXW, FOB Shenzhen, CIF, DDP). Standard T/T bank transfer; flexible terms for repeat OEM accounts." } }
+      ]
+    }
+  ]
+}
 </script>
 </head>
 <body>
@@ -556,12 +592,12 @@
       <h2 data-i18n="faq_h2">Questions buyers <span class="serif gold">ask</span> first.</h2>
     </div>
     <div class="faq reveal">
-      <details open><summary data-i18n="faq1_q">What's your minimum order quantity?<i></i></summary><p data-i18n="faq1_a"></p></details>
-      <details><summary data-i18n="faq2_q">What tolerances can you hold?<i></i></summary><p data-i18n="faq2_a"></p></details>
-      <details><summary data-i18n="faq3_q">Which materials do you machine?<i></i></summary><p data-i18n="faq3_a"></p></details>
-      <details><summary data-i18n="faq4_q">How fast is your lead time?<i></i></summary><p data-i18n="faq4_a"></p></details>
-      <details><summary data-i18n="faq5_q">Will my drawings be kept confidential?<i></i></summary><p data-i18n="faq5_a"></p></details>
-      <details><summary data-i18n="faq6_q">How do you ship and what payment terms do you accept?<i></i></summary><p data-i18n="faq6_a"></p></details>
+      <details open><summary data-i18n="faq1_q">What's your minimum order quantity?<i></i></summary><p data-i18n="faq1_a">No MOQ for prototypes and first-article samples. For serial production, our 53 gang-tool and 20 mill-turn lines scale cleanly from 100 to 100,000+ pieces.</p></details>
+      <details><summary data-i18n="faq2_q">What tolerances can you hold?<i></i></summary><p data-i18n="faq2_a">±0.01 mm standard on our 4-axis mill-turn, gang-tool and turret lines; ±0.02 mm on heavy/long-shaft machines up to Ø500 mm × 1,500 mm; ±0.005–0.01 mm flatness on double-disc surface grinders.</p></details>
+      <details><summary data-i18n="faq3_q">Which materials do you machine?<i></i></summary><p data-i18n="faq3_a">Stainless steels (304, 316L, 17-4PH), carbon &amp; alloy steels (C45/1045, 42CrMo4/4140, 20CrNiMo, ST52), aluminum (6061, 7075), brass (CW614N/C3604), C95400 bronze, Ti-6Al-4V and POM/PTFE across DIN, ISO, ASTM and GOST.</p></details>
+      <details><summary data-i18n="faq4_q">How fast is your lead time?<i></i></summary><p data-i18n="faq4_a">Engineer quote with free DFM review within 12 hours. Prototypes ship in 7–12 business days with FAI report; batch production runs 18–28 days depending on heat treat or plating.</p></details>
+      <details><summary data-i18n="faq5_q">Will my drawings be kept confidential?<i></i></summary><p data-i18n="faq5_a">Yes. We sign your mutual NDA prior to CAD file transfer. Drawings remain strictly within our Huizhou engineering and QC team.</p></details>
+      <details><summary data-i18n="faq6_q">How do you ship and what payment terms do you accept?<i></i></summary><p data-i18n="faq6_a">Global express (DHL/FedEx/UPS), air, or sea freight from Shenzhen Port (EXW, FOB, CIF, DDP). T/T wire transfer with flexible repeat-OEM terms.</p></details>
     </div>
   </div>
 </section>
@@ -612,9 +648,9 @@
   <div class="container">
     <div class="foot-grid">
       <div><a href="#" class="logo"><span class="logo-mark">IIK</span><span>IIK<span class="logo-sep">×</span><span class="logo-factory">MIDAS</span><small>EXPORT DIV. · MIDAS PLANT</small></span></a><p class="about" data-i18n="ft_about">IIK (www.iikunm.online) is the official global commercial &amp; export division of Huizhou Midas Industrial Co., Ltd. — 17 years of precision CNC &amp; 500T stamping.</p></div>
-      <div><h6 data-i18n="ft_h1">Capabilities</h6><ul><li><a href="#capabilities" data-i18n="ft_c1">CNC Mill-Turn</a></li><li><a href="#capabilities" data-i18n="ft_c2">CNC Turning</a></li><li><a href="#capabilities" data-i18n="ft_c3">Long-Shaft Machining</a></li><li><a href="#capabilities" data-i18n="ft_c4">Stamping</a></li><li><a href="#capabilities" data-i18n="ft_c5">Surface Grinding</a></li></ul></div>
-      <div><h6 data-i18n="ft_h2">Industries</h6><ul><li><a href="#industries" data-i18n="ind1_h">Hydraulics</a></li><li><a href="#industries" data-i18n="ind2_h">Pneumatics</a></li><li><a href="#industries" data-i18n="ind3_h">Railway</a></li><li><a href="#industries" data-i18n="ind4_h">Medical</a></li><li><a href="#industries" data-i18n="ind5_h">Oil &amp; Gas</a></li></ul></div>
-      <div><h6 data-i18n="ft_h3">Company</h6><ul><li><a href="#division" data-i18n="nav_factory">IIK × Midas</a></li><li><a href="#materials">GOST / ISO</a></li><li><a href="#quality" data-i18n="nav_qc">Quality</a></li><li><a href="#quote" data-i18n="ft_co4">Contact</a></li></ul></div>
+      <div><h6 data-i18n="ft_h1">Capabilities</h6><ul><li><a href="/solutions/">All Engineering Solutions →</a></li><li><a href="/solutions/hydraulic-cylinder-barrels-machining/">Hydraulic Barrels (Ø500×1.5m)</a></li><li><a href="/solutions/500t-deep-drawn-pump-housings/">500T Deep Drawn Housings</a></li><li><a href="/solutions/4-axis-mill-turn-shafts-manifolds/">4-Axis Mill-Turn Shafts</a></li><li><a href="/solutions/thin-wall-sleeves-bearing-rings/">Thin-Wall Liners &amp; Rings</a></li></ul></div>
+      <div><h6 data-i18n="ft_h2">Vertical Solutions</h6><ul><li><a href="/solutions/mining-dth-hammer-cnc-parts/">Mining DTH Hammer Parts</a></li><li><a href="/solutions/316l-stainless-valves-food-marine/">316L Valves &amp; Marine Fittings</a></li><li><a href="#industries" data-i18n="ind1_h">Hydraulics &amp; Valves</a></li><li><a href="#real-gallery">19 Shop-Floor Proofs</a></li><li><a href="/assets/IIK-Midas-CNC-DFM-Cost-Reduction-Guide.pdf" target="_blank" rel="noopener">Free 8-Page DFM PDF</a></li></ul></div>
+      <div><h6 data-i18n="ft_h3">Company</h6><ul><li><a href="#division" data-i18n="nav_factory">IIK × Midas</a></li><li><a href="#materials">GOST / ISO</a></li><li><a href="#quality" data-i18n="nav_qc">Quality</a></li><li><a href="/lp.html">Fast Quote Desk</a></li><li><a href="#quote" data-i18n="ft_co4">Contact</a></li></ul></div>
     </div>
     <div class="giant">IIK · MIDAS</div>
     <div class="foot-bottom"><span data-i18n="ft_copy">© <span id="yr"></span> IIK (IIKUNM Industrial Co., Ltd.) — Global Commercial Division of Huizhou Midas Industrial Co., Ltd. All rights reserved.</span><button type="button" class="legal-link" id="openLegalBtn" data-i18n="ft_legal">Privacy Policy · NDA &amp; Terms</button></div>

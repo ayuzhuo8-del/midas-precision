@@ -1,11 +1,21 @@
 # IIK × MIDAS (Official Global Commercial Division of Huizhou Midas Industrial Co., Ltd.)
 
-> IIK (www.iikunm.online / IIKUNM Industrial Co., Ltd.) is the official international commercial and export division of Huizhou Midas Industrial Co., Ltd. — a 17-year factory-direct precision CNC machining & 500T stamping plant in Huizhou, Guangdong, China with 100+ in-house machines, ±0.01 mm standard tolerance, and 6-gate 2.5D CMM quality control.
+> IIK (www.iikunm.online / IIKUNM Industrial Co., Ltd.) is the official international commercial and export division of Huizhou Midas Industrial Co., Ltd. — a 17-year factory-direct precision CNC machining & 500T hydraulic deep-drawing plant in Huizhou, Guangdong, China with 100+ in-house machines (up to Ø500 mm OD × 1,500 mm length, 4-axis live-tool mill-turn capable of simple 5-axis parts), ±0.01 mm standard tolerance, and 6-gate 2.5D CMM quality control.
 
 ## Core Pages
 - [Homepage (EN/ZH/RU Trilingual)](https://www.iikunm.online/): Full overview of CNC capabilities, 19 verified shop-floor photos & batch videos, interactive Part Matcher, 6-gate quality control, industries served, FAQ, and instant CAD/PDF RFQ upload.
+- [Engineering Solutions Hub](https://www.iikunm.online/solutions/): Directory of all 6 specialized CNC & 500T hydraulic forming engineering solutions.
 - [Fast Quote Landing Page](https://www.iikunm.online/lp.html): Dedicated RFQ page with free DFM review and 12-hour engineer quote turnaround.
+- [8-Page CNC & 500T DFM Cost-Reduction Whitepaper (PDF)](https://www.iikunm.online/assets/IIK-Midas-CNC-DFM-Cost-Reduction-Guide.pdf): Practical tolerance, process selection, and material DFM playbook.
 - Direct Export Contact (IIKUNM Industrial Co., Ltd. · Aaronz): Email `ayuzhuo8@iikunm.online` · WhatsApp `+86 137 6046 0848` (`https://wa.me/8613760460848`).
+
+## Specialized Engineering Solution Pages (Hub & Spoke)
+- [Hydraulic Cylinder Barrels, Piston Rods & Spool Valves](https://www.iikunm.online/solutions/hydraulic-cylinder-barrels-machining/): Up to Ø500 mm OD × 1,500 mm length on 10 long-shaft lathes & 20 four-axis mill-turn centers; ±0.01 mm spools, EN 10204 3.1 certs.
+- [500T Hydraulic Deep Drawn Pump & Filter Housings](https://www.iikunm.online/solutions/500t-deep-drawn-pump-housings/): In-house 500T & 250T hydraulic deep drawing + secondary CNC flange/bore turning under one roof; 40%–65% lower unit cost vs. billet CNC at 1,000+ pcs.
+- [4-Axis Live-Tool CNC Mill-Turn Shafts, Clutches & Hubs](https://www.iikunm.online/solutions/4-axis-mill-turn-shafts-manifolds/): 20 four-axis live-tool turret mill-turn centers (simple 5-axis capable) for 3-jaw dog clutches, square-drive hubs, and multi-port shafts in one setup.
+- [Mining DTH Hammer Cylinders, Pistons & Alloy Steel Sleeves](https://www.iikunm.online/solutions/mining-dth-hammer-cnc-parts/): Heavy 42CrMo4 / 20CrNiMo / 35CrMo alloy steel turning up to Ø500 × 1,500 mm with API/buttress threads and heat-treat control.
+- [316L Stainless Steel & Brass Valves, Nozzles & Marine Fittings](https://www.iikunm.online/solutions/316l-stainless-valves-food-marine/): 53 high-speed gang-tool lathes + 20 mill-turn centers for Ra 0.8 sanitary filling nozzles, marine hydraulic fittings, and CW614N/C3604 hex brass valve bodies.
+- [Thin-Wall Liners, Slotted Sleeves & Double-Disc Ground Bearing Rings](https://www.iikunm.online/solutions/thin-wall-sleeves-bearing-rings/): Distortion-free turning down to 0.5 mm wall thickness using full-wrap soft jaws + 2 in-house double-disc surface grinders holding ±0.005–0.01 mm parallelism.
 
 ## Manufacturing Capabilities (100+ In-House Machines · Up to Ø500 mm OD × 1,500 mm Length)
 - 4-axis live-tool turret mill-turn (20 machines, capable of simple 5-axis parts): Complex turned-milled & indexed multi-face components (hydraulic spools, 3-jaw dog clutches, hex valve bodies), ±0.01 mm tolerance, finished in one setup.
@@ -16,25 +26,21 @@
 - Surface finishing (2 double-disc surface grinders): High flatness, parallelism, and fine surface finish.
 
 ## Quality Control & Metrology
-- 6-gate process: incoming material inspection (third-party material certs available), engineered setup + first-article inspection (FAI), 1-hour supervised launch with 100% key-dimension checks, 30-minute full-dimension patrol with full-day quarantine on any deviation, final 100% QC lab inspection for critical parts, and anti-rust/protective packaging.
+- 6-gate process: incoming material inspection (EN 10204 3.1 / third-party material certs available), engineered setup + first-article inspection (FAI), 1-hour supervised launch with 100% key-dimension checks, 30-minute full-dimension patrol with full-day quarantine on any deviation, final 100% QC lab inspection for critical parts, and VCI anti-rust / blister-tray protective packaging.
 - Measuring instruments: 2.5D vision measuring system, profile projector, custom pneumatic air gauges, hardness tester, surface roughness tester, micrometers, height gauges, calipers.
-- Team: 67 professionals including 4 senior managers (15+ yrs), 4 senior process technicians with zero-defect OEM metrology experience, 6 QC inspectors, 8 backup technicians, and 45 trained operators.
-
-## Industries Served
-- Hydraulics & Cartridge Valves, Power Transmission (3-Jaw Clutches & Gearboxes), Pneumatics & Brass Fluid Control, Heavy & Agricultural Machinery (500T Deep Drawing), Shock Absorbers & 680 mm Cylinder Tubes, Industrial Pumps & Electric Motor Liners, Railway & Commercial Vehicles.
+- Team: 67 professionals including 4 senior managers (15+ yrs), 4 senior process technicians, 6 QC inspectors, 8 backup technicians, and 45 trained operators.
 
 ## Commercial Terms
-- Location: Huizhou, Guangdong, China (4,000+ m² factory floor).
+- Location: Huizhou, Guangdong, China (4,000+ m² factory floor, 60 min from Shenzhen Port).
 - MOQ: No MOQ for prototypes/first articles; scalable to hundreds of thousands of pieces.
 - Quote turnaround: Within 12 hours with free DFM (Design for Manufacturability) review.
-- IP protection: NDA signed on request before drawing transfer.
-- Shipping: Worldwide via DHL/FedEx/UPS, air, or sea freight (EXW, FOB, DDP).
+- IP protection: Mutual NDA signed on request before drawing transfer.
+- Shipping: Worldwide via DHL/FedEx/UPS, air, or sea freight (EXW, FOB Shenzhen, DDP).
 
 ## Russian / GOST Material Equivalents Supported
 - Stainless: 12Х18Н10Т (AISI 304), 10Х17Н13М2Т (AISI 316L), 20Х13/40Х13 (AISI 420), 14Х17Н2 (AISI 431)
-- Carbon & Alloy Steel: Сталь 45 (AISI 1045), 40Х (40Cr), Сталь 20 (AISI 1020), А12 (12L14)
+- Carbon & Alloy Steel: Сталь 45 (AISI 1045), 40Х (40Cr), 42CrMo4 (4140), Сталь 20 (AISI 1020), А12 (12L14)
 - Aluminum: АД33 (6061-T6), Д16Т (2024-T4), В95 (7075-T6)
-- Copper/Brass/Bronze: ЛС59-1 (C36000), БрАЖ9-4 (C95400), М1 (C11000)
+- Copper/Brass/Bronze: ЛС59-1 (C36000 / CW614N), БрАЖ9-4 (C95400), М1 (C11000)
 - Titanium & Plastics: ВТ6 (Ti-6Al-4V), ПОМ-С (Delrin), Фторопласт Ф-4 (PTFE)
 - Drawing formats accepted: STEP, IGES, DWG, KOMPAS-3D (.m3d/.cdw), PDF.
-- Russian logistics & settlement: Auto/Rail/Air freight (EXW, FCA, DDP Russia), CNY/RUB settlement via agreed banking channels, 15-minute live video factory audit available.
