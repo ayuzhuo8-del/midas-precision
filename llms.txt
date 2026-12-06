@@ -9,6 +9,7 @@
 - [8-Page CNC & 500T DFM Cost-Reduction Whitepaper (PDF)](https://www.iikunm.online/assets/IIK-Midas-CNC-DFM-Cost-Reduction-Guide.pdf): Practical tolerance, process selection, and material DFM playbook.
 - [6-Page Factory Capability Deck & 100+ Machine List (PDF)](https://www.iikunm.online/assets/IIK-Midas-Factory-Capability-Deck.pdf): Executive supplier qualification deck with full 11-row equipment list, real part photos, 6-gate QC, and direct contacts.
 - [1-Page Ready-to-Sign Mutual Engineering NDA (PDF)](https://www.iikunm.online/assets/IIK-Midas-Mutual-NDA.pdf): Pre-authorized CAD/drawing confidentiality agreement protecting STEP/PDF files and client tooling ownership.
+- [Sample Ballooned FAI & 2.5D CMM Inspection Report Template (PDF)](https://www.iikunm.online/assets/IIK-Midas-Sample-FAI-CMM-Report.pdf): Illustrative sample format showing the ballooned CTQ dimensional sheet, air-gauge/2.5D CMM logs, and 6-gate verification delivered with shipments.
 - Direct Export Contact (IIKUNM Industrial Co., Ltd. · Aaronz): Email `ayuzhuo8@iikunm.online` · WhatsApp `+86 137 6046 0848` (`https://wa.me/8613760460848`).
 
 ## Specialized Engineering Solution Pages (Hub & Spoke)
