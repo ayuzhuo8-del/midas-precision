@@ -7,6 +7,8 @@
 - [Engineering Solutions Hub](https://www.iikunm.online/solutions/): Directory of all 6 specialized CNC & 500T hydraulic forming engineering solutions.
 - [Fast Quote Landing Page](https://www.iikunm.online/lp.html): Dedicated RFQ page with free DFM review and 12-hour engineer quote turnaround.
 - [8-Page CNC & 500T DFM Cost-Reduction Whitepaper (PDF)](https://www.iikunm.online/assets/IIK-Midas-CNC-DFM-Cost-Reduction-Guide.pdf): Practical tolerance, process selection, and material DFM playbook.
+- [6-Page Factory Capability Deck & 100+ Machine List (PDF)](https://www.iikunm.online/assets/IIK-Midas-Factory-Capability-Deck.pdf): Executive supplier qualification deck with full 11-row equipment list, real part photos, 6-gate QC, and direct contacts.
+- [1-Page Ready-to-Sign Mutual Engineering NDA (PDF)](https://www.iikunm.online/assets/IIK-Midas-Mutual-NDA.pdf): Pre-authorized CAD/drawing confidentiality agreement protecting STEP/PDF files and client tooling ownership.
 - Direct Export Contact (IIKUNM Industrial Co., Ltd. · Aaronz): Email `ayuzhuo8@iikunm.online` · WhatsApp `+86 137 6046 0848` (`https://wa.me/8613760460848`).
 
 ## Specialized Engineering Solution Pages (Hub & Spoke)
