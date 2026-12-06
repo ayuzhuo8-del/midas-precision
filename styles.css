@@ -636,3 +636,33 @@ html[lang="ru"] .book h5{font-family:"Cormorant Garamond",Georgia,serif;font-siz
 .rg-lb{position:fixed;inset:0;z-index:9999;background:rgba(5,7,10,.92);display:none;align-items:center;justify-content:center;padding:24px;cursor:zoom-out}
 .rg-lb.open{display:flex}
 .rg-lb img{max-width:min(1100px,95vw);max-height:90vh;border:1px solid rgba(209,174,108,.5);border-radius:4px;box-shadow:0 24px 60px rgba(0,0,0,.7)}
+
+
+/* ============ PEER-BENCHMARKED CRO MODULES (Order Flow · Clickable Industry Cards · Quote Pills) ============ */
+.flow-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.flow-card{background:var(--bg-2);border:1px solid var(--line-2);border-radius:var(--radius-lg);padding:24px 20px;position:relative;transition:.22s ease}
+.flow-card:hover{border-color:rgba(212,175,55,.42);transform:translateY(-2px)}
+.flow-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:14px}
+.flow-num{font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:700;color:#06070a;background:linear-gradient(135deg,#e8c97a,#c4962c);padding:3px 9px;border-radius:6px}
+.flow-time{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;color:var(--gold);text-transform:uppercase}
+.flow-card h4{font-size:16.5px;margin-bottom:8px;color:var(--text)}
+.flow-card p{font-size:13.5px;color:var(--muted);line-height:1.6}
+
+.sol-banner{margin-top:26px;padding:18px 24px;background:linear-gradient(90deg,rgba(212,175,55,.1),rgba(212,175,55,.02));border:1px solid rgba(212,175,55,.32);border-radius:var(--radius-lg);display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.sol-banner p{font-size:14.5px;color:var(--text);margin:0}
+
+a.ind-link{display:block;color:inherit;text-decoration:none}
+a.ind-link:hover{border-color:rgba(212,175,55,.45)}
+.ind-cta-tag{display:inline-block;margin-top:10px;font-family:'JetBrains Mono',monospace;font-size:11.5px;color:var(--gold);letter-spacing:.03em}
+
+.quote-trust-pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.quote-trust-pills span{font-family:'JetBrains Mono',monospace;font-size:11px;color:#d6dce8;background:rgba(212,175,55,.08);border:1px solid rgba(212,175,55,.26);padding:4px 9px;border-radius:999px}
+
+@media (max-width:960px){
+  .flow-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:640px){
+  .flow-grid{grid-template-columns:1fr}
+  .sol-banner{padding:16px}
+  .sol-banner .btn{width:100%}
+}
