@@ -23,7 +23,7 @@ window.MIDAS_V20 = {
     sp1: "±0,01 мм · H7/h7", sp2: "Макс. Ø500 × 1 500 мм", sp3: "4-ос. ЧПУ (прост. 5-ос.)", sp4: "100+ ЧПУ · 500Т пресс", sp5: "ГОСТ / ISO / DIN",
     rfq_drop_s: "STEP, IGES, DWG, КОМПАС-3D, PDF · до 8 МБ",
 
-    dual_eyebrow: "SEC.01 // ДЛЯ ДВУХ РОЛЕЙ",
+    dual_eyebrow: "ДЛЯ ДВУХ РОЛЕЙ",
     dual_h2: 'Прозрачные условия для <span class="serif gold">инженера</span> и отдела снабжения.',
     dual_e_tag: "ДЛЯ ГЛАВНОГО ТЕХНОЛОГА И КОНСТРУКТОРА",
     dual_e_h: "Точность по КД и строгий ОТК",
@@ -46,7 +46,7 @@ window.MIDAS_V20 = {
     ],
     dual_p_cta: "Записаться на видео-аудит цеха →",
 
-    cad_eyebrow: "SEC.02 // ИНТЕРАКТИВНЫЙ 3D-ПРОСМОТР",
+    cad_eyebrow: "ИНТЕРАКТИВНЫЙ 3D-ПРОСМОТР",
     cad_h2: 'Инженерный стандарт <span class="serif gold">единого</span> установа.',
     cad_p: "Покрутите типовой прецизионный вал-штуцер мышью. На наших 20 токарно-фрезерных центрах с приводным инструментом резьба, накатка, канавки и поперечные отверстия выполняются за один установ.",
     cad_btn_solid: "Металл / Шлифовка",
@@ -71,7 +71,7 @@ window.MIDAS_V20 = {
       ["11", "Двухсторонние плоскошлифовальные станки", "2 шт", "Высокая чистота", "Высокая плоскостность, параллельность и зеркальная поверхность"]
     ],
 
-    mat_sec_eyebrow: "SEC.04 // МАТЕРИАЛЫ И АНАЛОГИ ГОСТ",
+    mat_sec_eyebrow: "МАТЕРИАЛЫ И АНАЛОГИ ГОСТ",
     mat_sec_h2: 'Сплавы и точные аналоги <span class="serif gold">ГОСТ / ISO / GB.</span>',
     mat_sec_p: "Работаем с сертифицированным металлопрокатом. Подбираем точные эквиваленты российских марок стали и цветных сплавов с проверкой химсостава по запросу.",
     mat_th: ["Аналог ГОСТ (РФ)", "Стандарт ISO / AISI / GB", "Свойства и режимы", "Типовые детали"],
@@ -105,7 +105,7 @@ window.MIDAS_V20 = {
       ]}
     ],
 
-    calc_eyebrow: "SEC.05 // КАЛЬКУЛЯТОР ПРОИЗВОДСТВА",
+    calc_eyebrow: "КАЛЬКУЛЯТОР ПРОИЗВОДСТВА",
     calc_h2: 'Предварительный подбор <span class="serif gold">линии и сроков</span> за 15 секунд.',
     calc_p: "Выберите параметры партии — система сразу покажет подходящее оборудование, ориентировочный срок и протокол ОТК, а затем перенесёт всё в заявку.",
     calc_l1: "1. Тип обработки",
@@ -124,7 +124,7 @@ window.MIDAS_V20 = {
     calc_qtys: ["Образцы 1–50 шт", "Малая серия 100–500", "Серия 500–5 000", "Крупная 5 000+"],
     calc_tols: ["±0,05 мм", "±0,02 мм", "±0,01 мм"],
 
-    org_eyebrow: "SEC.08 // СТРУКТУРА ГРУППЫ И АУДИТ",
+    org_eyebrow: "СТРУКТУРА ГРУППЫ И АУДИТ",
     org_h2: '67 штатных специалистов. <span class="serif gold">Реальный</span> завод, открытый для аудита.',
     org_p: "Никаких виртуальных посредников: стабильная команда завода Huizhou Midas и собственный международный коммерческий департамент IIK.",
     div_eyebrow: "АРХИТЕКТУРА // ПОЧЕМУ ПОРТАЛ IIK, А ЗАВОД — MIDAS?",
@@ -183,8 +183,8 @@ window.MIDAS_V20 = {
     hero_coord: "23.11°N · 114.41°E · 惠州迈达斯实厂 × IIK 商务部",
     hero_div_pill: '<span class="dot"></span><span><b>IIK（www.iikunm.online）</b>· 惠州<b>迈达斯精密制造工厂</b>直属国际商务部</span>',
     hero_cta_div: "查看 8 大行业方案 →",
-    hd_tag: "集团产销直营档案 · DIRECT EXPORT",
-    hd_live: "惠州实厂正常排产中",
+    hd_tag: "工厂基础档案 · 国际商务部",
+    hd_live: "广东惠州 · 2009年建厂",
     hd_rows: [
       ["直属国际商务部", "IIK（www.iikunm.online）", true],
       ["实体制造工厂", "惠州市迈达斯有限公司（17年）", true],
@@ -198,7 +198,7 @@ window.MIDAS_V20 = {
     sp1: "±0.01mm · H7/h7", sp2: "最大 Ø500 × 1,500mm", sp3: "4轴车铣（可做简易5轴）", sp4: "100+ CNC · 500T冲压", sp5: "GOST / ISO / DIN",
     rfq_drop_s: "支持 STEP / IGES / DWG / KOMPAS-3D / PDF · 最大 8MB",
 
-    dual_eyebrow: "SEC.01 // 面向双方核心决策角色",
+    dual_eyebrow: "面向双方核心决策角色",
     dual_h2: '同时满足<span class="serif gold">总工程师</span>的技术严苛与采购部的交付底线。',
     dual_e_tag: "面向总工程师 / 研发设计",
     dual_e_h: "严守图纸公差与全检品控",
@@ -221,7 +221,7 @@ window.MIDAS_V20 = {
     ],
     dual_p_cta: "预约 15 分钟视频云验厂 →",
 
-    cad_eyebrow: "SEC.02 // 交互式 3D 精密零件检视",
+    cad_eyebrow: "交互式 3D 精密零件检视",
     cad_h2: '一次装夹成型的<span class="serif gold">车铣复合</span>工艺标准。',
     cad_p: "鼠标拖动可 360° 检视典型精密轴/液压接头结构。在迈达斯 20 台精密动力刀塔车铣复合机上，螺纹、滚花、退刀槽与径向孔一次装夹完成，彻底消除二次装夹误差。",
     cad_btn_solid: "金属质感",
@@ -246,7 +246,7 @@ window.MIDAS_V20 = {
       ["11", "双平面磨床", "2 台", "高光洁度", "高平面度、高平行度及密封端面研磨"]
     ],
 
-    mat_sec_eyebrow: "SEC.04 // 材料库与俄标 GOST 对照",
+    mat_sec_eyebrow: "材料库与俄标 GOST 对照",
     mat_sec_h2: '全系金属与工程塑料 <span class="serif gold">GOST / 国标 / 美标</span> 精准替代。',
     mat_sec_p: "来料入库逐批核对牌号与尺寸，支持俄标 GOST 与国标 GB / 美标 AISI 精准等效替换，关键材料可委托第三方出具权威材质报告。",
     mat_th: ["俄标 GOST 牌号", "对应 ISO / AISI / 国标", "材料特性", "典型应用零件"],
@@ -280,7 +280,7 @@ window.MIDAS_V20 = {
       ]}
     ],
 
-    calc_eyebrow: "SEC.05 // 工艺与交期在线估算",
+    calc_eyebrow: "工艺与交期在线估算",
     calc_h2: '15 秒预估<span class="serif gold">匹配产线与交付周期</span>。',
     calc_p: "点选您的加工需求，系统即刻匹配车间对应设备、给出参考打样/量产交期及品控等级，并可一键带入询盘表单。",
     calc_l1: "1. 加工工艺",
@@ -299,15 +299,15 @@ window.MIDAS_V20 = {
     calc_qtys: ["打样 1–50 件", "小批 100–500 件", "中批 500–5,000 件", "大批 5,000+ 件"],
     calc_tols: ["±0.05 mm", "±0.02 mm", "±0.01 mm"],
 
-    org_eyebrow: "SEC.08 // 产销一体架构与透明验厂",
+    org_eyebrow: "产销一体架构与透明验厂",
     org_h2: '迈达斯实厂制造 × <span class="serif gold">IIK</span> 国际商务部，前店后厂直供全球。',
     org_p: "绝非转手加价的贸易中介：后端为 4,000㎡ 惠州迈达斯实体工厂，前端为直属国际商务部 IIK，所有报价、工程评审与出货全程透明直连。",
-    div_eyebrow: "CORPORATE ARCHITECTURE // 为什么官网是 IIK，工厂叫迈达斯？",
+    div_eyebrow: "为什么官网是 IIK，工厂叫迈达斯？",
     div_h3: '<span class="serif gold">迈达斯</span>专注 100+ 台设备精密实产，<span class="serif gold">IIK</span> 专责直属国际商务与全球交付。',
     div_p: "采用国际工业制造集团通行的“实体生产基地 + 独立国际商务部”直营模式：惠州迈达斯厂区 100% 聚焦 CNC 车铣、500T 冲压与 6 道品控，IIK 国际商务部专责海外客户 DFM 工程对接、12 小时核价、合规出口单证与多币种收汇，让您既拿源头出厂价，又享专业外贸交付体验。",
     div_bridge: "厂部直连<br>零中间商",
     div_p1: {
-      code: "DIVISION 01 // 工厂直属国际商务部",
+      code: "工厂直属国际商务部",
       title: "IIK（IIKUNM 国际商务部）",
       sub: "官方网站：www.iikunm.online · 报价邮箱：ayuzhuo8@iikunm.online",
       items: [
@@ -318,7 +318,7 @@ window.MIDAS_V20 = {
       ]
     },
     div_p2: {
-      code: "DIVISION 02 // 17 年实体精密制造基地",
+      code: "17 年实体精密制造基地",
       title: "惠州市迈达斯有限公司（迈达斯工厂）",
       sub: "Huizhou Midas Industrial Co., Ltd. · 广东惠州 · 临近深圳港",
       items: [
@@ -358,8 +358,8 @@ window.MIDAS_V20 = {
     hero_coord: "23.11°N · 114.41°E · HUIZHOU MIDAS PLANT × IIK EXPORT",
     hero_div_pill: '<span class="dot"></span><span><b>IIK (www.iikunm.online)</b> — Official Global Commercial &amp; Export Division of <b>Huizhou Midas Factory</b></span>',
     hero_cta_div: "Explore 8 Solutions →",
-    hd_tag: "DIRECT GROUP DOSSIER · EXPORT DESK",
-    hd_live: "HUIZHOU PLANT LIVE",
+    hd_tag: "FACTORY PROFILE · EXPORT DESK",
+    hd_live: "HUIZHOU · EST. 2009",
     hd_rows: [
       ["Commercial Div.", "IIK (www.iikunm.online)", true],
       ["Manufacturing Plant", "Huizhou Midas (17 Yrs)", true],
@@ -373,7 +373,7 @@ window.MIDAS_V20 = {
     sp1: "±0.01 mm · H7/h7", sp2: "Max Ø500 × 1,500 mm", sp3: "4-Axis (Simple 5-Axis)", sp4: "100+ CNC · 500T Press", sp5: "ISO / DIN / GOST",
     rfq_drop_s: "STEP, IGES, DWG, KOMPAS-3D, PDF · up to 8MB",
 
-    dual_eyebrow: "SEC.01 // BUILT FOR BOTH DECISION MAKERS",
+    dual_eyebrow: "BUILT FOR BOTH DECISION MAKERS",
     dual_h2: 'Engineered for your <span class="serif gold">chief engineer</span> and procurement team.',
     dual_e_tag: "FOR MECHANICAL & PROCESS ENGINEERS",
     dual_e_h: "Strict print adherence & metrology",
@@ -396,7 +396,7 @@ window.MIDAS_V20 = {
     ],
     dual_p_cta: "Book a 15-min live video audit →",
 
-    cad_eyebrow: "SEC.02 // INTERACTIVE 3D PART INSPECTOR",
+    cad_eyebrow: "INTERACTIVE 3D PART INSPECTOR",
     cad_h2: 'Done-in-one <span class="serif gold">mill-turn</span> engineering.',
     cad_p: "Drag to rotate a typical precision shaft-fitting 360°. On our 20 live-tool turret mill-turn centers, threads, knurling, grooves and cross-holes finish in a single setup.",
     cad_btn_solid: "Shaded Metal",
@@ -421,7 +421,7 @@ window.MIDAS_V20 = {
       ["11", "Double-Disc Surface Grinders", "2", "Mirror Flat", "High flatness, parallelism & sealing faces"]
     ],
 
-    mat_sec_eyebrow: "SEC.04 // MATERIALS & GOST / ISO EQUIVALENTS",
+    mat_sec_eyebrow: "MATERIALS & GOST / ISO EQUIVALENTS",
     mat_sec_h2: 'Certified alloys across <span class="serif gold">ISO, AISI & GOST.</span>',
     mat_sec_p: "Every material lot is checked on arrival for grade and dimensions, with exact cross-standard equivalents and third-party certs on request.",
     mat_th: ["GOST Equivalent", "ISO / AISI / GB Grade", "Key Properties", "Typical Parts"],
@@ -455,7 +455,7 @@ window.MIDAS_V20 = {
       ]}
     ],
 
-    calc_eyebrow: "SEC.05 // PRODUCTION ESTIMATOR",
+    calc_eyebrow: "PRODUCTION ESTIMATOR",
     calc_h2: 'Estimate your <span class="serif gold">line & lead time</span> in 15 seconds.',
     calc_p: "Select your specs to see the matching machine line, sample & production lead times, and QC protocol — then push directly into your quote request.",
     calc_l1: "1. Process",
@@ -474,15 +474,15 @@ window.MIDAS_V20 = {
     calc_qtys: ["Prototype 1–50 pcs", "Small 100–500 pcs", "Medium 500–5,000", "Volume 5,000+ pcs"],
     calc_tols: ["±0.05 mm", "±0.02 mm", "±0.01 mm"],
 
-    org_eyebrow: "SEC.08 // CORPORATE ARCHITECTURE & AUDIT",
+    org_eyebrow: "CORPORATE ARCHITECTURE & AUDIT",
     org_h2: 'Huizhou Midas Plant × <span class="serif gold">IIK</span> Global Commercial Division.',
     org_p: "Not a trading middleman — an integrated 4,000 m² precision manufacturing plant in Huizhou paired with its dedicated international commercial and export division.",
-    div_eyebrow: "CORPORATE ARCHITECTURE // WHY IIK PORTAL & HUIZHOU MIDAS FACTORY",
+    div_eyebrow: "WHY IIK PORTAL & HUIZHOU MIDAS FACTORY",
     div_h3: 'Huizhou Midas manufactures your parts. <span class="serif gold">IIK</span> runs global commercial &amp; export delivery.',
     div_p: "Following the standard structure of export-oriented industrial groups, our Huizhou Midas plant focuses 100% on machining, tooling, and 6-gate QC, while our dedicated Commercial Department — IIK (www.iikunm.online) — handles global DFM quoting, export compliance, multi-currency billing, and door-to-door logistics with zero trading markup.",
     div_bridge: "DIRECT GROUP<br>ZERO MIDDLEMAN",
     div_p1: {
-      code: "DIVISION 01 // COMMERCIAL & EXPORT DEPT.",
+      code: "COMMERCIAL & EXPORT DEPT.",
       title: "IIK (IIKUNM Industrial)",
       sub: "Official Portal: www.iikunm.online · ayuzhuo8@iikunm.online",
       items: [
@@ -493,7 +493,7 @@ window.MIDAS_V20 = {
       ]
     },
     div_p2: {
-      code: "DIVISION 02 // 17-YEAR MANUFACTURING BASE",
+      code: "17-YEAR MANUFACTURING BASE",
       title: "Huizhou Midas Factory",
       sub: "Huizhou Midas Industrial Co., Ltd. · Huizhou, Guangdong (Near Shenzhen Port)",
       items: [

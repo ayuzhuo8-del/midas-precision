@@ -6,7 +6,7 @@
   const COPY = {
     en: {
       nav_gal: "Real Parts",
-      eyebrow: "SEC.03B // VERIFIED SHOP-FLOOR PROOF (19 REAL ASSETS)",
+      eyebrow: "VERIFIED SHOP-FLOOR PROOF (19 REAL ASSETS)",
       h2: 'Real machined parts &amp; <span class="serif gold">mass-production</span> videos.',
       sub: "100% watermark-free workshop panorama, authentic factory photos and batch production videos from our Huizhou base (IIKUNM Industrial / MIDAS Precision) — covering ±0.01 mm mill-turn spools, thin-wall mirror sleeves, 3-jaw couplings, 680 mm hollow shafts, 500T deep-drawn steel housings, and custom blister-packed brass parts.",
       tabs: [
@@ -20,7 +20,7 @@
     },
     zh: {
       nav_gal: "实拍样件",
-      eyebrow: "SEC.03B // 惠州实厂真实交付证据（19 项车间、实拍样件与量产视频）",
+      eyebrow: "惠州实厂真实交付证据（19 项车间、实拍样件与量产视频）",
       h2: '真实精密成品与<span class="serif gold">大批量生产</span>车间实拍',
       sub: "100% 惠州实体车间全景、成品实拍图与量产短视频（IIKUNM Industrial / 迈达斯制造基地）——覆盖 100+ 台 CNC 机台、±0.01mm 车铣复合阀芯、防变形薄壁镜面缸套、双层同心螺纹阀壳、680mm 超长空心筒、500T 深拉伸壳体及吸塑托盘黄铜球阀件。",
       tabs: [
@@ -34,7 +34,7 @@
     },
     ru: {
       nav_gal: "Реальные детали",
-      eyebrow: "SEC.03B // РЕАЛЬНЫЕ ФОТО ЦЕХА И ВИДЕО СЕРИЙНЫХ ПАРТИЙ (19 МАТЕРИАЛОВ)",
+      eyebrow: "РЕАЛЬНЫЕ ФОТО ЦЕХА И ВИДЕО СЕРИЙНЫХ ПАРТИЙ (19 МАТЕРИАЛОВ)",
       h2: 'Реальные детали и <span class="serif gold">серийные партии</span> из цеха.',
       sub: "Панорама цеха, подлинные фото и видео серийного производства нашего завода в Хуэйчжоу (IIKUNM Industrial / MIDAS) — от золотников ±0,01 мм, тонкостенных гильз и кулачковых муфт до глубокой вытяжки 500Т и латунных шаровых деталей в блистерных лотках.",
       tabs: [

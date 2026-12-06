@@ -41,7 +41,7 @@ window.MIDAS_I18N = {
     rfq_ok_p: "Your DFM review & quote will arrive within 12 hours.",
     rfq_m1: '<svg><use href="#i-lock"/></svg>Your files are confidential. NDA on request.',
     rfq_m2: '<svg><use href="#i-check"/></svg>No minimum order for prototypes',
-    rfq_m3: '<svg><use href="#i-clock"/></svg>Real engineer reply — not a bot',
+    rfq_m3: '<svg><use href="#i-clock"/></svg>Reviewed by Huizhou process engineers',
 
     stat_1_unit: "yrs", stat_1_lbl: "Precision machining experience",
     stat_2_lbl: "CNC & press machines in-house",
@@ -92,7 +92,7 @@ window.MIDAS_I18N = {
     mat_cta_pre: "Yes — quote my ",
 
     ind_eyebrow: "Industries",
-    ind_h2: 'Trusted where <span class="serif gold">failure</span> isn\'t an option.',
+    ind_h2: 'Industries <span class="serif gold">Served</span>',
     ind_p: "Our senior technicians apply zero-defect OEM metrology standards across every precision industrial sector we serve.",
     ind1_h: "Hydraulics &amp; Valves", ind1_p: "Cartridge spools, double-wall housings, end caps &amp; fittings",
     ind2_h: "Power Transmission", ind2_p: "3-jaw dog clutches, broached square hubs &amp; forged flanges",
@@ -104,7 +104,7 @@ window.MIDAS_I18N = {
     ind8_h: "Your industry next?", ind8_p: "Send a drawing — get a DFM report free.",
 
     qc_eyebrow: "Quality System",
-    qc_h2: 'Six gates between your drawing and your <span class="serif gold">dock.</span>',
+    qc_h2: '6-Step Quality Control &amp; <span class="serif gold">Metrology Lab</span>',
     qc_ov_v: "Every part.",
     qc_ov_p: "Key dimensions measured on every piece. Full-dimension patrol checks every 30 minutes.",
     qc1_h: "Incoming material verification", qc1_p: "Every batch measured and checked for grade and quantity. Third-party material certificates for critical alloys.", qc1_hl: "Material cert on request",
@@ -151,13 +151,13 @@ window.MIDAS_I18N = {
     book_b: "FREE PDF · 8-PAGE DFM GUIDE",
 
     pro_eyebrow: "Our promise",
-    pro_h2: 'Zero-risk to <span class="serif gold">try</span> us.',
+    pro_h2: 'Quality &amp; Commercial <span class="serif gold">Commitments</span>',
     pro1_h: "Quote in 12 hours", pro1_p: "Every RFQ answered by a real engineer, with a free DFM review — even if you don't order.",
     pro2_h: "Free remake if out of spec", pro2_p: "If any part fails your drawing's tolerance, we remake it at our cost. Simple.",
     pro3_h: "Your IP stays yours", pro3_p: "NDA signed on request before you share files. Drawings never leave our engineering team.",
 
     faq_eyebrow: "FAQ",
-    faq_h2: 'Questions buyers <span class="serif gold">ask</span> first.',
+    faq_h2: 'Frequently Asked <span class="serif gold">Questions</span>',
     faq1_q: "What's your minimum order quantity?<i></i>", faq1_a: "No MOQ for prototypes and first articles. For production, our gang-tool and turret lines are most cost-effective from a few hundred to hundreds of thousands of pieces.",
     faq2_q: "What tolerances can you hold?<i></i>", faq2_a: "±0.01 mm standard on our mill-turn, gang-tool and turret lines; ±0.02 mm on long-shaft and dual-channel machines; ±0.03 mm on large flat-bed parts. Tighter features are possible with grinding — send us your drawing.",
     faq3_q: "Which materials do you machine?<i></i>", faq3_a: "Stainless steels, carbon & alloy steels, aluminum, brass, copper, titanium and engineering plastics. Material certificates are available on request.",
@@ -179,7 +179,7 @@ window.MIDAS_I18N = {
     opt_p4: "Stamping / deep drawing", opt_p5: "Grinding", opt_p6: "Not sure",
     ph_qty_s: "Quantity", ph_msg: "Material, finish, target lead time…",
     qc_btn: 'Get My Free Quote <svg class="arrow"><use href="#i-arrow"/></svg>',
-    qc_foot: '<svg><use href="#i-lock"/></svg>Confidential · NDA available · No spam, ever',
+    qc_foot: '<svg><use href="#i-lock"/></svg>Confidential CAD handling · Mutual NDA available',
     qc_ok_h: "Thank you — request received.",
     qc_ok_p: 'An engineer will send your DFM review & quote within 12 hours. Need it faster? <a class="js-wa" href="https://wa.me/8613760460848" target="_blank" rel="noopener" style="color:var(--gold-2)">Chat on WhatsApp →</a>',
 
@@ -308,7 +308,7 @@ window.MIDAS_I18N = {
     rfq_ok_p: "您的 DFM 工艺建议与详细报价将在 12 小时内发送至邮箱。",
     rfq_m1: '<svg><use href="#i-lock"/></svg>图纸仅限内部工艺团队查看，支持签署NDA保密协议',
     rfq_m2: '<svg><use href="#i-check"/></svg>打样与首件不设起订量',
-    rfq_m3: '<svg><use href="#i-clock"/></svg>资深工程师人工审核报价，拒绝机械估算',
+    rfq_m3: '<svg><use href="#i-clock"/></svg>惠州资深工艺师人工审图并出具正式报价',
 
     stat_1_unit: "年", stat_1_lbl: "深耕五金精密机加工",
     stat_2_lbl: "车间自有CNC及冲压设备",
@@ -418,7 +418,7 @@ window.MIDAS_I18N = {
     book_b: "免费 PDF · 8 页实战白皮书",
 
     pro_eyebrow: "我们的承诺",
-    pro_h2: '零风险<span class="serif gold">试单</span>合作。',
+    pro_h2: '质量保障与<span class="serif gold">合作承诺</span>',
     pro1_h: "12 小时极速响应", pro1_p: "每份询盘均由资深工程师人工核算并附带 DFM 建议——即使暂不下单也免费提供。",
     pro2_h: "超差免费重做", pro2_p: "只要任何零件不符合图纸公差要求，我们全额承担费用免费重做，说到做到。",
     pro3_h: "严格保护知识产权", pro3_p: "发图前即可签署正式 NDA 保密协议，图纸严格限定在内部工艺与品检团队流转。",

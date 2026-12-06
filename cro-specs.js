@@ -6,9 +6,9 @@
 (function(){
   const DATA = {
     en: {
-      spec_eyebrow: "SEC.04B // TOLERANCE, SURFACE FINISH & HEAT-TREAT MATRIX",
-      spec_h2: 'Engineering specs <span class="serif gold">engineers</span> check before RFQ.',
-      spec_p: "Metric & inch tolerance windows, achievable Ra surface finishes, and heat-treatment / certification deliverables—so your engineering team can validate manufacturability in 30 seconds.",
+      spec_eyebrow: "TOLERANCE, SURFACE FINISH & HEAT-TREAT MATRIX",
+      spec_h2: 'Machining Tolerances, Finishes &amp; <span class="serif gold">Heat Treatment</span>',
+      spec_p: "Metric & inch tolerance windows, achievable Ra surface finishes, and heat-treatment / certification deliverables. Your engineering team can validate manufacturability in 30 seconds.",
       tabs: [
         { id: "tol", label: "Tolerance & Cost Guide" },
         { id: "fin", label: "Surface Finish & Ra" },
@@ -46,9 +46,9 @@
           ]
         }
       },
-      flow_eyebrow: "SEC.07B // TRANSPARENT ORDER WORKFLOW",
-      flow_h2: 'From CAD upload to <span class="serif gold">your dock</span> in 4 clear stages.',
-      flow_p: "Zero guesswork after you submit a drawing—every milestone comes with engineering sign-off and real inspection proof.",
+      flow_eyebrow: "TRANSPARENT ORDER WORKFLOW",
+      flow_h2: 'Order &amp; Delivery <span class="serif gold">Workflow</span>',
+      flow_p: "Every stage from NDA and DFM review to FAI metrology sign-off is documented by our engineering and QC team.",
       steps: [
         ["01", "0 – 12 HOURS", "Free DFM & Firm Quote", "Upload STEP/PDF (optional mutual NDA signed first). A senior process engineer reviews tolerances, suggests cost cuts, and returns itemized pricing."],
         ["02", "DAYS 5 – 10", "FAI Sample + 2.5D CMM", "We machine prototype / first-article parts with zero MOQ and send a full dimensional report + HD photos/video before batch release."],
@@ -61,9 +61,9 @@
       q_pills: ["✓ Free DFM Review", "✓ Mutual NDA Ready", "✓ PDF Sketch Accepted"]
     },
     zh: {
-      spec_eyebrow: "SEC.04B // 公差体系 · 表面处理 · 热处理与质检交付标准",
-      spec_h2: '欧美总工发图前必核的<span class="serif gold">工艺公差与表面标准</span>。',
-      spec_p: "公英制公差与成本对照、Ra 粗糙度范围、热处理及质检报告交付清单——30 秒核清惠州迈达斯 100+ 台设备的真实加工窗口。",
+      spec_eyebrow: "公差体系 · 表面处理 · 热处理与质检交付标准",
+      spec_h2: '公差等级、表面处理与<span class="serif gold">热处理标准</span>',
+      spec_p: "公英制公差与成本对照、Ra 粗糙度范围、热处理及质检报告交付清单，方便工程师快速核清惠州迈达斯 100+ 台设备的真实加工窗口。",
       tabs: [
         { id: "tol", label: "公差等级与成本对照" },
         { id: "fin", label: "表面处理与粗糙度 Ra" },
@@ -101,9 +101,9 @@
           ]
         }
       },
-      flow_eyebrow: "SEC.07B // 全透明 4 步接单交付流程",
-      flow_h2: '从上传图纸到<span class="serif gold">送达您工厂码头</span>，每一步清晰可控。',
-      flow_p: "告别发完询盘石沉大海的焦虑——从 NDA 签收到首件 CMM 报告，每个节点由真实工艺工程师亲自把关。",
+      flow_eyebrow: "全透明 4 步接单交付流程",
+      flow_h2: '接单与交付<span class="serif gold">标准流程</span>',
+      flow_p: "从 NDA 签署、工艺评审到首件 2.5D 检具报告放行，每个生产节点均由工艺师与品检团队书面确认。",
       steps: [
         ["01", "0 – 12 小时", "免费 DFM 评审与核价", "上传 STEP/PDF 图纸（可先签双向 NDA）。资深工艺师逐项核查公差并给出降本建议，12 小时内出分项报价。"],
         ["02", "第 5 – 10 天", "首件打样 + 2.5D 报告", "打样 0 起订量，首件完工即附 2.5D 影像仪/气动量仪实测数据表与高清视频，客户确认后再开大货。"],
@@ -116,7 +116,7 @@
       q_pills: ["✓ 免费 DFM 评审", "✓ 可签双向 NDA", "✓ 无 3D 图可传 PDF 草图"]
     },
     ru: {
-      spec_eyebrow: "SEC.04B // ДОПУСКИ, ШЕРОХОВАТОСТЬ И ТЕРМООБРАБОТКА",
+      spec_eyebrow: "ДОПУСКИ, ШЕРОХОВАТОСТЬ И ТЕРМООБРАБОТКА",
       spec_h2: 'Инженерные нормы, которые <span class="serif gold">технологи</span> проверяют до RFQ.',
       spec_p: "Метрические и дюймовые допуски, классы шероховатости Ra, термообработка и комплект документации качества — проверка возможностей завода за 30 секунд.",
       tabs: [
@@ -156,7 +156,7 @@
           ]
         }
       },
-      flow_eyebrow: "SEC.07B // ПРОЗРАЧНЫЙ ЦИКЛ ЗАКАЗА",
+      flow_eyebrow: "ПРОЗРАЧНЫЙ ЦИКЛ ЗАКАЗА",
       flow_h2: 'От загрузки чертежа до <span class="serif gold">вашего склада</span> за 4 этапа.',
       flow_p: "Полная предсказуемость после отправки заявки — каждый этап подтверждается инженером и реальными протоколами замеров.",
       steps: [

@@ -16,10 +16,11 @@
 <meta name="twitter:image" content="https://www.iikunm.online/assets/hero.jpg">
 <link rel="canonical" href="https://www.iikunm.online/">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-<meta name="theme-color" content="#06070a">
+<meta name="theme-color" content="#0f172a">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,400;1,500&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&family=Noto+Serif+SC:wght@500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="industrial-pro.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -118,12 +119,6 @@
   <symbol id="i-wa" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2z"/></symbol>
 </svg>
 
-<!-- ============ HOOK #1: Offer bar ============ -->
-<div class="topbar" data-i18n="topbar">
-  <span class="pulse"></span><b>Direct CNC &amp; 500T Stamping Plant</b> · Free engineer DFM review + quote in <b>12 hours</b> · Zero prototype MOQ
-  <a href="#quote" data-track="topbar_cta">Upload CAD →</a>
-</div>
-
 <!-- ============ NAV ============ -->
 <header class="nav" id="nav">
   <div class="container nav-inner">
@@ -173,7 +168,7 @@
     <aside class="hero-dossier cad-frame reveal d2" aria-label="IIK × Huizhou Midas Factory Dossier">
       <div class="hd-head">
         <span class="hd-tag" data-v20="hd_tag">DIRECT GROUP DOSSIER</span>
-        <span class="hd-live"><i></i><span data-v20="hd_live">HUIZHOU PLANT LIVE</span></span>
+        <span class="hd-live"><i></i><span data-v20="hd_live">HUIZHOU, CHINA · EST. 2009</span></span>
       </div>
       <ul class="hd-rows" id="hdRows"></ul>
       <div class="hd-note" data-v20="hd_note">IIK is the official overseas commercial &amp; export division of Huizhou Midas Factory — factory-direct pricing with dedicated global engineering &amp; export execution.</div>
@@ -203,7 +198,7 @@
   <div class="rfq-meta">
     <span data-i18n="rfq_m1"><svg><use href="#i-lock"/></svg>Your files are confidential. NDA on request.</span>
     <span data-i18n="rfq_m2"><svg><use href="#i-check"/></svg>No minimum order for prototypes</span>
-    <span data-i18n="rfq_m3"><svg><use href="#i-clock"/></svg>Real engineer reply — not a bot</span>
+    <span data-i18n="rfq_m3"><svg><use href="#i-clock"/></svg>Reviewed by Huizhou process engineers</span>
   </div>
 </div>
 
@@ -218,10 +213,13 @@
   </div>
 </section>
 
-<div class="marquee">
-  <div class="marquee-track">
-    <span data-i18n="marq_1">Hydraulics</span><span data-i18n="marq_2">Railway</span><span data-i18n="marq_3">Pneumatics</span><span data-i18n="marq_4">Medical Devices</span><span data-i18n="marq_5">Oil &amp; Gas</span><span data-i18n="marq_6">Mining</span><span data-i18n="marq_7">Electronics</span><span data-i18n="marq_8">Industrial Pumps</span>
-    <span data-i18n="marq_1">Hydraulics</span><span data-i18n="marq_2">Railway</span><span data-i18n="marq_3">Pneumatics</span><span data-i18n="marq_4">Medical Devices</span><span data-i18n="marq_5">Oil &amp; Gas</span><span data-i18n="marq_6">Mining</span><span data-i18n="marq_7">Electronics</span><span data-i18n="marq_8">Industrial Pumps</span>
+<div class="std-strip">
+  <div class="container std-strip-inner">
+    <span>ISO 2768-mK / ±0.01 mm</span>
+    <span>DIN · ISO · ASTM · GOST</span>
+    <span>EN 10204 3.1 Mill Certs</span>
+    <span>2.5D CMM &amp; Air-Gauge QC</span>
+    <span>Huizhou Plant · 60 min to Shenzhen Port</span>
   </div>
 </div>
 
@@ -229,7 +227,7 @@
 <section class="section no-border">
   <div class="container">
     <div class="section-head reveal">
-      <span class="eyebrow" data-v20="dual_eyebrow">SEC.01 // BUILT FOR BOTH DECISION MAKERS</span>
+      <span class="eyebrow" data-v20="dual_eyebrow">BUILT FOR BOTH DECISION MAKERS</span>
       <h2 data-v20="dual_h2">Engineered for your <span class="serif gold">chief engineer</span> and procurement team.</h2>
     </div>
     <div class="dual-grid cad-frame reveal">
@@ -246,28 +244,6 @@
         <p data-v20="dual_p_p"></p>
         <ul class="dual-list" id="dualProcList"></ul>
         <a href="#factory" class="btn btn-gold btn-sm" data-v20="dual_p_cta">Book live video audit →</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ SEC.02: INTERACTIVE 3D CAD PART INSPECTOR ============ -->
-<section class="section">
-  <div class="container">
-    <div class="calc-grid reveal">
-      <div style="display:flex;flex-direction:column;justify-content:center">
-        <span class="eyebrow" data-v20="cad_eyebrow">SEC.02 // INTERACTIVE 3D PART INSPECTOR</span>
-        <h2 style="font-size:clamp(30px,4vw,50px);line-height:1.08;margin:14px 0 16px" data-v20="cad_h2">Done-in-one <span class="serif gold">mill-turn</span> engineering.</h2>
-        <p style="color:var(--muted);margin-bottom:24px" data-v20="cad_p"></p>
-        <div class="mat-tabs">
-          <button type="button" class="mat-tab active" data-cad-mode="solid" data-v20="cad_btn_solid">Shaded Metal</button>
-          <button type="button" class="mat-tab" data-cad-mode="wire" data-v20="cad_btn_wire">CAD Wireframe</button>
-          <button type="button" class="mat-tab" data-cad-mode="dim" data-v20="cad_btn_dim">GD&amp;T Callouts</button>
-        </div>
-        <span class="mono" style="font-size:11.5px;color:var(--dim)" data-v20="cad_drag">Drag to rotate 360°</span>
-      </div>
-      <div class="cad-frame" style="background:var(--bg-2);border:1px solid var(--line-2);border-radius:var(--radius-lg);min-height:380px;position:relative;overflow:hidden;cursor:grab">
-        <canvas id="cadCanvas" style="width:100%;height:380px;display:block"></canvas>
       </div>
     </div>
   </div>
@@ -350,7 +326,7 @@
 <section class="section" id="real-gallery">
   <div class="container">
     <div class="section-head reveal">
-      <span class="eyebrow" data-rg="eyebrow">SEC.03B // VERIFIED SHOP-FLOOR PROOF (19 REAL ASSETS)</span>
+      <span class="eyebrow" data-rg="eyebrow">VERIFIED SHOP-FLOOR PROOF (19 REAL ASSETS)</span>
       <h2 data-rg="h2">Real machined parts &amp; <span class="serif gold">mass-production</span> videos.</h2>
       <p data-rg="sub">100% unedited factory-floor photos and batch videos from our Huizhou facility — from ±0.01 mm mill-turn spools and 680 mm hollow shafts to 500T deep-drawn steel housings and high-volume brass nozzles.</p>
     </div>
@@ -363,7 +339,7 @@
 <section class="section" id="materials">
   <div class="container">
     <div class="section-head reveal">
-      <span class="eyebrow" data-v20="mat_sec_eyebrow">SEC.04 // MATERIALS &amp; GOST / ISO EQUIVALENTS</span>
+      <span class="eyebrow" data-v20="mat_sec_eyebrow">MATERIALS &amp; GOST / ISO EQUIVALENTS</span>
       <h2 data-v20="mat_sec_h2">Certified alloys across <span class="serif gold">ISO, AISI &amp; GOST.</span></h2>
       <p data-v20="mat_sec_p"></p>
     </div>
@@ -380,7 +356,7 @@
 <section class="section" id="specs-matrix">
   <div class="container">
     <div class="section-head reveal">
-      <span class="eyebrow" data-cro="spec_eyebrow">SEC.04B // TOLERANCE, SURFACE FINISH &amp; HEAT-TREAT MATRIX</span>
+      <span class="eyebrow" data-cro="spec_eyebrow">TOLERANCE, SURFACE FINISH &amp; HEAT-TREAT MATRIX</span>
       <h2 data-cro="spec_h2">Engineering specs <span class="serif gold">engineers</span> check before RFQ.</h2>
       <p data-cro="spec_p">Metric &amp; inch tolerance windows, achievable Ra surface finishes, and heat-treatment / certification deliverables—so your engineering team can validate manufacturability in 30 seconds.</p>
     </div>
@@ -410,7 +386,7 @@
 <section class="section" id="estimator">
   <div class="container">
     <div class="section-head reveal">
-      <span class="eyebrow" data-v20="calc_eyebrow">SEC.05 // PRODUCTION ESTIMATOR</span>
+      <span class="eyebrow" data-v20="calc_eyebrow">PRODUCTION ESTIMATOR</span>
       <h2 data-v20="calc_h2">Estimate your <span class="serif gold">line &amp; lead time</span> in 15 seconds.</h2>
       <p data-v20="calc_p"></p>
     </div>
@@ -456,7 +432,7 @@
     <div>
       <div class="section-head reveal" style="margin-bottom:26px">
         <span class="eyebrow" data-i18n="qc_eyebrow">Quality System</span>
-        <h2 data-i18n="qc_h2">Six gates between your drawing and your <span class="serif gold">dock.</span></h2>
+        <h2 data-i18n="qc_h2">6-Step Quality Control &amp; <span class="serif gold">Metrology Lab</span></h2>
       </div>
       <ol class="steps">
         <li class="reveal"><div><h4 data-i18n="qc1_h">Incoming material verification</h4><p data-i18n="qc1_p">Every batch measured and checked for grade and quantity.</p><span class="hl" data-i18n="qc1_hl">Material cert on request</span></div></li>
@@ -481,7 +457,7 @@
 <section class="section" id="order-flow">
   <div class="container">
     <div class="section-head reveal">
-      <span class="eyebrow" data-cro="flow_eyebrow">SEC.07B // TRANSPARENT ORDER WORKFLOW</span>
+      <span class="eyebrow" data-cro="flow_eyebrow">TRANSPARENT ORDER WORKFLOW</span>
       <h2 data-cro="flow_h2">From CAD upload to <span class="serif gold">your dock</span> in 4 clear stages.</h2>
       <p data-cro="flow_p">Zero guesswork after you submit a drawing—every milestone comes with engineering sign-off and real inspection proof.</p>
     </div>
@@ -498,7 +474,7 @@
 <section class="section" id="factory">
   <div class="container">
     <div class="section-head reveal">
-      <span class="eyebrow" data-v20="org_eyebrow">SEC.08 // FACTORY &amp; COMMERCIAL DIVISION</span>
+      <span class="eyebrow" data-v20="org_eyebrow">FACTORY &amp; COMMERCIAL DIVISION</span>
       <h2 data-v20="org_h2">67 in-house specialists. <span class="serif gold">Real</span> factory, open for audit.</h2>
       <p data-v20="org_p"></p>
     </div>
@@ -506,7 +482,7 @@
     <!-- IIK Global Commercial Division x Huizhou Midas Manufacturing Base -->
     <div class="corp-arch cad-frame reveal" id="division">
       <div class="corp-arch-head">
-        <span class="eyebrow" data-v20="div_eyebrow">CORPORATE ARCHITECTURE // IIK × HUIZHOU MIDAS</span>
+        <span class="eyebrow" data-v20="div_eyebrow">IIK × HUIZHOU MIDAS</span>
         <h3 data-v20="div_h3">Huizhou Midas manufactures your parts. <span class="serif gold">IIK</span> runs global commercial &amp; export delivery.</h3>
         <p data-v20="div_p"></p>
       </div>
@@ -537,7 +513,7 @@
   <div class="container">
     <div class="section-head reveal">
       <span class="eyebrow" data-i18n="ind_eyebrow">Industries</span>
-      <h2 data-i18n="ind_h2">Trusted where <span class="serif gold">failure</span> isn't an option.</h2>
+      <h2 data-i18n="ind_h2">Industries <span class="serif gold">Served</span></h2>
       <p data-i18n="ind_p">Our senior process technicians apply zero-defect OEM metrology standards to every industrial production batch.</p>
     </div>
     <div class="ind-grid reveal">
@@ -629,7 +605,7 @@
   <div class="container">
     <div class="section-head center reveal">
       <span class="eyebrow" data-i18n="pro_eyebrow">Our promise</span>
-      <h2 data-i18n="pro_h2">Zero-risk to <span class="serif gold">try</span> us.</h2>
+      <h2 data-i18n="pro_h2">Quality &amp; Commercial <span class="serif gold">Commitments</span></h2>
     </div>
     <div class="promise">
       <div class="card reveal"><div class="spot"></div><div class="ico"><svg><use href="#i-clock"/></svg></div><h3 data-i18n="pro1_h">Quote in 12 hours</h3><p data-i18n="pro1_p">Every RFQ answered by a real engineer, with a free DFM review — even if you don't order.</p></div>
@@ -644,7 +620,7 @@
   <div class="container">
     <div class="section-head center reveal">
       <span class="eyebrow" data-i18n="faq_eyebrow">FAQ</span>
-      <h2 data-i18n="faq_h2">Questions buyers <span class="serif gold">ask</span> first.</h2>
+      <h2 data-i18n="faq_h2">Frequently Asked <span class="serif gold">Questions</span></h2>
     </div>
     <div class="faq reveal">
       <details open><summary data-i18n="faq1_q">What's your minimum order quantity?<i></i></summary><p data-i18n="faq1_a">No MOQ for prototypes and first-article samples. For serial production, our 53 gang-tool and 20 mill-turn lines scale cleanly from 100 to 100,000+ pieces.</p></details>
@@ -708,7 +684,6 @@
       <div><h6 data-i18n="ft_h2">Vertical Solutions</h6><ul><li><a href="/solutions/mining-dth-hammer-cnc-parts/">Mining DTH Hammer Parts</a></li><li><a href="/solutions/316l-stainless-valves-food-marine/">316L Valves &amp; Marine Fittings</a></li><li><a href="/solutions/500t-deep-drawing-vs-cnc-turning-cost/">500T vs. CNC Cost Calculator</a></li><li><a href="/solutions/china-direct-cnc-vs-online-brokers/">Direct Factory vs. Brokers</a></li><li><a href="/assets/IIK-Midas-CNC-DFM-Cost-Reduction-Guide.pdf" target="_blank" rel="noopener">Free 8-Page DFM PDF</a></li></ul></div>
       <div><h6 data-i18n="ft_h3">Company &amp; Docs</h6><ul><li><a href="#division" data-i18n="nav_factory">IIK × Midas</a></li><li><a href="/assets/IIK-Midas-Factory-Capability-Deck.pdf" target="_blank" rel="noopener">Capability Deck (6-Page PDF)</a></li><li><a href="/assets/IIK-Midas-Sample-FAI-CMM-Report.pdf" target="_blank" rel="noopener">Sample FAI / CMM Report (PDF)</a></li><li><a href="/assets/IIK-Midas-Mutual-NDA.pdf" target="_blank" rel="noopener">Mutual NDA (1-Page PDF)</a></li><li><a href="#quote" data-i18n="ft_co4">Contact</a></li></ul></div>
     </div>
-    <div class="giant">IIK · MIDAS</div>
     <div class="foot-bottom"><span data-i18n="ft_copy">© <span id="yr"></span> IIK (IIKUNM Industrial Co., Ltd.) — Global Commercial Division of Huizhou Midas Industrial Co., Ltd. All rights reserved.</span><button type="button" class="legal-link" id="openLegalBtn" data-i18n="ft_legal">Privacy Policy · NDA &amp; Terms</button></div>
   </div>
 </footer>
@@ -716,30 +691,8 @@
 <!-- Floating WhatsApp -->
 <a class="wa js-wa" href="https://wa.me/8613760460848" target="_blank" rel="noopener" data-track="whatsapp_float" aria-label="WhatsApp +86 137 6046 0848"><span class="tip" data-i18n="wa_tip">👋 WhatsApp Aaronz · +86 137 6046 0848</span><svg><use href="#i-wa"/></svg></a>
 
-<!-- Info toast -->
-<div class="toast" id="toast"><div class="ti"><svg><use href="#i-upload"/></svg></div><div><b data-i18n="toast_b">Free DFM report</b><small data-i18n="toast_s">Upload a drawing — an engineer reviews it within 12 h.</small></div></div>
-
 <!-- Mobile sticky CTA bar -->
 <div class="m-bar"><a class="btn btn-ghost js-wa" href="https://wa.me/8613760460848" target="_blank" rel="noopener" data-track="mbar_whatsapp"><svg><use href="#i-wa"/></svg>WhatsApp</a><a class="btn btn-gold" href="#quote" data-track="mbar_quote" data-i18n="mbar_quote">Free Quote</a></div>
-
-<!-- Exit-intent modal -->
-<div class="modal" id="exitModal" aria-hidden="true">
-  <div class="modal-box">
-    <button class="modal-close" data-close aria-label="Close">×</button>
-    <div class="modal-img" style="background-image:url(assets/millturn.jpg)"></div>
-    <div class="modal-body">
-      <span class="badge" data-i18n="ex_badge">This month only</span>
-      <h3 data-i18n="ex_h3">Before you go — your first sample is <span class="serif gold">on us.</span></h3>
-      <p data-i18n="ex_p"></p>
-      <div class="timer" id="timer"><div><b data-t="d">00</b><small data-i18n="t_d">days</small></div><div><b data-t="h">00</b><small data-i18n="t_h">hrs</small></div><div><b data-t="m">00</b><small data-i18n="t_m">min</small></div><div><b data-t="s">00</b><small data-i18n="t_s">sec</small></div></div>
-      <form class="js-lead" data-form="exit_offer" novalidate>
-        <div class="form-body"><div class="field"><input class="input" type="email" name="email" placeholder="Work email *" data-i18n-ph="ph_email" required></div><button class="btn btn-gold btn-block" type="submit" data-i18n="ex_btn">Reserve My Free Sample</button></div>
-        <div class="form-success"><h4 data-i18n="ex_ok_h">Reserved ✦</h4><p data-i18n="ex_ok_p"></p><a class="btn btn-gold btn-sm" style="margin-top:12px" href="assets/IIK-Midas-CNC-DFM-Cost-Reduction-Guide.pdf" download="IIK-Midas-CNC-DFM-Cost-Reduction-Guide.pdf" target="_blank" rel="noopener" data-i18n="mag_dl_btn">Download 8-Page PDF Guide ↓</a></div>
-      </form>
-      <button class="modal-skip" data-close data-i18n="ex_skip">No thanks, I'll pay full price</button>
-    </div>
-  </div>
-</div>
 
 <!-- Privacy, GDPR & Engineering NDA Modal -->
 <div class="modal" id="legalModal" aria-hidden="true" role="dialog" aria-labelledby="legalTitle">
