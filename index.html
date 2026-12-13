@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="app.css?v=20261213a">
+<link rel="stylesheet" href="app.css?v=20261213b">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -114,16 +114,40 @@
   <!-- ==================== 1. FULL-BLEED CINEMATIC OBSIDIAN HERO ==================== -->
   <section class="hero">
     <div class="hero-bg" aria-hidden="true"></div>
-    <div class="container hero-body">
+    <div class="container hero-body hero-split">
       <div class="hero-copy">
+        <div class="hero-live"><span class="live-dot" aria-hidden="true"></span><span data-t="hero_live">Huizhou Engineering Desk · 12h Quote SLA · Direct OEM Plant</span></div>
         <span class="kicker" data-t="hero_kicker">Huizhou, China · Est. 2009 · IIK Commercial Division</span>
         <h1 data-t="hero_h1">Precision CNC Turning, 4-Axis Mill-Turn &amp; 500T Deep Drawing.</h1>
-        <p class="hero-lead" data-t="hero_lead">Factory-direct from our 17-year Huizhou plant: <strong>100+ in-house machines</strong> machining components up to <strong>Ø500 × 1,500 mm</strong> at <strong>±0.01 mm</strong>, backed by 2.5D CMM metrology and 12-hour engineer DFM quoting.</p>
+        <p class="hero-lead" data-t="hero_lead">Factory-direct from our 17-year Huizhou plant: <strong>100+ in-house machines</strong> producing <strong>316L quick-disconnect valves</strong>, long shafts up to <strong>Ø500 × 1,500 mm</strong>, and <strong>500T deep-drawn housings</strong> at <strong>±0.01 mm</strong>.</p>
         <div class="hero-actions">
           <a href="#quote" class="btn btn-light" data-t="hero_cta1">Upload CAD Drawing</a>
           <a href="/assets/IIK-Midas-Factory-Capability-Deck.pdf" target="_blank" rel="noopener" class="btn btn-ghost-dark" data-t="hero_cta2">6-Page Machine Deck (PDF)</a>
         </div>
       </div>
+
+      <!-- Above-the-Fold Instant CAD Drop Panel (Protolabs / RapidDirect CRO Pattern) -->
+      <aside class="hero-cad-card" aria-label="Instant CAD Upload">
+        <div class="hero-cad-head">
+          <span class="hero-cad-tag" data-t="hcad_tag">INSTANT CAD DROP · ZERO LOGIN</span>
+          <span class="hero-cad-sla">12h DFM</span>
+        </div>
+        <label class="hero-dropzone" id="heroDrop">
+          <svg class="hero-drop-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 15V4m0 0l-4 4m4-4l4 4"/><path d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2"/></svg>
+          <strong data-t="hcad_b">Drop STEP / IGES / PDF / DWG Drawing</strong>
+          <span data-t="hcad_s">or click to attach file — pre-fills your 12h engineer quote</span>
+          <input type="file" id="heroFile" multiple accept=".step,.stp,.igs,.iges,.dwg,.dxf,.pdf,.x_t,.sldprt,.m3d,.cdw,.zip">
+        </label>
+        <ul class="hero-cad-proof">
+          <li data-t="hcad_p1"><span>01</span>Pre-Signed Mutual NDA Before Transfer</li>
+          <li data-t="hcad_p2"><span>02</span>Zero Prototype MOQ · 3–7 Day FAI Samples</li>
+          <li data-t="hcad_p3"><span>03</span>EN 10204 3.1 Certs + 2.5D CMM Report</li>
+        </ul>
+        <div class="hero-cad-foot">
+          <a href="/assets/IIK-Midas-Mutual-NDA.pdf" target="_blank" rel="noopener" data-t="hcad_nda">Download Mutual NDA →</a>
+          <a href="https://wa.me/8613760460848?text=Hi%20Aaronz,%20I%20would%20like%20a%2015-min%20live%20video%20tour%20of%20Huizhou%20Midas." target="_blank" rel="noopener" data-t="hcad_wa">Live Video Audit →</a>
+        </div>
+      </aside>
     </div>
 
     <div class="hero-rail">
@@ -136,6 +160,17 @@
       </div>
     </div>
   </section>
+
+  <!-- ==================== STANDARDS & TRACEABILITY COMPLIANCE STRIP ==================== -->
+  <div class="trust-strip" aria-label="Standards and Compliance">
+    <div class="container trust-strip-inner">
+      <span><strong>STANDARDS</strong> DIN · ISO 2768-m/f · ASTM · GOST</span>
+      <span><strong>TRACEABILITY</strong> EN 10204 3.1 Mill Certs</span>
+      <span><strong>METROLOGY</strong> 2.5D Optical CMM · Air Gauges</span>
+      <span><strong>IP SECURITY</strong> 1-Page Mutual NDA</span>
+      <span><strong>LOGISTICS</strong> EXW · FOB Shenzhen · DDP EU/US/AU</span>
+    </div>
+  </div>
 
   <!-- ==================== 2. ARCHITECTURAL CAPABILITIES & EQUIPMENT LEDGER ==================== -->
   <section class="section" id="capabilities">
@@ -196,6 +231,46 @@
           <p data-t="gal_p">Every photograph and video below was filmed inside Huizhou Midas Industrial Co., Ltd. Select any item to inspect full resolution or play batch production footage.</p>
         </div>
       </div>
+
+      <!-- Flagship 316L Quick-Disconnect (QDC/UQD) & Poppet Valve Architectural Showcase -->
+      <div class="qdc-showcase">
+        <div class="qdc-main" data-open-img="assets/real/part-qdc-stainless-family-19pcs.jpg" tabindex="0" role="button">
+          <img src="assets/real/part-qdc-stainless-family-19pcs.jpg" alt="19-piece 316L stainless quick-disconnect coupling, monoblock 90-degree elbow, and sculpted poppet valve family" loading="lazy" width="1000" height="750">
+          <span class="qdc-badge" data-t="qdc_badge">NEW FLAGSHIP · 19-PC 316L FLUID &amp; QDC FAMILY</span>
+        </div>
+        <div class="qdc-side">
+          <div>
+            <span class="kicker" data-t="qdc_k">316L QDC · AI Liquid Cooling · Hydraulic Valves</span>
+            <h3 data-t="qdc_h">Zero-Weld 90° Elbows, 4-Port Poppet Stems &amp; Cartridge Cages.</h3>
+            <p data-t="qdc_p">Machined from solid 316L bar on our 20 four-axis mill-turn centers and 53 gang-tool lathes. Built for non-spill hydraulic quick-disconnects, server liquid-cooling manifolds (UQD), and high-pressure fluid OEMs.</p>
+            <div class="qdc-specs">
+              <div><small data-t="qdc_s1_l">Alloys</small><strong>316L · 17-4PH · Duplex</strong></div>
+              <div><small data-t="qdc_s2_l">Accuracy</small><strong>±0.01 mm · Ra 0.8</strong></div>
+              <div><small data-t="qdc_s3_l">Integrity</small><strong>Zero-Weld Monoblock</strong></div>
+              <div><small data-t="qdc_s4_l">Inspection</small><strong>100% Gauge + 2.5D CMM</strong></div>
+            </div>
+          </div>
+          <div class="qdc-thumbs">
+            <button type="button" class="qdc-thumb" data-open-img="assets/real/part-qdc-poppet-valve-stem.jpg">
+              <img src="assets/real/part-qdc-poppet-valve-stem.jpg" alt="4-Port Sculpted Poppet Valve Stem" loading="lazy" width="240" height="180">
+              <span data-t="qdc_t1">4-Port Poppet Stem</span>
+            </button>
+            <button type="button" class="qdc-thumb" data-open-img="assets/real/part-qdc-90deg-elbow-front.jpg">
+              <img src="assets/real/part-qdc-90deg-elbow-front.jpg" alt="Monoblock 90-Degree Stainless Elbow" loading="lazy" width="240" height="180">
+              <span data-t="qdc_t2">Monoblock 90° Elbow</span>
+            </button>
+            <button type="button" class="qdc-thumb" data-open-img="assets/real/part-qdc-radial-slotted-cage.jpg">
+              <img src="assets/real/part-qdc-radial-slotted-cage.jpg" alt="Radial Oblong-Port Cartridge Cage" loading="lazy" width="240" height="180">
+              <span data-t="qdc_t3">Radial-Slotted Cage</span>
+            </button>
+          </div>
+          <div class="qdc-actions">
+            <a href="#quote" class="btn btn-light btn-sm" data-t="qdc_cta1">Quote 316L QDC Drawings →</a>
+            <a href="/solutions/316l-stainless-valves-food-marine/" class="btn btn-ghost-dark btn-sm" data-t="qdc_cta2">316L Engineering Spec Page</a>
+          </div>
+        </div>
+      </div>
+
       <div class="tabs" id="galTabs"></div>
       <div class="gallery-grid" id="galGrid"></div>
     </div>
@@ -218,6 +293,57 @@
           <thead id="specHead"></thead>
           <tbody id="specBody"></tbody>
         </table>
+      </div>
+
+      <!-- Interactive Instant Machine-Line & Lead-Time Estimator (Protolabs/RapidDirect UX) -->
+      <div class="estimator-box" id="estimator">
+        <div class="estimator-head">
+          <div>
+            <span class="kicker" style="margin-bottom:6px" data-t="est_k">Interactive Feasibility &amp; Lead-Time Estimator</span>
+            <h3 data-t="est_h">Match Your Part to the Exact Huizhou Machine Line</h3>
+          </div>
+          <span class="estimator-badge" data-t="est_badge">LIVE ROUTING</span>
+        </div>
+        <div class="estimator-controls">
+          <label><span data-t="est_l1">Part Family / Process</span>
+            <select id="estProc" class="input">
+              <option value="qdc">316L QDC / Liquid-Cooling Valves &amp; Elbows</option>
+              <option value="mill">4-Axis Mill-Turn Shafts, Clutches &amp; Hubs</option>
+              <option value="hyd">Long Hollow Cylinders &amp; Rods (Ø500×1.5m)</option>
+              <option value="500t">500T Deep-Drawn Pump / Filter Housings + CNC</option>
+              <option value="thin">Thin-Wall Liners &amp; Double-Disc Ground Rings</option>
+            </select>
+          </label>
+          <label><span data-t="est_l2">Primary Material</span>
+            <select id="estMat" class="input">
+              <option value="316L">AISI 316L / 304 / 17-4PH Stainless</option>
+              <option value="42CrMo4">42CrMo4 / 20CrNiMo / 40Cr Alloy Steel</option>
+              <option value="Brass">CW614N / C3604 Brass / C95400 Bronze</option>
+              <option value="Al">6061-T6 / 7075-T6 Aluminum</option>
+              <option value="Ti">Ti-6Al-4V Titanium / Duplex 2205</option>
+            </select>
+          </label>
+          <label><span data-t="est_l3">Tightest Tolerance</span>
+            <select id="estTol" class="input">
+              <option value="std">±0.02–0.05 mm (ISO 2768-m)</option>
+              <option value="prec" selected>±0.01 mm (H7/h7 Precision)</option>
+              <option value="tight">±0.005 mm (Ground / Air-Gauge CTQ)</option>
+            </select>
+          </label>
+          <label><span data-t="est_l4">Order Volume</span>
+            <select id="estQty" class="input">
+              <option value="fai">5 – 50 pcs (FAI Prototype)</option>
+              <option value="pilot" selected>100 – 1,000 pcs (Pilot Batch)</option>
+              <option value="serial">1,000 – 50,000+ pcs (Serial OEM)</option>
+            </select>
+          </label>
+        </div>
+        <div class="estimator-result">
+          <div class="est-metric"><small data-t="est_r1">Recommended Line</small><strong id="estLine">—</strong></div>
+          <div class="est-metric"><small data-t="est_r2">Typical Lead Time</small><strong id="estLead">—</strong></div>
+          <div class="est-metric"><small data-t="est_r3">Included QC Package</small><strong id="estQc">—</strong></div>
+          <button type="button" class="btn btn-dark" id="estApply" data-t="est_btn">Pre-Fill RFQ With These Specs →</button>
+        </div>
       </div>
     </div>
   </section>
@@ -374,6 +500,13 @@
         <div class="form-field">
           <textarea class="input" name="message" id="fMsg" placeholder="Material grade, critical tolerances, finish, target lead time, or NDA request..."></textarea>
         </div>
+        <div class="qc-opts" aria-label="Inspection and compliance requirements">
+          <label class="qc-opt"><input type="checkbox" name="qc_opt" value="EN 10204 3.1 Material Cert" checked><span>EN 10204 3.1 Cert</span></label>
+          <label class="qc-opt"><input type="checkbox" name="qc_opt" value="2.5D CMM / FAI Report" checked><span>2.5D CMM / FAI</span></label>
+          <label class="qc-opt"><input type="checkbox" name="qc_opt" value="Pre-Signed Mutual NDA"><span>Mutual NDA</span></label>
+          <label class="qc-opt"><input type="checkbox" name="qc_opt" value="Electropolish / Passivation"><span>Passivation / Ra 0.8</span></label>
+          <label class="qc-opt"><input type="checkbox" name="qc_opt" value="Blister-Tray Export Pack"><span>Blister-Tray Pack</span></label>
+        </div>
         <button type="submit" class="btn btn-dark btn-block" id="rfqSubmit" data-t="f_btn">Submit RFQ for 12-Hour Quote</button>
         <div class="form-note" data-t="f_note">Confidential CAD handling · Mutual NDA signed prior to transfer on request</div>
         <div class="form-status" id="rfqStatus" aria-live="polite"></div>
@@ -465,6 +598,12 @@
   </div>
 </div>
 
-<script src="app.js?v=20261213a" defer></script>
+<!-- Mobile Sticky Quick-Action Bar (<= 680px) -->
+<div class="mob-bar" aria-label="Quick contact actions">
+  <a href="#quote" class="btn btn-light btn-sm" data-t="mob_cad">Upload CAD (12h Quote)</a>
+  <a href="https://wa.me/8613760460848?text=Hi%20Aaronz,%20I%20would%20like%20to%20request%20a%20CNC%20quote." target="_blank" rel="noopener" class="btn btn-wa-mob btn-sm">WhatsApp</a>
+</div>
+
+<script src="app.js?v=20261213b" defer></script>
 </body>
 </html>

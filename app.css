@@ -1127,3 +1127,344 @@ textarea.input { height: 96px; padding: 12px 14px; resize: vertical; }
   .rfq-card { padding: 26px 20px; }
   .tabs { gap: 16px; }
 }
+
+/* ==========================================================================
+   V20261213B FLAGSHIP UPGRADES — HERO CAD DROP, TRUST STRIP, 316L QDC
+   SHOWCASE, INTERACTIVE ESTIMATOR, QC OPTIONS & MOBILE STICKY BAR
+   ========================================================================== */
+.hero-split {
+  display: grid;
+  grid-template-columns: 1.18fr 0.82fr;
+  gap: 48px;
+  align-items: center;
+}
+.hero-live {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 12px;
+  margin-bottom: 18px;
+  border: 1px solid rgba(201, 169, 110, 0.34);
+  background: rgba(13, 16, 22, 0.72);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--obs-text);
+}
+.live-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #22c55e;
+  box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.22);
+}
+
+.hero-cad-card {
+  background: rgba(13, 16, 22, 0.86);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid var(--obs-line-strong);
+  padding: 26px;
+  box-shadow: 0 28px 60px rgba(0, 0, 0, 0.55);
+}
+.hero-cad-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+.hero-cad-tag {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  color: var(--titanium);
+}
+.hero-cad-sla {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  padding: 4px 8px;
+  background: var(--titanium);
+  color: var(--obs);
+}
+.hero-dropzone {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 6px;
+  padding: 24px 18px;
+  border: 1px dashed rgba(201, 169, 110, 0.52);
+  background: rgba(255, 255, 255, 0.03);
+  cursor: pointer;
+  transition: border-color 0.18s ease, background 0.18s ease;
+  margin-bottom: 18px;
+}
+.hero-dropzone:hover, .hero-dropzone.drag {
+  border-color: var(--titanium);
+  background: rgba(201, 169, 110, 0.09);
+}
+.hero-dropzone input { display: none; }
+.hero-drop-ic { width: 26px; height: 26px; color: var(--titanium); margin-bottom: 2px; }
+.hero-dropzone strong { font-size: 13.5px; font-weight: 600; color: var(--white); }
+.hero-dropzone span { font-size: 12px; color: var(--obs-muted); line-height: 1.45; }
+
+.hero-cad-proof {
+  list-style: none;
+  display: grid;
+  gap: 9px;
+  padding-bottom: 16px;
+  margin-bottom: 14px;
+  border-bottom: 1px solid var(--obs-line);
+}
+.hero-cad-proof li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12.5px;
+  color: var(--obs-text);
+}
+.hero-cad-proof li span {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  color: var(--titanium);
+  letter-spacing: 0.08em;
+}
+.hero-cad-foot {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+}
+.hero-cad-foot a { color: var(--obs-muted); transition: color 0.15s; }
+.hero-cad-foot a:hover { color: var(--titanium); }
+
+/* Standards & Traceability Compliance Strip */
+.trust-strip {
+  background: var(--obs-2);
+  border-bottom: 1px solid var(--obs-line);
+  color: var(--obs-muted);
+  padding: 15px 0;
+}
+.trust-strip-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  font-size: 12px;
+}
+.trust-strip-inner strong {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  color: var(--titanium);
+  margin-right: 6px;
+}
+
+/* Flagship 316L QDC & Poppet Valve Architectural Showcase */
+.qdc-showcase {
+  display: grid;
+  grid-template-columns: 1.12fr 0.88fr;
+  border: 1px solid var(--obs-line-strong);
+  background: var(--obs-2);
+  margin-bottom: 40px;
+}
+.qdc-main {
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  background: #040507;
+  min-height: 360px;
+}
+.qdc-main img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+.qdc-main:hover img { transform: scale(1.03); }
+.qdc-badge {
+  position: absolute;
+  left: 16px;
+  top: 16px;
+  padding: 6px 11px;
+  background: rgba(7, 9, 12, 0.86);
+  border: 1px solid rgba(201, 169, 110, 0.45);
+  color: var(--titanium);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10.5px;
+  letter-spacing: 0.1em;
+}
+.qdc-side {
+  padding: 32px 34px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+  border-left: 1px solid var(--obs-line);
+}
+.qdc-side h3 {
+  font-size: 24px;
+  line-height: 1.2;
+  font-weight: 500;
+  color: var(--white);
+  margin-bottom: 10px;
+  letter-spacing: -0.02em;
+}
+.qdc-side p { font-size: 13.5px; color: var(--obs-muted); line-height: 1.65; }
+.qdc-specs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 18px;
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid var(--obs-line);
+}
+.qdc-specs small {
+  display: block;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--obs-dim);
+}
+.qdc-specs strong { font-size: 13px; font-weight: 500; color: var(--white); }
+.qdc-thumbs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.qdc-thumb {
+  border: 1px solid var(--obs-line);
+  background: var(--obs-3);
+  padding: 0;
+  cursor: pointer;
+  text-align: left;
+  overflow: hidden;
+  transition: border-color 0.18s ease;
+}
+.qdc-thumb:hover { border-color: var(--titanium); }
+.qdc-thumb img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.qdc-thumb span {
+  display: block;
+  padding: 7px 8px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  color: var(--obs-text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.qdc-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+
+/* Interactive Instant Feasibility & Lead-Time Estimator */
+.estimator-box {
+  margin-top: 40px;
+  border: 1px solid var(--line-strong);
+  background: var(--white);
+  padding: 32px 34px;
+}
+.estimator-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+.estimator-head h3 { font-size: 21px; font-weight: 600; color: var(--ink); letter-spacing: -0.015em; }
+.estimator-badge {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  padding: 5px 10px;
+  background: var(--obs);
+  color: var(--titanium);
+}
+.estimator-controls {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-bottom: 20px;
+}
+.estimator-controls label { display: flex; flex-direction: column; gap: 6px; }
+.estimator-controls label span {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.estimator-result {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr 1.15fr auto;
+  gap: 18px;
+  align-items: center;
+  padding: 20px 22px;
+  background: var(--paper);
+  border-top: 2px solid var(--obs);
+}
+.est-metric small {
+  display: block;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+.est-metric strong { font-size: 14px; font-weight: 600; color: var(--ink); line-height: 1.35; }
+
+/* Granular QC Options in RFQ Form */
+.qc-opts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+.qc-opt {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border: 1px solid var(--line-strong);
+  background: var(--paper);
+  font-size: 12px;
+  color: var(--ink-2);
+  cursor: pointer;
+  user-select: none;
+}
+.qc-opt input { accent-color: var(--obs); }
+
+/* Mobile Sticky Quick-Action Bar */
+.mob-bar { display: none; }
+.btn-wa-mob { background: #15803d; color: var(--white); border-color: #15803d; }
+
+@media (max-width: 1120px) {
+  .hero-split, .qdc-showcase { grid-template-columns: 1fr; }
+  .qdc-side { border-left: 0; border-top: 1px solid var(--obs-line); }
+  .estimator-controls { grid-template-columns: repeat(2, 1fr); }
+  .estimator-result { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 680px) {
+  body { padding-bottom: 64px; }
+  .hero-cad-card { padding: 20px; }
+  .qdc-side { padding: 22px 18px; }
+  .qdc-thumbs { grid-template-columns: repeat(3, 1fr); gap: 6px; }
+  .estimator-box { padding: 22px 18px; }
+  .estimator-controls, .estimator-result { grid-template-columns: 1fr; }
+  .wa-fab { display: none; }
+  .mob-bar {
+    display: grid;
+    grid-template-columns: 1.4fr 0.8fr;
+    gap: 8px;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 80;
+    padding: 10px 14px;
+    background: rgba(7, 9, 12, 0.96);
+    border-top: 1px solid var(--obs-line-strong);
+    backdrop-filter: blur(12px);
+  }
+}

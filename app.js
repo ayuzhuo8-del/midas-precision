@@ -289,7 +289,26 @@
       ph: { name: "Full Name *", email: "Work Email *", comp: "Company", country: "Country", qty: "Quantity (e.g. 500 pcs)", msg: "Material grade, critical tolerances, finish, target lead time, or NDA request..." },
       ft_about: "IIK (IIKUNM Industrial Co., Ltd.) is the official international commercial division of Huizhou Midas Industrial Co., Ltd. — 17 years of precision CNC machining and 500T hydraulic deep drawing in Huizhou, China.",
       ft_h1: "Engineering Solutions", ft_h2: "Verticals & Tools", ft_h3: "Documentation", ft_legal: "Privacy Policy · GDPR & NDA Terms",
-      f_proc_ph: "Process (Optional)"
+      f_proc_ph: "Process (Optional)",
+      hero_live: "Huizhou Engineering Desk · 12h Quote SLA · Direct OEM Plant",
+      hcad_tag: "INSTANT CAD DROP · ZERO LOGIN", hcad_b: "Drop STEP / IGES / PDF / DWG Drawing",
+      hcad_s: "or click to attach file — pre-fills your 12h engineer quote",
+      hcad_p1: "<span>01</span>Pre-Signed Mutual NDA Before Transfer",
+      hcad_p2: "<span>02</span>Zero Prototype MOQ · 3–7 Day FAI Samples",
+      hcad_p3: "<span>03</span>EN 10204 3.1 Certs + 2.5D CMM Report",
+      hcad_nda: "Download Mutual NDA →", hcad_wa: "Live Video Audit →",
+      qdc_badge: "NEW FLAGSHIP · 19-PC 316L FLUID & QDC FAMILY",
+      qdc_k: "316L QDC · AI Liquid Cooling · Hydraulic Valves",
+      qdc_h: "Zero-Weld 90° Elbows, 4-Port Poppet Stems & Cartridge Cages.",
+      qdc_p: "Machined from solid 316L bar on our 20 four-axis mill-turn centers and 53 gang-tool lathes. Built for non-spill hydraulic quick-disconnects, server liquid-cooling manifolds (UQD), and high-pressure fluid OEMs.",
+      qdc_s1_l: "Alloys", qdc_s2_l: "Accuracy", qdc_s3_l: "Integrity", qdc_s4_l: "Inspection",
+      qdc_t1: "4-Port Poppet Stem", qdc_t2: "Monoblock 90° Elbow", qdc_t3: "Radial-Slotted Cage",
+      qdc_cta1: "Quote 316L QDC Drawings →", qdc_cta2: "316L Engineering Spec Page",
+      est_k: "Interactive Feasibility & Lead-Time Estimator", est_h: "Match Your Part to the Exact Huizhou Machine Line",
+      est_badge: "LIVE ROUTING", est_l1: "Part Family / Process", est_l2: "Primary Material",
+      est_l3: "Tightest Tolerance", est_l4: "Order Volume", est_r1: "Recommended Line",
+      est_r2: "Typical Lead Time", est_r3: "Included QC Package", est_btn: "Pre-Fill RFQ With These Specs →",
+      mob_cad: "Upload CAD (12h Quote)"
     },
     zh: {
       page_title: "IIK × 惠州迈达斯精密 | 精密CNC车铣加工与500T液压深拉源头工厂",
@@ -446,7 +465,26 @@
       ph: { name: "您的姓名 *", email: "工作邮箱 *", comp: "公司名称", country: "所在国家 / 城市", qty: "需求数量（如 500 件）", msg: "请补充材质牌号、关键公差、表面处理、目标交期或 NDA 需求..." },
       ft_about: "IIK（IIKUNM Industrial Co., Ltd.）为惠州市迈达斯有限公司直属国际商务部，17 年专注精密 CNC 车铣加工与 500T 液压深拉伸出口制造。",
       ft_h1: "核心工程方案", ft_h2: "细分行业与工具", ft_h3: "下载文档", ft_legal: "隐私声明 · GDPR 与 NDA 保密条款",
-      f_proc_ph: "选择加工工艺（选填）"
+      f_proc_ph: "选择加工工艺（选填）",
+      hero_live: "惠州工程核价台在线 · 12 小时出价 + DFM · 源头实厂直供",
+      hcad_tag: "免注册极速传图 · 12 小时出价", hcad_b: "拖放或点击上传 STEP / IGES / PDF / DWG 图纸",
+      hcad_s: "上传后自动带入下方 12 小时工程师核价单",
+      hcad_p1: "<span>01</span>发图前可下载预签 1 页双向 NDA 保密协议",
+      hcad_p2: "<span>02</span>打样 0 起订量 · 3–7 天极速 FAI 首件交付",
+      hcad_p3: "<span>03</span>出厂随附 EN 10204 3.1 材质单 + 2.5D CMM 全检",
+      hcad_nda: "下载双向 NDA →", hcad_wa: "15 分钟视频云验厂 →",
+      qdc_badge: "全新旗舰实拍 · 316L 快插与插装阀 19 件全系",
+      qdc_k: "316L 快插接头 · AI 液冷 UQD · 高压液压阀",
+      qdc_h: "整体棒料无焊缝 90° 弯头、4 孔伞形菌阀芯与腰型孔阀笼。",
+      qdc_p: "由厂内 20 台四轴车铣复合与 53 台排刀机整料一体加工，专供无泄漏液压快插接头（QDC）、AI 服务器液冷歧管（UQD）及欧美高端流体控制 OEM。",
+      qdc_s1_l: "常用材料", qdc_s2_l: "精度与光洁度", qdc_s3_l: "结构可靠性", qdc_s4_l: "出货检测",
+      qdc_t1: "4 孔伞形菌阀芯", qdc_t2: "整体 90° 无焊缝弯头", qdc_t3: "径向腰型孔阀笼",
+      qdc_cta1: "上传 316L 快插/阀件图纸报价 →", qdc_cta2: "查看 316L 专属技术页",
+      est_k: "交互式工艺匹配与交期评估器", est_h: "10 秒匹配您的零件对应的惠州产线与交期",
+      est_badge: "实时工艺路由", est_l1: "零件类型 / 工艺", est_l2: "主要材质",
+      est_l3: "最严公差要求", est_l4: "预计订单批量", est_r1: "推荐匹配产线",
+      est_r2: "参考交付周期", est_r3: "随货标配质检包", est_btn: "一键带入下方询价单 →",
+      mob_cad: "上传图纸 (12h 报价)"
     },
     ru: {
       page_title: "IIK × Huizhou Midas | Токарно-фрезерная ЧПУ и вытяжка 500Т",
@@ -603,7 +641,26 @@
       ph: { name: "Ваше имя *", email: "Рабочий email *", comp: "Компания", country: "Страна / город", qty: "Количество (напр. 500 шт)", msg: "Марка стали (ГОСТ/DIN), допуски, покрытие, сроки..." },
       ft_about: "IIK (IIKUNM Industrial Co., Ltd.) — официальный международный экспортный отдел завода Huizhou Midas Industrial Co., Ltd. (17 лет ЧПУ и вытяжки 500Т).",
       ft_h1: "Инженерные решения", ft_h2: "Отрасли и инструменты", ft_h3: "Документация", ft_legal: "Конфиденциальность · GDPR и NDA",
-      f_proc_ph: "Процесс (необязательно)"
+      f_proc_ph: "Процесс (необязательно)",
+      hero_live: "Инженерный отдел в Хуэйчжоу · Расчёт за 12 ч · Прямой завод",
+      hcad_tag: "БЫСТРАЯ ЗАГРУЗКА CAD · БЕЗ РЕГИСТРАЦИИ", hcad_b: "Перетащите STEP / IGES / PDF / КОМПАС-3D",
+      hcad_s: "файл автоматически прикрепится к заявке на расчёт за 12 часов",
+      hcad_p1: "<span>01</span>Предподписанное взаимное NDA до передачи файлов",
+      hcad_p2: "<span>02</span>Без MOQ на образцы · FAI за 3–7 дней",
+      hcad_p3: "<span>03</span>Сертификаты EN 10204 3.1 + протокол 2.5D КИМ",
+      hcad_nda: "Скачать NDA →", hcad_wa: "Видеоаудит цеха →",
+      qdc_badge: "ФЛАГМАН · 19 ДЕТАЛЕЙ БРС И КЛАПАНОВ 316L",
+      qdc_k: "БРС из 316L · Жидкостное охлаждение · Гидроклапаны",
+      qdc_h: "Монолитные угольники 90° без сварки, штоки с 4 окнами и гильзы.",
+      qdc_p: "Цельная обработка из прутка 316L на 20 четырёхосевых центрах и 53 автоматах ЧПУ для герметичных быстроразъёмных муфт и клапанов высокого давления.",
+      qdc_s1_l: "Сплавы", qdc_s2_l: "Точность", qdc_s3_l: "Конструкция", qdc_s4_l: "Контроль",
+      qdc_t1: "Шток с 4 окнами", qdc_t2: "Угольник 90° без сварки", qdc_t3: "Гильза с пазами",
+      qdc_cta1: "Рассчитать детали 316L →", qdc_cta2: "Техстраница 316L",
+      est_k: "Подбор линии и сроков производства", est_h: "Подберите станочную линию под вашу деталь за 10 секунд",
+      est_badge: "ПОДБОР ЛИНИИ", est_l1: "Тип детали / процесс", est_l2: "Материал",
+      est_l3: "Жёсткий допуск", est_l4: "Объём партии", est_r1: "Рекомендуемая линия",
+      est_r2: "Ориентировочный срок", est_r3: "Комплект ОТК", est_btn: "Подставить в заявку на расчёт →",
+      mob_cad: "Загрузить CAD (12ч)"
     }
   };
 
@@ -775,11 +832,15 @@
   function openLightbox(idx) {
     const item = GALLERY[idx]; if (!item) return;
     const [title, desc] = item[curLang] || item.en;
-    const m = document.getElementById("lightboxModal");
+    const m = document.getElementById("lightbox");
     const media = document.getElementById("lbMedia");
-    document.getElementById("lbMeta").textContent = item.tag;
-    document.getElementById("lbTitle").textContent = title;
-    document.getElementById("lbDesc").textContent = desc;
+    const tagEl = document.getElementById("lbTag");
+    if (!m || !media) return;
+    if (tagEl) tagEl.textContent = item.tag;
+    const tEl = document.getElementById("lbTitle");
+    const dEl = document.getElementById("lbDesc");
+    if (tEl) tEl.textContent = title;
+    if (dEl) dEl.textContent = desc;
     if (item.type === "video" && item.vid) {
       media.innerHTML = `<video src="${item.vid}" poster="${item.img}" controls autoplay playsinline></video>`;
     } else {
@@ -789,43 +850,164 @@
     m.setAttribute("aria-hidden", "false");
   }
   function closeLightbox() {
-    const m = document.getElementById("lightboxModal");
+    const m = document.getElementById("lightbox");
+    if (!m) return;
     m.classList.remove("open");
     m.setAttribute("aria-hidden", "true");
-    document.getElementById("lbMedia").innerHTML = "";
+    const media = document.getElementById("lbMedia");
+    if (media) media.innerHTML = "";
+  }
+
+  /* ---------- INTERACTIVE FEASIBILITY & LEAD-TIME ESTIMATOR ---------- */
+  const EST_LINES = {
+    qdc: {
+      en: ["20× 4-Axis Mill-Turn + 53 Gang Lathes", "3–7 d FAI / 12–18 d Serial", "EN 10204 3.1 + 100% Thread Gauge + 2.5D CMM"],
+      zh: ["20 台 4 轴车铣复合 + 53 台高速排刀机", "3–7 天打样 / 12–18 天大货", "EN 10204 3.1 + 100% 螺纹通止规 + 2.5D 影像仪"],
+      ru: ["20× 4-осевых + 53 автомата ЧПУ", "3–7 дн. образец / 12–18 дн. серия", "EN 10204 3.1 + калибры + 2.5D КИМ"],
+      proc: "4-Axis CNC Mill-Turn",
+    },
+    mill: {
+      en: ["20× 4-Axis Live-Tool Mill-Turn (Simple 5-Axis)", "4–7 d FAI / 14–20 d Serial", "2.5D CMM + Optical Profile Projector + EN 3.1"],
+      zh: ["20 台 4 轴动力刀塔车铣复合（可做简易 5 轴）", "4–7 天打样 / 14–20 天大货", "2.5D 影像仪 + 光学投影仪 + EN 10204 3.1"],
+      ru: ["20× 4-осевых токарно-фрезерных центров", "4–7 дн. образец / 14–20 дн. серия", "2.5D КИМ + проектор + EN 10204 3.1"],
+      proc: "4-Axis CNC Mill-Turn",
+    },
+    hyd: {
+      en: ["10× Long-Shaft & Heavy Lathes (Ø500×1,500mm)", "5–8 d FAI / 15–22 d Serial", "Runout / Concentricity Check + EPE Sleeve Pack"],
+      zh: ["10 台超长轴/重型数控车床（Ø500×1,500mm）", "5–8 天打样 / 15–22 天大货", "同轴度/跳动全检 + 独立珍珠棉护套包装"],
+      ru: ["10× тяжёлых длинномерных станков (Ø500×1,5 м)", "5–8 дн. образец / 15–22 дн. серия", "Контроль биения + защита EPE"],
+      proc: "Long-Shaft Turning (up to Ø500×1.5m)",
+    },
+    "500t": {
+      en: ["500T / 250T Hydraulic Press + In-House CNC", "15–22 d Tooling+FAI / 10–15 d Repeat", "Wall-Thickness + ±0.02mm Bore CMM + 100% Client Die"],
+      zh: ["500T/250T 液压深拉伸机 + 厂内 CNC 精车", "15–22 天开模试样 / 10–15 天返单", "壁厚与 ±0.02mm 内孔 CMM 检测 + 模具 100% 归属客户"],
+      ru: ["Пресс 500Т/250Т + собственная ЧПУ-доработка", "15–22 дн. штамп+FAI / 10–15 дн. повтор", "Контроль толщины + КИМ ±0,02 мм + штамп клиента"],
+      proc: "500T Hydraulic Deep Drawing + CNC",
+    },
+    thin: {
+      en: ["53 Gang Lathes (Full-Wrap Jaws) + 2 Double-Disc Grinders", "4–7 d FAI / 12–16 d Serial", "Custom Air Gauges + ±0.005–0.01mm Parallelism"],
+      zh: ["53 台排刀机（整圆软爪）+ 2 台双端面磨床", "4–7 天打样 / 12–16 天大货", "专用气动量仪 + ±0.005–0.01mm 平行度全检"],
+      ru: ["53 автомата + 2 двухсторонних шлифстанка", "4–7 дн. образец / 12–16 дн. серия", "Пневмокалибры + параллельность ±0,005–0,01 мм"],
+      proc: "Double-Disc Surface Grinding",
+    },
+  };
+
+  function updateEstimator() {
+    const p = document.getElementById("estProc")?.value || "qdc";
+    const tol = document.getElementById("estTol")?.value || "prec";
+    const qty = document.getElementById("estQty")?.value || "pilot";
+    const cfg = EST_LINES[p] || EST_LINES.qdc;
+    const [line, lead, qc] = cfg[curLang] || cfg.en;
+    const elL = document.getElementById("estLine");
+    const elT = document.getElementById("estLead");
+    const elQ = document.getElementById("estQc");
+    if (elL) elL.textContent = line;
+    if (elT) elT.textContent = lead + (tol === "tight" ? " (+2d QC)" : "");
+    if (elQ) elQ.textContent = qc + (qty === "serial" ? " · 30m Patrol" : "");
   }
 
   /* ---------- INIT EVENTS ---------- */
   document.addEventListener("DOMContentLoaded", () => {
     curLang = detectLang();
     render();
+    updateEstimator();
 
     document.querySelectorAll(".lang-btn").forEach(btn => {
       btn.addEventListener("click", () => {
         curLang = btn.dataset.lang;
         render();
+        updateEstimator();
       });
     });
 
-    document.getElementById("closeLightbox")?.addEventListener("click", closeLightbox);
-    document.getElementById("lightboxModal")?.addEventListener("click", e => { if (e.target.id === "lightboxModal") closeLightbox(); });
+    // Fixed Lightbox & Legal Modal IDs
+    document.getElementById("lbClose")?.addEventListener("click", closeLightbox);
+    document.getElementById("lightbox")?.addEventListener("click", e => { if (e.target.id === "lightbox") closeLightbox(); });
 
     const lm = document.getElementById("legalModal");
-    document.getElementById("openLegalBtn")?.addEventListener("click", () => { lm.classList.add("open"); lm.setAttribute("aria-hidden", "false"); });
-    document.getElementById("closeLegal")?.addEventListener("click", () => { lm.classList.remove("open"); lm.setAttribute("aria-hidden", "true"); });
+    document.getElementById("openLegal")?.addEventListener("click", () => { lm?.classList.add("open"); lm?.setAttribute("aria-hidden", "false"); });
+    document.getElementById("legalClose")?.addEventListener("click", () => { lm?.classList.remove("open"); lm?.setAttribute("aria-hidden", "true"); });
     lm?.addEventListener("click", e => { if (e.target === lm) { lm.classList.remove("open"); lm.setAttribute("aria-hidden", "true"); } });
     document.addEventListener("keydown", e => { if (e.key === "Escape") { closeLightbox(); lm?.classList.remove("open"); } });
 
-    // File dropzone indicator
-    const fileInp = document.getElementById("rfqFile");
-    const fileOut = document.getElementById("fileOut");
-    fileInp?.addEventListener("change", () => {
-      if (!fileInp.files?.length) { fileOut.textContent = ""; return; }
-      fileOut.textContent = Array.from(fileInp.files).map(f => `${f.name} (${Math.max(1, Math.round(f.size / 1024))} KB)`).join(" · ");
+    // Featured 316L QDC Showcase -> Open Lightbox directly by image path
+    document.querySelectorAll("[data-open-img]").forEach(el => {
+      const openByImg = () => {
+        const targetImg = el.getAttribute("data-open-img");
+        const idx = GALLERY.findIndex(g => g.img === targetImg);
+        if (idx >= 0) openLightbox(idx);
+      };
+      el.addEventListener("click", openByImg);
+      el.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openByImg(); } });
     });
 
-    // Live FormSubmit Binary CAD RFQ submission (proven 26c63ee6065c0d53ed9a8b6587c6db0b)
-    const form = document.getElementById("mainRfqForm");
+    // Estimator live updates & 1-click RFQ pre-fill
+    ["estProc", "estMat", "estTol", "estQty"].forEach(id => {
+      document.getElementById(id)?.addEventListener("change", updateEstimator);
+    });
+    document.getElementById("estApply")?.addEventListener("click", () => {
+      const pKey = document.getElementById("estProc")?.value || "qdc";
+      const matSel = document.getElementById("estMat");
+      const tolSel = document.getElementById("estTol");
+      const qtySel = document.getElementById("estQty");
+      const fProc = document.getElementById("fProc");
+      const fQty = document.getElementById("fQty");
+      const fMsg = document.getElementById("fMsg");
+      if (fProc && EST_LINES[pKey]) fProc.value = EST_LINES[pKey].proc;
+      if (fQty && qtySel) fQty.value = qtySel.options[qtySel.selectedIndex].text;
+      if (fMsg && matSel && tolSel) {
+        fMsg.value = `Estimator Pre-Fill:\n- Material: ${matSel.options[matSel.selectedIndex].text}\n- Tolerance: ${tolSel.options[tolSel.selectedIndex].text}\n- Line: ${document.getElementById("estLine")?.textContent || ""}\n`;
+      }
+      document.getElementById("quote")?.scrollIntoView({ behavior: "smooth" });
+      setTimeout(() => document.getElementById("fName")?.focus(), 550);
+    });
+
+    // File dropzone indicator (Hero CAD Drop + Main RFQ Dropzone)
+    const fileInp = document.getElementById("rfqFile");
+    const fileOut = document.getElementById("fileLabel");
+    const showFiles = (flist) => {
+      if (!fileOut) return;
+      if (!flist || !flist.length) { fileOut.textContent = ""; return; }
+      fileOut.textContent = Array.from(flist).map(f => `${f.name} (${Math.max(1, Math.round(f.size / 1024))} KB)`).join(" · ");
+    };
+    fileInp?.addEventListener("change", () => showFiles(fileInp.files));
+
+    const bindDrop = (zoneId, inputEl, jumpToQuote) => {
+      const zone = document.getElementById(zoneId);
+      if (!zone) return;
+      ["dragenter", "dragover"].forEach(ev => zone.addEventListener(ev, e => { e.preventDefault(); zone.classList.add("drag"); }));
+      ["dragleave", "drop"].forEach(ev => zone.addEventListener(ev, e => { e.preventDefault(); zone.classList.remove("drag"); }));
+      zone.addEventListener("drop", e => {
+        const files = e.dataTransfer?.files;
+        if (files && files.length && fileInp) {
+          const dt = new DataTransfer();
+          Array.from(files).forEach(f => dt.items.add(f));
+          fileInp.files = dt.files;
+          showFiles(fileInp.files);
+          if (jumpToQuote) {
+            document.getElementById("quote")?.scrollIntoView({ behavior: "smooth" });
+            setTimeout(() => document.getElementById("fName")?.focus(), 550);
+          }
+        }
+      });
+      if (inputEl && inputEl !== fileInp) {
+        inputEl.addEventListener("change", () => {
+          if (inputEl.files?.length && fileInp) {
+            const dt = new DataTransfer();
+            Array.from(inputEl.files).forEach(f => dt.items.add(f));
+            fileInp.files = dt.files;
+            showFiles(fileInp.files);
+            document.getElementById("quote")?.scrollIntoView({ behavior: "smooth" });
+            setTimeout(() => document.getElementById("fName")?.focus(), 550);
+          }
+        });
+      }
+    };
+    bindDrop("dropzone", fileInp, false);
+    bindDrop("heroDrop", document.getElementById("heroFile"), true);
+
+    // Live FormSubmit Binary CAD RFQ submission (Fixed #rfqForm binding + QC options)
+    const form = document.getElementById("rfqForm");
     form?.addEventListener("submit", async (e) => {
       e.preventDefault();
       const status = document.getElementById("rfqStatus");
@@ -841,6 +1023,7 @@
       const files = fileInp?.files ? Array.from(fileInp.files) : [];
       const totalBytes = files.reduce((s, f) => s + f.size, 0);
       const hasAttach = files.length > 0 && totalBytes <= MAX_BYTES;
+      const qcChecked = Array.from(form.querySelectorAll('input[name="qc_opt"]:checked')).map(c => c.value);
 
       btn.disabled = true;
       btn.textContent = curLang === "zh" ? (hasAttach ? "正在上传图纸并提交..." : "正在提交询盘...") : (hasAttach ? "Uploading CAD & sending..." : "Sending RFQ...");
@@ -853,7 +1036,8 @@
       fd.append("_replyto", email);
       fd.append("source_url", window.location.href);
       fd.append("lang", curLang);
-      new FormData(form).forEach((v, k) => { if (k !== "drawing") fd.append(k, v); });
+      if (qcChecked.length) fd.append("qc_requirements", qcChecked.join(", "));
+      new FormData(form).forEach((v, k) => { if (k !== "drawing" && k !== "qc_opt") fd.append(k, v); });
       if (hasAttach) {
         files.forEach(f => fd.append("attachment", f, f.name));
       } else if (files.length > 0) {
