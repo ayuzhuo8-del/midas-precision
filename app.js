@@ -688,6 +688,16 @@
       if (d[k] !== undefined) el.innerHTML = d[k];
     });
 
+    // Language-aware Capability Deck PDF links (ZH / EN / RU)
+    const deckHref = curLang === "zh"
+      ? "/assets/IIK-Midas-Factory-Capability-Deck-ZH.pdf"
+      : curLang === "ru"
+        ? "/assets/IIK-Midas-Factory-Capability-Deck-RU.pdf"
+        : "/assets/IIK-Midas-Factory-Capability-Deck.pdf";
+    document.querySelectorAll('a[href*="IIK-Midas-Factory-Capability-Deck"]').forEach(a => {
+      a.setAttribute("href", deckHref);
+    });
+
     // Placeholders
     const setPh = (id, v) => { const e = document.getElementById(id); if (e && v) e.placeholder = v; };
     setPh("fName", d.ph.name); setPh("fEmail", d.ph.email); setPh("fComp", d.ph.comp);
