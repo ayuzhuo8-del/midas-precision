@@ -310,7 +310,13 @@
       est_l3: "Tightest Tolerance", est_l4: "Order Volume", est_r1: "Recommended Line",
       est_r2: "Typical Lead Time", est_r3: "Included QC Package", est_btn: "Pre-Fill RFQ With These Specs →",
       mob_cad: "Upload CAD (12h Quote)",
-      stg_t1: "01 · 316L QDC", stg_t2: "02 · CNC Hall", stg_t3: "03 · 500T Press"
+      stg_t1: "01 · 316L QDC", stg_t2: "02 · CNC Hall", stg_t3: "03 · 500T Press",
+      pb1_h: "Solid-Bar Monoblock 90° Elbows & Poppets",
+      pb1_p: "4-axis mill-turning from solid 316L bar eliminates brazed micro-pinholes and HAZ corrosion in AI server liquid cooling & 350-bar manifolds.",
+      pb2_h: "Deep-Drawn + CNC Flanged Pump Housings",
+      pb2_p: "In-house 500T hydraulic deep drawing followed by CNC flange facing & bore turning eliminates 75% billet chip waste at 1,000+ pcs/yr.",
+      pb3_h: "Zero-Ovality 0.5 mm Liners & Ground Rings",
+      pb3_p: "Full-wrap soft jaws on 53 gang-tool lathes plus 2 double-disc grinders prevent 3-jaw chuck distortion on canned-motor cans & bearing rings."
     },
     zh: {
       page_title: "IIK × 惠州迈达斯精密 | 精密CNC车铣加工与500T液压深拉源头工厂",
@@ -488,7 +494,13 @@
       est_l3: "最严公差要求", est_l4: "预计订单批量", est_r1: "推荐匹配产线",
       est_r2: "参考交付周期", est_r3: "随货标配质检包", est_btn: "一键带入下方询价单 →",
       mob_cad: "上传图纸 (12h 报价)",
-      stg_t1: "01 · 316L 快插", stg_t2: "02 · 百台车间", stg_t3: "03 · 500T 深拉"
+      stg_t1: "01 · 316L 快插", stg_t2: "02 · 百台车间", stg_t3: "03 · 500T 深拉",
+      pb1_h: "316L 整体棒料无焊缝 90° 弯头与菌形阀芯",
+      pb1_p: "20 台四轴车铣整料一体成型，彻底消除焊接微漏孔与热影响区腐蚀，直供 AI 液冷 UQD 与 350 bar 液压歧管。",
+      pb2_h: "500T 液压深拉伸 + 厂内 CNC 精车泵壳/滤壳",
+      pb2_p: "厂内 500T 深拉近净成型加 CNC 精车法兰与止口，年采 1,000 件以上比纯棒料车削直省 75% 废屑与 40%–65% 单价。",
+      pb3_h: "0.5 mm 零椭圆薄壁镜面缸套与双端面磨轴承环",
+      pb3_p: "53 台排刀机配整圆软爪加 2 台双端面磨床，彻底杜绝三爪卡盘夹持变形，2.5D 影像仪非接触全检。"
     },
     ru: {
       page_title: "IIK × Huizhou Midas | Токарно-фрезерная ЧПУ и вытяжка 500Т",
@@ -666,7 +678,13 @@
       est_l3: "Жёсткий допуск", est_l4: "Объём партии", est_r1: "Рекомендуемая линия",
       est_r2: "Ориентировочный срок", est_r3: "Комплект ОТК", est_btn: "Подставить в заявку на расчёт →",
       mob_cad: "Загрузить CAD (12ч)",
-      stg_t1: "01 · БРС 316L", stg_t2: "02 · Цех ЧПУ", stg_t3: "03 · Пресс 500Т"
+      stg_t1: "01 · БРС 316L", stg_t2: "02 · Цех ЧПУ", stg_t3: "03 · Пресс 500Т",
+      pb1_h: "Цельные угольники 90° 316L без сварки и клапаны",
+      pb1_p: "4-осевая обработка из цельного прутка 316L исключает микроутечки пайки в контурах жидкостного охлаждения UQD и гидросистемах 350 бар.",
+      pb2_h: "Глубокая вытяжка 500Т + ЧПУ корпусов насосов",
+      pb2_p: "Вытяжка на прессе 500Т и финишная проточка фланцев на одном заводе снижают цену на 40%–65% при объёме от 1 000 шт./год.",
+      pb3_h: "Тонкостенные гильзы 0,5 мм и шлифованные кольца",
+      pb3_p: "Спецоснастка на 53 автоматах и 2 двухсторонних шлифстанка исключают овальность гильз герметичных насосов и колец."
     }
   };
 
@@ -1031,6 +1049,7 @@
           Array.from(files).forEach(f => dt.items.add(f));
           fileInp.files = dt.files;
           showFiles(fileInp.files);
+          if (window.iikTrack) window.iikTrack("ev_cad_drop");
           if (jumpToQuote) {
             document.getElementById("quote")?.scrollIntoView({ behavior: "smooth" });
             setTimeout(() => document.getElementById("fName")?.focus(), 550);
@@ -1098,10 +1117,16 @@
           body: fd
         });
         if (!res.ok) throw new Error("HTTP " + res.status);
+        if (window.iikTrack) window.iikTrack("ev_rfq_ok");
+        const comp = (document.getElementById("fComp")?.value || "").trim();
+        const proc = (document.getElementById("fProc")?.value || "").trim();
+        const qty = (document.getElementById("fQty")?.value || "").trim();
+        const waMsg = encodeURIComponent(`Hi Aaronz, I just submitted an RFQ on iikunm.online (${name}${comp ? " / " + comp : ""}${proc ? " · " + proc : ""}${qty ? " · " + qty : ""}). Looking forward to your 12h DFM quote.`);
         status.className = "form-status ok";
-        status.textContent = curLang === "zh"
-          ? "已收到您的图纸与询盘，惠州工艺师将在 12 小时内通过邮箱回复报价与 DFM 建议。"
-          : "RFQ received by Aaronz (IIK × Midas). Expect your engineer DFM review & quote within 12 hours.";
+        status.innerHTML = (curLang === "zh"
+          ? "已收到您的图纸与询盘，惠州工艺师将在 12 小时内回复报价与 DFM 建议。"
+          : "RFQ received by Aaronz (IIK × Midas). Expect your engineer DFM review &amp; quote within 12 hours.")
+          + `<br><a class="rfq-wa-fast" href="https://wa.me/8613760460848?text=${waMsg}" target="_blank" rel="noopener">${curLang === "zh" ? "加急？点此直连 Aaronz WhatsApp (+86 137 6046 0848) →" : "Urgent project? Fast-track on WhatsApp (+86 137 6046 0848) →"}</a>`;
         form.reset();
         if (fileOut) fileOut.textContent = "";
       } catch (err) {

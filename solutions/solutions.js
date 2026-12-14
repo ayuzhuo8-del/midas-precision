@@ -2,7 +2,7 @@
   // Load shared silent private telemetry pulse across all /solutions/ pages
   if (!document.querySelector('script[src*="iik-pulse.js"]')) {
     const ps = document.createElement('script');
-    ps.src = '/assets/iik-pulse.js?v=20261214';
+    ps.src = '/assets/iik-pulse.js?v=20261215a';
     ps.defer = true;
     document.head.appendChild(ps);
   }
@@ -67,9 +67,11 @@
           body: fd
         });
         if (!res.ok) throw new Error('HTTP ' + res.status);
+        if (window.iikTrack) window.iikTrack('ev_rfq_ok');
+        const waText = encodeURIComponent('Hi Aaronz, I just submitted an RFQ on ' + solutionSlug + ' (' + name + ').');
         if (status) {
           status.className = 'form-status ok';
-          status.textContent = 'RFQ received by Aaronz (IIK × Midas). Expect your DFM review & quote within 12 hours.';
+          status.innerHTML = 'RFQ received by Aaronz (IIK × Midas). Expect your DFM review &amp; quote within 12 hours. <a href="https://wa.me/8613760460848?text=' + waText + '" target="_blank" rel="noopener" style="color:#4ade80;text-decoration:underline;margin-left:6px">Fast-track on WhatsApp →</a>';
         }
         form.reset();
         const fn = form.querySelector('.file-name');

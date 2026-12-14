@@ -46,6 +46,9 @@
       fetch(BASE + encodeURIComponent(key), { method: "GET", mode: "cors", keepalive: true }).catch(() => {});
     } catch {}
   }
+  window.iikTrack = function (key) {
+    if (key && /^[a-z0-9_-]{2,40}$/i.test(key)) ping(key);
+  };
 
   function bjDateKey() {
     const now = new Date(Date.now() + 8 * 3600 * 1000);
@@ -89,13 +92,23 @@
     }
   } catch {}
 
-  // Track high-intent clicks (PDF downloads, WhatsApp clicks, RFQ form submits)
+  // Track high-intent clicks & micro-conversions (PDF, WhatsApp, CAD drop, Estimator, RFQ)
   document.addEventListener("click", (e) => {
     const a = e.target && e.target.closest ? e.target.closest("a") : null;
-    if (!a) return;
-    const href = (a.getAttribute("href") || "").toLowerCase();
-    if (href.includes(".pdf")) ping("ev_pdf");
-    else if (href.includes("wa.me/") || href.includes("whatsapp.com")) ping("ev_wa");
+    if (a) {
+      const href = (a.getAttribute("href") || "").toLowerCase();
+      if (href.includes(".pdf")) ping("ev_pdf");
+      else if (href.includes("wa.me/") || href.includes("whatsapp.com")) ping("ev_wa");
+    }
+    const estBtn = e.target && e.target.closest ? e.target.closest("#estApply") : null;
+    if (estBtn) ping("ev_est_apply");
+  }, true);
+
+  document.addEventListener("change", (e) => {
+    const t = e.target;
+    if (t && t.type === "file" && t.files && t.files.length > 0) {
+      ping("ev_cad_drop");
+    }
   }, true);
 
   document.addEventListener("submit", (e) => {

@@ -306,8 +306,10 @@ td.num { text-align: right; font-weight: 600; color: var(--brass); }
         <h2>高意向动作 &amp; 访客语种分布 <span>实时只读</span></h2>
         <ul class="stat-list">
           <li class="stat-row"><span>PDF 手册 / 白皮书 / NDA 下载</span><strong class="mono" id="evPdf">—</strong></li>
+          <li class="stat-row"><span>CAD 图纸选择 / 拖入 (ev_cad_drop)</span><strong class="mono" id="evCad">—</strong></li>
+          <li class="stat-row"><span>工艺评估器 1 键预填 (ev_est_apply)</span><strong class="mono" id="evEst">—</strong></li>
           <li class="stat-row"><span>WhatsApp 按钮点击</span><strong class="mono" id="evWa">—</strong></li>
-          <li class="stat-row"><span>CAD / RFQ 表单提交</span><strong class="mono" id="evRfq">—</strong></li>
+          <li class="stat-row"><span>表单提交 / 真实送达 (RFQ / OK)</span><strong class="mono" id="evRfq">—</strong></li>
           <li class="stat-row"><span>英文 / 中文 / 俄文 访客会话</span><strong class="mono" id="langSplit">—</strong></li>
         </ul>
       </section>
@@ -394,7 +396,7 @@ td.num { text-align: right; font-weight: 600; color: var(--brass); }
     const statusEl = document.getElementById("lastUpdated");
     if (statusEl) statusEl.textContent = "正在同步 Fly.io 实时计数...";
     const days = last7DaysBj();
-    const coreKeys = ["pv_total", "uv_total", "ev_pdf", "ev_wa", "ev_rfq", "lang_en", "lang_zh", "lang_ru"];
+    const coreKeys = ["pv_total", "uv_total", "ev_pdf", "ev_cad_drop", "ev_est_apply", "ev_wa", "ev_rfq", "ev_rfq_ok", "lang_en", "lang_zh", "lang_ru"];
     const allKeys = [...coreKeys, ...days.map(d => d.key), ...PAGES.map(p => p[0])];
     const vals = await Promise.all(allKeys.map(readKey));
     const map = {};
@@ -405,10 +407,12 @@ td.num { text-align: right; font-weight: 600; color: var(--brass); }
     document.getElementById("kToday").textContent = (map[todayObj.key] || 0).toLocaleString();
     document.getElementById("kTodayDate").textContent = todayObj.full + " (UTC+8)";
     document.getElementById("kUv").textContent = map.uv_total.toLocaleString();
-    document.getElementById("kConv").textContent = (map.ev_pdf + map.ev_wa + map.ev_rfq).toLocaleString();
+    document.getElementById("kConv").textContent = (map.ev_pdf + map.ev_cad_drop + map.ev_wa + map.ev_rfq).toLocaleString();
     document.getElementById("evPdf").textContent = map.ev_pdf.toLocaleString();
+    document.getElementById("evCad").textContent = map.ev_cad_drop.toLocaleString();
+    document.getElementById("evEst").textContent = map.ev_est_apply.toLocaleString();
     document.getElementById("evWa").textContent = map.ev_wa.toLocaleString();
-    document.getElementById("evRfq").textContent = map.ev_rfq.toLocaleString();
+    document.getElementById("evRfq").textContent = `${map.ev_rfq.toLocaleString()} / ${map.ev_rfq_ok.toLocaleString()} OK`;
     document.getElementById("langSplit").textContent = `${map.lang_en} 英 / ${map.lang_zh} 中 / ${map.lang_ru} 俄`;
 
     // Render 7-day chart

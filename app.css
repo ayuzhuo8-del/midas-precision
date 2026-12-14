@@ -1454,6 +1454,63 @@ textarea.input { height: 96px; padding: 12px 14px; resize: vertical; }
 }
 .qdc-actions { display: flex; gap: 10px; flex-wrap: wrap; }
 
+/* Quantified Engineering Process Benchmarks */
+.proof-strip {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-top: 36px;
+}
+.proof-card {
+  background: var(--white);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  padding: 22px 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+}
+.proof-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  font-size: 10.5px;
+  color: var(--muted);
+}
+.proof-top strong {
+  padding: 3px 8px;
+  border-radius: 4px;
+  background: var(--obs);
+  color: var(--titanium);
+  font-size: 10px;
+}
+.proof-card h3 { font-size: 16.5px; font-weight: 600; color: var(--ink); line-height: 1.32; }
+.proof-card p { font-size: 13.5px; color: var(--muted); line-height: 1.6; }
+.proof-foot {
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+  font-size: 11px;
+  color: var(--steel);
+  font-variant-numeric: tabular-nums;
+}
+.rfq-wa-fast {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 10px;
+  padding: 8px 14px;
+  border-radius: var(--radius);
+  background: #15803d;
+  color: #ffffff;
+  font-size: 12.5px;
+  font-weight: 500;
+  text-decoration: none;
+}
+.rfq-wa-fast:hover { background: #166534; }
+@media (max-width: 960px) { .proof-strip { grid-template-columns: 1fr; } }
+
 /* Interactive Instant Feasibility & Lead-Time Estimator */
 .estimator-box {
   margin-top: 40px;
