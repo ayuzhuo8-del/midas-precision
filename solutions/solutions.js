@@ -2,7 +2,7 @@
   // Load shared silent private telemetry pulse across all /solutions/ pages
   if (!document.querySelector('script[src*="iik-pulse.js"]')) {
     const ps = document.createElement('script');
-    ps.src = '/assets/iik-pulse.js?v=20261215a';
+    ps.src = '/assets/iik-pulse.js?v=20261215b';
     ps.defer = true;
     document.head.appendChild(ps);
   }

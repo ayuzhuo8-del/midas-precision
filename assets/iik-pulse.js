@@ -61,6 +61,7 @@
   function pageKey(path) {
     if (path === "/" || path === "/index.html") return "pg_home";
     if (path.includes("lp.html")) return "pg_lp";
+    if (path.includes("uqd-uqdb-quick-disconnect-cnc-machining")) return "pg_uqd_guide";
     if (path.includes("316l-quick-disconnect-uqd-liquid-cooling")) return "pg_qdc_uqd";
     if (path.includes("hydraulic-cylinder-barrels")) return "pg_hydraulics";
     if (path.includes("500t-deep-drawn-pump")) return "pg_500t_pump";
