@@ -362,14 +362,18 @@ td.num { text-align: right; font-weight: 600; color: var(--brass); }
     return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, "0")).join("");
   }
 
+  const valCache = {};
   async function readKey(key) {
     try {
       const r = await fetch(GET_BASE + encodeURIComponent(key), { cache: "no-store" });
-      if (!r.ok) return 0;
+      if (r.status === 404) { valCache[key] = 0; return 0; }
+      if (!r.ok) return valCache[key] ?? 0;
       const j = await r.json();
-      return typeof j.value === "number" ? j.value : 0;
+      const v = typeof j.value === "number" ? j.value : 0;
+      valCache[key] = v;
+      return v;
     } catch {
-      return 0;
+      return valCache[key] ?? 0;
     }
   }
 
@@ -474,7 +478,28 @@ td.num { text-align: right; font-weight: 600; color: var(--brass); }
     syncIgnoreUI();
   });
 
-  document.getElementById("btnRefresh").addEventListener("click", loadStats);
+  let refreshLock = false;
+  document.getElementById("btnRefresh").addEventListener("click", async () => {
+    if (refreshLock) return;
+    refreshLock = true;
+    const btn = document.getElementById("btnRefresh");
+    await loadStats();
+    let sec = 10;
+    const tick = () => {
+      if (!btn) return;
+      if (sec <= 0) {
+        btn.disabled = false;
+        btn.textContent = "刷新数据";
+        refreshLock = false;
+        return;
+      }
+      btn.disabled = true;
+      btn.textContent = `刷新数据 (${sec}s)`;
+      sec -= 1;
+      setTimeout(tick, 1000);
+    };
+    tick();
+  });
   document.getElementById("btnLock").addEventListener("click", () => {
     sessionStorage.removeItem("iik_owner_unlocked");
     window.location.href = "/iik-owner-desk/";
