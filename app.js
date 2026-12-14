@@ -244,6 +244,7 @@
       sol_p: "Detailed tolerance tables, material comparisons, DFM guidance, and our interactive 500T deep drawing vs. CNC break-even calculator.",
       sol_hub_btn: "Open Solutions Directory →",
       sols: [
+        ["NEW · AI COOLING", "316L QDC & UQD Elbows", "Zero-weld 90° elbows, 4-port poppets & liquid cooling.", "/solutions/316l-quick-disconnect-uqd-liquid-cooling/"],
         ["HYDRAULICS", "Hydraulic Barrels & Spools", "Hollow tubes up to Ø500×1,500 mm & ±0.01 mm spool valves.", "/solutions/hydraulic-cylinder-barrels-machining/"],
         ["500T PRESS + CNC", "500T Deep Drawn Housings", "Pump bell housings & filter shells with secondary CNC.", "/solutions/500t-deep-drawn-pump-housings/"],
         ["4-AXIS MILL-TURN", "Mill-Turn Shafts & Clutches", "Single-setup 3-jaw clutches, torque hubs & simple 5-axis.", "/solutions/4-axis-mill-turn-shafts-manifolds/"],
@@ -308,7 +309,8 @@
       est_badge: "LIVE ROUTING", est_l1: "Part Family / Process", est_l2: "Primary Material",
       est_l3: "Tightest Tolerance", est_l4: "Order Volume", est_r1: "Recommended Line",
       est_r2: "Typical Lead Time", est_r3: "Included QC Package", est_btn: "Pre-Fill RFQ With These Specs →",
-      mob_cad: "Upload CAD (12h Quote)"
+      mob_cad: "Upload CAD (12h Quote)",
+      stg_t1: "01 · 316L QDC", stg_t2: "02 · CNC Hall", stg_t3: "03 · 500T Press"
     },
     zh: {
       page_title: "IIK × 惠州迈达斯精密 | 精密CNC车铣加工与500T液压深拉源头工厂",
@@ -416,10 +418,11 @@
         ["05", "成品品检室最终审核", "高要求零件转入独立品检室，通过 2.5D 影像仪、气动量仪与粗糙度仪出具出厂实测单。"],
         ["06", "防锈防磕出口包装", "钢件采用 VCI 防锈油与气相防锈膜，黄铜与精密螺纹件采用独立吸塑托盘装出口免熏蒸木箱。"],
       ],
-      sol_kicker: "细分行业工程页", sol_h2: "八大行业方案与成本测算工具",
+      sol_kicker: "细分行业工程页", sol_h2: "九大行业方案与成本测算工具",
       sol_p: "按欧美采购实际需求整理的独立技术页，包含工艺对比、材料选型、DFM 建议及 500T 深拉 vs 棒料车削在线计算器。",
       sol_hub_btn: "打开方案总目录 →",
       sols: [
+        ["全新 · AI 液冷", "316L 快插与 UQD 弯头", "整体棒料无焊缝 90° 弯头、4 孔菌形阀芯与液冷快插。", "/solutions/316l-quick-disconnect-uqd-liquid-cooling/"],
         ["液压系统", "液压油缸筒与滑阀芯", "最大 Ø500×1,500 mm 空心缸筒与 ±0.01 mm 滑阀。", "/solutions/hydraulic-cylinder-barrels-machining/"],
         ["500T 液压机", "500T 深拉泵壳与滤筒", "厂内 500T 深拉伸加 CNC 二次精车法兰面。", "/solutions/500t-deep-drawn-pump-housings/"],
         ["四轴车铣复合", "复杂传动轴与三爪离合器", "一次装夹完工，覆盖简易五轴与高强扭矩毂。", "/solutions/4-axis-mill-turn-shafts-manifolds/"],
@@ -484,7 +487,8 @@
       est_badge: "实时工艺路由", est_l1: "零件类型 / 工艺", est_l2: "主要材质",
       est_l3: "最严公差要求", est_l4: "预计订单批量", est_r1: "推荐匹配产线",
       est_r2: "参考交付周期", est_r3: "随货标配质检包", est_btn: "一键带入下方询价单 →",
-      mob_cad: "上传图纸 (12h 报价)"
+      mob_cad: "上传图纸 (12h 报价)",
+      stg_t1: "01 · 316L 快插", stg_t2: "02 · 百台车间", stg_t3: "03 · 500T 深拉"
     },
     ru: {
       page_title: "IIK × Huizhou Midas | Токарно-фрезерная ЧПУ и вытяжка 500Т",
@@ -596,6 +600,7 @@
       sol_p: "Подробные допуски, сравнение сплавов, советы DFM и интерактивный калькулятор окупаемости вытяжки 500Т против токарки из прутка.",
       sol_hub_btn: "Открыть каталог решений →",
       sols: [
+        ["НОВИНКА · UQD", "БРС 316L и угольники 90°", "Цельные угольники без сварки, 4-портовые клапаны и ЦОД.", "/solutions/316l-quick-disconnect-uqd-liquid-cooling/"],
         ["ГИДРАВЛИКА", "Гильзы цилиндров и золотники", "Полые трубы до Ø500×1 500 мм и золотники ±0,01 мм.", "/solutions/hydraulic-cylinder-barrels-machining/"],
         ["ПРЕСС 500Т", "Вытяжка корпусов насосов", "Глубокая вытяжка 500Т + чистовая ЧПУ фланцев.", "/solutions/500t-deep-drawn-pump-housings/"],
         ["4-ОСЕВАЯ ЧПУ", "Сложные валы и муфты", "3-кулачковые муфты, ступицы и простая 5-осевая.", "/solutions/4-axis-mill-turn-shafts-manifolds/"],
@@ -660,7 +665,8 @@
       est_badge: "ПОДБОР ЛИНИИ", est_l1: "Тип детали / процесс", est_l2: "Материал",
       est_l3: "Жёсткий допуск", est_l4: "Объём партии", est_r1: "Рекомендуемая линия",
       est_r2: "Ориентировочный срок", est_r3: "Комплект ОТК", est_btn: "Подставить в заявку на расчёт →",
-      mob_cad: "Загрузить CAD (12ч)"
+      mob_cad: "Загрузить CAD (12ч)",
+      stg_t1: "01 · БРС 316L", stg_t2: "02 · Цех ЧПУ", stg_t3: "03 · Пресс 500Т"
     }
   };
 
@@ -838,9 +844,11 @@
     `).join("");
   }
 
-  /* ---------- LIGHTBOX ---------- */
+  /* ---------- LIGHTBOX & ACCESSIBLE DIALOG FOCUS MANAGEMENT ---------- */
+  let lastTriggerEl = null;
   function openLightbox(idx) {
     const item = GALLERY[idx]; if (!item) return;
+    lastTriggerEl = document.activeElement;
     const [title, desc] = item[curLang] || item.en;
     const m = document.getElementById("lightbox");
     const media = document.getElementById("lbMedia");
@@ -858,14 +866,16 @@
     }
     m.classList.add("open");
     m.setAttribute("aria-hidden", "false");
+    document.getElementById("lbClose")?.focus();
   }
   function closeLightbox() {
     const m = document.getElementById("lightbox");
-    if (!m) return;
+    if (!m || !m.classList.contains("open")) return;
     m.classList.remove("open");
     m.setAttribute("aria-hidden", "true");
     const media = document.getElementById("lbMedia");
     if (media) media.innerHTML = "";
+    if (lastTriggerEl && typeof lastTriggerEl.focus === "function") lastTriggerEl.focus();
   }
 
   /* ---------- INTERACTIVE FEASIBILITY & LEAD-TIME ESTIMATOR ---------- */
@@ -930,15 +940,42 @@
       });
     });
 
-    // Fixed Lightbox & Legal Modal IDs
+    // Hero 3-Tab Real Shop-Floor Visual Stage
+    const stageImg = document.getElementById("heroStageImg");
+    const stageCap = document.getElementById("heroStageCap");
+    document.querySelectorAll(".stage-tab").forEach(tab => {
+      tab.addEventListener("click", () => {
+        document.querySelectorAll(".stage-tab").forEach(t => {
+          const on = t === tab;
+          t.classList.toggle("active", on);
+          t.setAttribute("aria-selected", on ? "true" : "false");
+        });
+        if (stageImg && tab.dataset.stageSrc) stageImg.src = tab.dataset.stageSrc;
+        if (stageCap && tab.dataset.stageCap) stageCap.textContent = tab.dataset.stageCap;
+      });
+    });
+
+    // Fixed Lightbox & Legal Modal IDs with Focus Restore
     document.getElementById("lbClose")?.addEventListener("click", closeLightbox);
     document.getElementById("lightbox")?.addEventListener("click", e => { if (e.target.id === "lightbox") closeLightbox(); });
 
     const lm = document.getElementById("legalModal");
-    document.getElementById("openLegal")?.addEventListener("click", () => { lm?.classList.add("open"); lm?.setAttribute("aria-hidden", "false"); });
-    document.getElementById("legalClose")?.addEventListener("click", () => { lm?.classList.remove("open"); lm?.setAttribute("aria-hidden", "true"); });
-    lm?.addEventListener("click", e => { if (e.target === lm) { lm.classList.remove("open"); lm.setAttribute("aria-hidden", "true"); } });
-    document.addEventListener("keydown", e => { if (e.key === "Escape") { closeLightbox(); lm?.classList.remove("open"); } });
+    let legalTrigger = null;
+    const closeLegal = () => {
+      if (!lm || !lm.classList.contains("open")) return;
+      lm.classList.remove("open");
+      lm.setAttribute("aria-hidden", "true");
+      if (legalTrigger && typeof legalTrigger.focus === "function") legalTrigger.focus();
+    };
+    document.getElementById("openLegal")?.addEventListener("click", e => {
+      legalTrigger = e.currentTarget;
+      lm?.classList.add("open");
+      lm?.setAttribute("aria-hidden", "false");
+      document.getElementById("legalClose")?.focus();
+    });
+    document.getElementById("legalClose")?.addEventListener("click", closeLegal);
+    lm?.addEventListener("click", e => { if (e.target === lm) closeLegal(); });
+    document.addEventListener("keydown", e => { if (e.key === "Escape") { closeLightbox(); closeLegal(); } });
 
     // Featured 316L QDC Showcase -> Open Lightbox directly by image path
     document.querySelectorAll("[data-open-img]").forEach(el => {
