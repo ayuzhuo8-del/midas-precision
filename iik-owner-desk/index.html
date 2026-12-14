@@ -1,0 +1,507 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>IIK × Midas · 内部流量与转化看板</title>
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<style>
+:root {
+  --bg: #09090b;
+  --surface: #111114;
+  --elev: #18181b;
+  --line: rgba(255, 255, 255, 0.09);
+  --line-s: rgba(255, 255, 255, 0.18);
+  --text: #f4f4f5;
+  --muted: #a1a1aa;
+  --dim: #71717a;
+  --brass: #c9a65d;
+  --ok: #22c55e;
+  --err: #ef4444;
+  --r: 6px;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100dvh;
+  padding: 28px 20px 64px;
+  -webkit-font-smoothing: antialiased;
+}
+.mono { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-variant-numeric: tabular-nums; }
+.wrap { max-width: 1060px; margin: 0 auto; }
+
+/* Passcode Lock Screen */
+.gate {
+  max-width: 400px;
+  margin: 12dvh auto 0;
+  background: var(--surface);
+  border: 1px solid var(--line-s);
+  border-radius: var(--r);
+  padding: 28px 26px;
+}
+.gate-tag { font-size: 11px; color: var(--brass); letter-spacing: 0.1em; margin-bottom: 10px; }
+.gate h1 { font-size: 20px; font-weight: 600; margin-bottom: 8px; }
+.gate p { font-size: 13px; color: var(--muted); line-height: 1.6; margin-bottom: 18px; }
+.gate form { display: flex; gap: 8px; }
+.gate input {
+  flex: 1;
+  height: 40px;
+  padding: 0 12px;
+  background: var(--bg);
+  border: 1px solid var(--line-s);
+  border-radius: var(--r);
+  color: var(--text);
+  font-size: 14px;
+}
+.gate input:focus { outline: 2px solid var(--brass); outline-offset: 1px; }
+.btn {
+  height: 40px;
+  padding: 0 16px;
+  border-radius: var(--r);
+  border: 1px solid transparent;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: transform 140ms ease-out, background-color 140ms ease-out, border-color 140ms ease-out;
+}
+.btn:active { transform: scale(0.985); }
+.btn-primary { background: var(--text); color: var(--bg); }
+.btn-primary:hover { background: var(--brass); }
+.btn-ghost { background: transparent; color: var(--text); border-color: var(--line-s); height: 34px; padding: 0 12px; font-size: 12px; }
+.btn-ghost:hover { border-color: var(--brass); color: var(--brass); }
+.gate-err { color: var(--err); font-size: 12px; margin-top: 10px; min-height: 18px; }
+
+/* Dashboard */
+.dash { display: none; }
+.dash.open { display: block; }
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 14px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 24px;
+}
+.top h1 { font-size: 22px; font-weight: 600; margin-bottom: 4px; }
+.top small { font-size: 12px; color: var(--muted); }
+.top-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+
+.ignore-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 12px 16px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  margin-bottom: 22px;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+.ignore-bar label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text);
+  cursor: pointer;
+  font-weight: 500;
+}
+.ignore-bar input { accent-color: var(--brass); width: 15px; height: 15px; }
+
+.kpis {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-bottom: 22px;
+}
+.kpi {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  padding: 18px 20px;
+}
+.kpi-lbl { font-size: 11.5px; color: var(--muted); margin-bottom: 8px; }
+.kpi-val { font-size: 30px; font-weight: 600; color: var(--text); line-height: 1.1; }
+.kpi-val.accent { color: var(--brass); }
+.kpi-sub { font-size: 11.5px; color: var(--dim); margin-top: 6px; }
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  padding: 20px 22px;
+}
+.card h2 { font-size: 14px; font-weight: 600; margin-bottom: 16px; display: flex; justify-content: space-between; align-items: center; }
+.card h2 span { font-size: 11px; font-weight: 400; color: var(--dim); }
+
+/* 7-Day Bar Chart */
+.chart {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 10px;
+  height: 170px;
+  align-items: end;
+  padding-top: 22px;
+}
+.bar-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+  justify-content: flex-end;
+  gap: 6px;
+}
+.bar-num { font-size: 11px; color: var(--text); }
+.bar-track {
+  width: 100%;
+  max-width: 44px;
+  flex: 1;
+  display: flex;
+  align-items: flex-end;
+  background: var(--elev);
+  border-radius: 4px;
+  overflow: hidden;
+}
+.bar-fill {
+  width: 100%;
+  background: var(--brass);
+  border-radius: 4px 4px 0 0;
+  min-height: 2px;
+  transition: height 180ms ease-out;
+}
+.bar-date { font-size: 10.5px; color: var(--muted); }
+
+/* Conversion & Lang List */
+.stat-list { list-style: none; display: grid; gap: 10px; }
+.stat-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 12px;
+  background: var(--elev);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  font-size: 13px;
+}
+.stat-row strong { color: var(--brass); font-size: 15px; }
+
+/* Page Breakdown Table */
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th {
+  text-align: left;
+  padding: 10px 12px;
+  font-size: 11px;
+  color: var(--dim);
+  border-bottom: 1px solid var(--line-s);
+  font-weight: 500;
+}
+td { padding: 11px 12px; border-bottom: 1px solid var(--line); color: var(--text); }
+td.path { color: var(--muted); font-size: 12px; }
+td.num { text-align: right; font-weight: 600; color: var(--brass); }
+.bar-inline {
+  width: 110px;
+  height: 6px;
+  background: var(--elev);
+  border-radius: 3px;
+  overflow: hidden;
+  display: inline-block;
+  vertical-align: middle;
+  margin-right: 10px;
+}
+.bar-inline > i { display: block; height: 100%; background: var(--brass); }
+
+.foot-note { margin-top: 18px; font-size: 11.5px; color: var(--dim); line-height: 1.6; }
+
+@media (max-width: 820px) {
+  .kpis { grid-template-columns: repeat(2, 1fr); }
+  .grid-2 { grid-template-columns: 1fr; }
+}
+@media (max-width: 520px) {
+  .kpis { grid-template-columns: 1fr; }
+  .bar-inline { display: none; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <!-- Lock Screen -->
+  <section class="gate" id="gate">
+    <div class="gate-tag mono">IIK × MIDAS · PRIVATE OWNER DESK</div>
+    <h1>内部流量监控看板</h1>
+    <p>本页面已设置禁止搜索引擎收录（noindex），仅限内部使用。查看此看板不会增加任何官网访问量。</p>
+    <form id="gateForm">
+      <input type="password" id="passInput" placeholder="请输入内部口令" autocomplete="current-password" required>
+      <button type="submit" class="btn btn-primary">进入看板</button>
+    </form>
+    <div class="gate-err" id="gateErr" aria-live="polite"></div>
+  </section>
+
+  <!-- Private Analytics Dashboard -->
+  <main class="dash" id="dash">
+    <div class="top">
+      <div>
+        <h1>IIK × Midas 官网实时浏览量与转化看板</h1>
+        <small class="mono" id="lastUpdated">正在读取实时数据...</small>
+      </div>
+      <div class="top-actions">
+        <button type="button" class="btn btn-ghost" id="btnRefresh">刷新数据</button>
+        <button type="button" class="btn btn-ghost" id="btnCopyLink">复制一键免密书签链接</button>
+        <a href="/" class="btn btn-ghost" style="display:inline-flex;align-items:center;text-decoration:none">返回官网</a>
+        <button type="button" class="btn btn-ghost" id="btnLock">锁定退出</button>
+      </div>
+    </div>
+
+    <div class="ignore-bar">
+      <label>
+        <input type="checkbox" id="chkIgnore">
+        开启「本机访问免计入统计」（强烈建议老板与 DSH 开启，自己浏览官网绝不刷假数据）
+      </label>
+      <span class="mono" id="ignoreState">状态：检测中</span>
+    </div>
+
+    <div class="kpis">
+      <div class="kpi">
+        <div class="kpi-lbl">全站累计总浏览量 (Total PV)</div>
+        <div class="kpi-val accent mono" id="kTotal">—</div>
+        <div class="kpi-sub">含首页、广告单页与全部 9 个行业页</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-lbl">今日浏览量 (北京时间)</div>
+        <div class="kpi-val mono" id="kToday">—</div>
+        <div class="kpi-sub mono" id="kTodayDate">—</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-lbl">独立会话访客 (Unique Sessions)</div>
+        <div class="kpi-val mono" id="kUv">—</div>
+        <div class="kpi-sub">同一浏览器单次访问自动去重</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-lbl">高意向转化动作总计</div>
+        <div class="kpi-val mono" id="kConv">—</div>
+        <div class="kpi-sub">PDF 下载 + WhatsApp + 表单提交</div>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <section class="card">
+        <h2>最近 7 天每日浏览量趋势 <span class="mono">UTC+8 北京时间</span></h2>
+        <div class="chart" id="dayChart"></div>
+      </section>
+
+      <section class="card">
+        <h2>高意向动作 &amp; 访客语种分布 <span>实时只读</span></h2>
+        <ul class="stat-list">
+          <li class="stat-row"><span>PDF 手册 / 白皮书 / NDA 下载</span><strong class="mono" id="evPdf">—</strong></li>
+          <li class="stat-row"><span>WhatsApp 按钮点击</span><strong class="mono" id="evWa">—</strong></li>
+          <li class="stat-row"><span>CAD / RFQ 表单提交</span><strong class="mono" id="evRfq">—</strong></li>
+          <li class="stat-row"><span>英文 / 中文 / 俄文 访客会话</span><strong class="mono" id="langSplit">—</strong></li>
+        </ul>
+      </section>
+    </div>
+
+    <section class="card">
+      <h2>各页面浏览量明细排行 <span class="mono">只读查询 · 零自增</span></h2>
+      <table>
+        <thead>
+          <tr>
+            <th>页面名称</th>
+            <th>路径</th>
+            <th style="text-align:right">累计浏览量 (PV)</th>
+          </tr>
+        </thead>
+        <tbody id="pageTable"></tbody>
+      </table>
+    </section>
+
+    <div class="foot-note">
+      提示：此私密看板仅统计非爬虫真实浏览器访问量。如需查看访客国家、具体城市、鼠标录像回放与 Google 关键词来源，后续只需在官网接入免费的 Microsoft Clarity 与 Google Search Console 即可叠加使用。<br>
+      首页隐秘快捷入口：在官网任意位置按 <span class="mono">Ctrl + Shift + L</span>，或在页脚版权文字上快速连点 5 下。
+    </div>
+  </main>
+</div>
+
+<script>
+(function () {
+  const NS = "iik-midas-7f3a9c2e";
+  const GET_BASE = "https://abacus.jasoncameron.dev/get/" + NS + "/";
+  // SHA-256 of owner passcode
+  const PASS_HASH = "805c1261b7a61186f598c59a5acb12ba02b14f9e8a667458e81560992936dc70";
+  let unlockedKey = "";
+
+  const PAGES = [
+    ["pg_home", "主站首页（中/英/俄三语）", "/"],
+    ["pg_qdc_uqd", "316L 快插 QDC & AI 液冷 UQD 狙击页", "/solutions/316l-quick-disconnect-uqd-liquid-cooling/"],
+    ["pg_316l_valves", "316L 不锈钢食饮灌装与船用阀页", "/solutions/316l-stainless-valves-food-marine/"],
+    ["pg_500t_pump", "500T 重型深拉伸 + CNC 泵壳页", "/solutions/500t-deep-drawn-pump-housings/"],
+    ["pg_hydraulics", "Ø500×1.5m 大型液压油缸与长轴页", "/solutions/hydraulic-cylinder-barrels-machining/"],
+    ["pg_4axis", "4 轴车铣复合与三爪离合器页", "/solutions/4-axis-mill-turn-shafts-manifolds/"],
+    ["pg_mining_dth", "矿山 DTH 潜孔锤合金钢零件页", "/solutions/mining-dth-hammer-cnc-parts/"],
+    ["pg_thin_wall", "薄壁镜面缸套与双端面磨轴承环页", "/solutions/thin-wall-sleeves-bearing-rings/"],
+    ["pg_calc_500t", "500T 深拉 vs CNC 降本计算器", "/solutions/500t-deep-drawing-vs-cnc-turning-cost/"],
+    ["pg_vs_brokers", "惠州直供工厂 vs 中间商对比页", "/solutions/china-direct-cnc-vs-online-brokers/"],
+    ["pg_solutions", "行业工程方案总目录", "/solutions/"],
+    ["pg_lp", "广告/社媒极速报价单页 (LP)", "/lp.html"],
+  ];
+
+  async function sha256(str) {
+    const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(str));
+    return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, "0")).join("");
+  }
+
+  async function readKey(key) {
+    try {
+      const r = await fetch(GET_BASE + encodeURIComponent(key), { cache: "no-store" });
+      if (!r.ok) return 0;
+      const j = await r.json();
+      return typeof j.value === "number" ? j.value : 0;
+    } catch {
+      return 0;
+    }
+  }
+
+  function last7DaysBj() {
+    const out = [];
+    const nowMs = Date.now() + 8 * 3600 * 1000;
+    for (let i = 6; i >= 0; i--) {
+      const d = new Date(nowMs - i * 86400 * 1000);
+      const y = d.getUTCFullYear();
+      const m = String(d.getUTCMonth() + 1).padStart(2, "0");
+      const day = String(d.getUTCDate()).padStart(2, "0");
+      out.push({ key: "pv_day_" + y + m + day, label: m + "-" + day, full: y + "-" + m + "-" + day });
+    }
+    return out;
+  }
+
+  async function loadStats() {
+    const statusEl = document.getElementById("lastUpdated");
+    if (statusEl) statusEl.textContent = "正在同步 Fly.io 实时计数...";
+    const days = last7DaysBj();
+    const coreKeys = ["pv_total", "uv_total", "ev_pdf", "ev_wa", "ev_rfq", "lang_en", "lang_zh", "lang_ru"];
+    const allKeys = [...coreKeys, ...days.map(d => d.key), ...PAGES.map(p => p[0])];
+    const vals = await Promise.all(allKeys.map(readKey));
+    const map = {};
+    allKeys.forEach((k, i) => { map[k] = vals[i]; });
+
+    const todayObj = days[days.length - 1];
+    document.getElementById("kTotal").textContent = map.pv_total.toLocaleString();
+    document.getElementById("kToday").textContent = (map[todayObj.key] || 0).toLocaleString();
+    document.getElementById("kTodayDate").textContent = todayObj.full + " (UTC+8)";
+    document.getElementById("kUv").textContent = map.uv_total.toLocaleString();
+    document.getElementById("kConv").textContent = (map.ev_pdf + map.ev_wa + map.ev_rfq).toLocaleString();
+    document.getElementById("evPdf").textContent = map.ev_pdf.toLocaleString();
+    document.getElementById("evWa").textContent = map.ev_wa.toLocaleString();
+    document.getElementById("evRfq").textContent = map.ev_rfq.toLocaleString();
+    document.getElementById("langSplit").textContent = `${map.lang_en} 英 / ${map.lang_zh} 中 / ${map.lang_ru} 俄`;
+
+    // Render 7-day chart
+    const maxDay = Math.max(1, ...days.map(d => map[d.key] || 0));
+    document.getElementById("dayChart").innerHTML = days.map(d => {
+      const v = map[d.key] || 0;
+      const pct = Math.max(2, Math.round((v / maxDay) * 100));
+      return `<div class="bar-col">
+        <span class="bar-num mono">${v}</span>
+        <div class="bar-track"><div class="bar-fill" style="height:${pct}%"></div></div>
+        <span class="bar-date mono">${d.label}</span>
+      </div>`;
+    }).join("");
+
+    // Render sorted per-page table
+    const rows = PAGES.map(([k, name, path]) => ({ name, path, val: map[k] || 0 }))
+      .sort((a, b) => b.val - a.val);
+    const maxPg = Math.max(1, rows[0]?.val || 1);
+    document.getElementById("pageTable").innerHTML = rows.map(r => {
+      const pct = Math.round((r.val / maxPg) * 100);
+      return `<tr>
+        <td>${r.name}</td>
+        <td class="path mono">${r.path}</td>
+        <td class="num mono"><span class="bar-inline"><i style="width:${pct}%"></i></span>${r.val.toLocaleString()}</td>
+      </tr>`;
+    }).join("");
+
+    const now = new Date();
+    if (statusEl) statusEl.textContent = "最后更新：" + now.toLocaleString("zh-CN") + "（只读模式，不计入访问量）";
+  }
+
+  function syncIgnoreUI() {
+    const chk = document.getElementById("chkIgnore");
+    const st = document.getElementById("ignoreState");
+    const on = localStorage.getItem("iik_owner_ignore") === "1";
+    if (chk) chk.checked = on;
+    if (st) st.textContent = on ? "状态：已屏蔽本机（不会刷高统计）" : "状态：未屏蔽本机（建议勾选）";
+  }
+
+  function unlock() {
+    sessionStorage.setItem("iik_owner_unlocked", "1");
+    document.getElementById("gate").style.display = "none";
+    document.getElementById("dash").classList.add("open");
+    syncIgnoreUI();
+    loadStats();
+  }
+
+  async function tryPass(raw) {
+    const clean = (raw || "").trim();
+    const h = await sha256(clean);
+    if (h === PASS_HASH) {
+      unlockedKey = clean;
+      unlock();
+      return true;
+    }
+    return false;
+  }
+
+  document.getElementById("gateForm").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const ok = await tryPass(document.getElementById("passInput").value);
+    document.getElementById("gateErr").textContent = ok ? "" : "口令错误，请重试。";
+  });
+
+  document.getElementById("chkIgnore").addEventListener("change", (e) => {
+    localStorage.setItem("iik_owner_ignore", e.target.checked ? "1" : "0");
+    syncIgnoreUI();
+  });
+
+  document.getElementById("btnRefresh").addEventListener("click", loadStats);
+  document.getElementById("btnLock").addEventListener("click", () => {
+    sessionStorage.removeItem("iik_owner_unlocked");
+    window.location.href = "/iik-owner-desk/";
+  });
+  document.getElementById("btnCopyLink").addEventListener("click", async () => {
+    const url = window.location.origin + "/iik-owner-desk/" + (unlockedKey ? "?k=" + encodeURIComponent(unlockedKey) : "");
+    try {
+      await navigator.clipboard.writeText(url);
+      document.getElementById("btnCopyLink").textContent = "已复制书签链接 ✓";
+      setTimeout(() => { document.getElementById("btnCopyLink").textContent = "复制一键免密书签链接"; }, 2000);
+    } catch {
+      prompt("复制此私密书签链接：", url);
+    }
+  });
+
+  // Auto-unlock via bookmark ?k=... or active session
+  (async () => {
+    if (sessionStorage.getItem("iik_owner_unlocked") === "1") {
+      unlock();
+      return;
+    }
+    const qk = new URLSearchParams(window.location.search).get("k");
+    if (qk && await tryPass(qk)) {
+      try { history.replaceState(null, "", "/iik-owner-desk/"); } catch {}
+    }
+  })();
+})();
+</script>
+</body>
+</html>

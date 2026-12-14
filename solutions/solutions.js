@@ -1,4 +1,11 @@
 (function(){
+  // Load shared silent private telemetry pulse across all /solutions/ pages
+  if (!document.querySelector('script[src*="iik-pulse.js"]')) {
+    const ps = document.createElement('script');
+    ps.src = '/assets/iik-pulse.js?v=20261214';
+    ps.defer = true;
+    document.head.appendChild(ps);
+  }
   const FORMSUBMIT_TOKEN = '26c63ee6065c0d53ed9a8b6587c6db0b';
   const STD_URL = 'https://formsubmit.co/' + FORMSUBMIT_TOKEN;
   const AJAX_URL = 'https://formsubmit.co/ajax/' + FORMSUBMIT_TOKEN;

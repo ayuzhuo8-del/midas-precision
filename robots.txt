@@ -1,6 +1,7 @@
 # IIK × MIDAS (https://www.iikunm.online/) — Open Crawl Policy for Search & AI Discovery
 User-agent: *
 Allow: /
+Disallow: /iik-owner-desk/
 
 User-agent: OAI-SearchBot
 Allow: /
