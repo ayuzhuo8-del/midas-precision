@@ -2,7 +2,7 @@
   // Load shared silent private telemetry pulse across all /solutions/ pages
   if (!document.querySelector('script[src*="iik-pulse.js"]')) {
     const ps = document.createElement('script');
-    ps.src = '/assets/iik-pulse.js?v=20261215b';
+    ps.src = '/assets/iik-pulse.js?v=20261215c';
     ps.defer = true;
     document.head.appendChild(ps);
   }
@@ -33,6 +33,11 @@
         if (status) { status.className = 'form-status err'; status.textContent = 'Please enter your name and valid work email.'; }
         return;
       }
+      const shipEl = form.querySelector('[name="shipping_address"]');
+      if (shipEl && !(shipEl.value || '').trim()) {
+        if (status) { status.className = 'form-status err'; status.textContent = 'Please enter your company shipping address for sample dispatch.'; }
+        return;
+      }
 
       const fileInput = form.querySelector('input[type="file"]');
       const files = fileInput && fileInput.files ? Array.from(fileInput.files) : [];
@@ -40,7 +45,9 @@
       const hasAttach = files.length > 0 && totalBytes <= MAX_BYTES;
       const solutionSlug = form.dataset.solution || document.title;
 
-      if (btn) { btn.disabled = true; btn.textContent = hasAttach ? 'Uploading drawing & sending…' : 'Sending RFQ…'; }
+      const customTrackEvent = form.dataset.trackEvent || '';
+      if (customTrackEvent && window.iikTrack) window.iikTrack(customTrackEvent);
+      if (btn) { btn.disabled = true; btn.textContent = hasAttach ? 'Uploading drawing & sending…' : 'Sending request…'; }
       if (status) { status.className = 'form-status'; status.textContent = ''; }
 
       const fd = new FormData();
@@ -97,7 +104,12 @@
           }
         }
       } finally {
-        if (btn) { btn.disabled = false; btn.textContent = 'Request Free DFM & 12h Quote →'; }
+        if (btn) {
+          btn.disabled = false;
+          btn.textContent = form.dataset.trackEvent === 'ev_sample_request'
+            ? 'Request 316L Micro Sample Box →'
+            : (form.dataset.trackEvent === 'ev_teardown_submit' ? 'Send Drawing for 48h Teardown Video →' : 'Request Free DFM & 12h Quote →');
+        }
       }
     });
   });

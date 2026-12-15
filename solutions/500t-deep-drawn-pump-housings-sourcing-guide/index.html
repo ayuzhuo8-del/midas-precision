@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>500T Deep-Drawn Pump &amp; Filter Housings — OEM Sourcing &amp; DFM Guide | IIK × Midas</title>
+<meta name="description" content="OEM engineering sourcing guide for 500T hydraulic deep-drawn + secondary CNC pump &amp; filter housings: die ROI break-even, tolerances (±0.02 mm) &amp; DFM rules.">
+<link rel="canonical" href="https://www.iikunm.online/solutions/500t-deep-drawn-pump-housings-sourcing-guide/">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<meta name="theme-color" content="#06070a">
+<meta property="og:type" content="article">
+<meta property="og:title" content="500T Deep-Drawn Pump &amp; Filter Housings — OEM Sourcing &amp; DFM Guide">
+<meta property="og:description" content="How industrial pump and filtration OEMs combine in-house 500T hydraulic deep drawing with secondary CNC flange/bore turning to cut unit cost 40%–65% vs. billet.">
+<meta property="og:url" content="https://www.iikunm.online/solutions/500t-deep-drawn-pump-housings-sourcing-guide/">
+<meta property="og:image" content="https://www.iikunm.online/assets/real/part-500t-flanged-housing.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="500T Deep-Drawn Pump &amp; Filter Housings — Sourcing Guide | IIK × Midas">
+<meta name="twitter:description" content="Die economics, draw ratios, post-draw CNC ±0.02 mm tolerances, and RFQ checklist for custom deep-drawn stainless &amp; steel housings.">
+<meta name="twitter:image" content="https://www.iikunm.online/assets/real/part-500t-flanged-housing.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/solutions/solutions.css">
+<style>
+.scope-boundary{
+  background:#fffbeb;border:1px solid #f59e0b;border-left:4px solid #b45309;
+  border-radius:8px;padding:18px 20px;margin:20px 0 0;
+}
+.scope-boundary .sb-label{
+  font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.08em;
+  text-transform:uppercase;color:#92400e;font-weight:700;display:block;margin-bottom:6px;
+}
+.scope-boundary p{font-size:14.2px;color:#334155;line-height:1.65;margin-bottom:8px}
+.scope-boundary p:last-child{margin-bottom:0}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.iikunm.online/#organization",
+      "name": "IIK (IIKUNM Industrial Co., Ltd.) — Global Commercial Division of Huizhou Midas Industrial Co., Ltd.",
+      "alternateName": ["IIK", "IIK × MIDAS", "Huizhou Midas Industrial Co., Ltd."],
+      "url": "https://www.iikunm.online/",
+      "logo": "https://www.iikunm.online/assets/favicon.svg",
+      "email": "ayuzhuo8@iikunm.online",
+      "telephone": "+86-137-6046-0848",
+      "address": { "@type": "PostalAddress", "addressLocality": "Huizhou", "addressRegion": "Guangdong", "addressCountry": "CN" }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.iikunm.online/solutions/500t-deep-drawn-pump-housings-sourcing-guide/",
+      "url": "https://www.iikunm.online/solutions/500t-deep-drawn-pump-housings-sourcing-guide/",
+      "name": "500T Deep-Drawn Pump & Filter Housings — OEM Sourcing & DFM Guide | IIK × Midas",
+      "description": "Engineering sourcing guide comparing 500T hydraulic deep drawing plus secondary CNC machining against solid-bar billet turning and casting for stainless and steel pump and filter housings.",
+      "datePublished": "2026-12-15",
+      "dateModified": "2026-12-15",
+      "inLanguage": "en",
+      "isPartOf": { "@id": "https://www.iikunm.online/#website" },
+      "about": { "@id": "https://www.iikunm.online/#organization" }
+    },
+    {
+      "@type": "Service",
+      "name": "500T Hydraulic Deep Drawing + Secondary CNC Machining for Pump & Filter Housings",
+      "serviceType": "Hybrid Hydraulic Deep Drawing & Precision CNC Machining",
+      "provider": { "@id": "https://www.iikunm.online/#organization" },
+      "areaServed": ["US", "DE", "CH", "NL", "IT", "GB", "AT", "EU"],
+      "description": "Single-roof 500T and 250T hydraulic deep-drawing presses paired with 100+ CNC turning and mill-turn centers for build-to-print pump casings, filter bowls, flanged canisters, and motor bell housings.",
+      "image": "https://www.iikunm.online/assets/real/part-500t-flanged-housing.jpg",
+      "url": "https://www.iikunm.online/solutions/500t-deep-drawn-pump-housings-sourcing-guide/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.iikunm.online/" },
+        { "@type": "ListItem", "position": 2, "name": "Engineering Solutions", "item": "https://www.iikunm.online/solutions/" },
+        { "@type": "ListItem", "position": 3, "name": "500T Deep-Drawn Pump Housings Sourcing Guide", "item": "https://www.iikunm.online/solutions/500t-deep-drawn-pump-housings-sourcing-guide/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "At what annual volume does 500T deep drawing beat solid-bar billet CNC turning?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For Ø80–250 mm cylindrical or conical stainless/carbon steel pump and filter housings, billet CNC wastes 70%–85% of raw bar as chips. Typically, once annual volume crosses 800–1,500 pieces, amortizing a client-owned deep-drawing die pays back quickly and delivers 40%–65% lower unit cost compared to solid-bar machining."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a deep-drawn housing hold tight ±0.02 mm flange, O-ring bore, and bolt-circle tolerances?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "As-drawn stampings typically hold ±0.15–0.30 mm, which is too loose for pump seals and bearings. Because Huizhou Midas houses both 500T/250T hydraulic presses and 100+ CNC lathes/mill-turn centers under one roof, we deep-draw the near-net shell and immediately CNC-finish critical sealing faces, bores (±0.02 mm), threads, and bolt-circle holes without shipping semi-finished blanks between two separate vendors."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who owns the deep-drawing tooling die and how is it maintained?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Custom deep-drawing dies paid by the OEM remain 100% client-owned property, stored and maintained exclusively for your releases inside Huizhou Midas under our Mutual NDA—never used for third parties."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="sol-nav">
+  <div class="container sol-nav-inner">
+    <a href="/" class="sol-logo">
+      <span class="sol-logo-mark">IIK</span>
+      <span>IIK × MIDAS<small>EXPORT DIV. · HUIZHOU MIDAS PLANT</small></span>
+    </a>
+    <nav class="sol-links" aria-label="Main navigation">
+      <a href="/">Home</a>
+      <a href="/solutions/" style="color:var(--gold2)">All Solutions</a>
+      <a href="/solutions/dfm-teardown/">48h DFM Video</a>
+      <a href="/solutions/500t-deep-drawing-vs-cnc-turning-cost/">500T ROI Calc</a>
+      <a href="/sample-drop/">Sample Box</a>
+    </nav>
+    <div class="sol-actions">
+      <a href="/assets/IIK-Midas-CNC-DFM-Cost-Reduction-Guide.pdf" target="_blank" rel="noopener" class="btn btn-ghost">Free DFM PDF</a>
+      <a href="#rfq" class="btn btn-gold">Quote in 12h →</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="container">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a><span class="sep">/</span>
+      <a href="/solutions/">Solutions</a><span class="sep">/</span>
+      <span>500T Deep-Drawn Pump Housings Sourcing Guide</span>
+    </nav>
+  </div>
+
+  <section class="sol-hero">
+    <div class="container sol-hero-grid">
+      <div>
+        <span class="eyebrow">Hybrid Press + CNC Sourcing Guide · Single-Roof Huizhou Plant</span>
+        <h1>500T Deep-Drawn Pump &amp; Filter Housings — <span class="serif-gold">OEM Sourcing &amp; DFM Guide</span></h1>
+        <div class="answer-box">
+          <span class="label">Engineering Direct Answer · Why Single-Roof Hybrid Wins</span>
+          <p>Machining hollow Ø80–250 mm pump shells or stainless filter bowls from solid bar turns 70%–85% of expensive alloy into scrap chips. Yet splitting deep drawing and CNC finishing across two separate suppliers creates finger-pointing on concentricity and leak-face flatness. Huizhou Midas runs <strong>500T &amp; 250T hydraulic deep-drawing presses</strong> alongside <strong>100+ CNC lathes and 4-axis mill-turn centers</strong> under one roof—cutting serial unit cost by <strong>40%–65%</strong> while holding <strong>±0.02 mm</strong> post-draw CNC sealing bores.</p>
+        </div>
+        <div class="spec-pills">
+          <span class="pill gold">500T + 250T Hydraulic Presses</span>
+          <span class="pill">±0.02 mm Post-Draw CNC Bores</span>
+          <span class="pill">40%–65% Savings vs. Billet</span>
+          <span class="pill">304 · 316L · SPCC · Al 5052</span>
+          <span class="pill">100% Client-Owned Dies</span>
+        </div>
+        <div class="hero-ctas">
+          <a href="#rfq" class="btn btn-gold">Upload Housing CAD — 12h Quote →</a>
+          <a href="/solutions/500t-deep-drawing-vs-cnc-turning-cost/" class="btn btn-ghost">Launch 500T Break-Even Calculator</a>
+          <a href="/solutions/dfm-teardown/" class="btn btn-ghost">48h 60s DFM Teardown Video</a>
+        </div>
+        <div class="scope-boundary" role="note" aria-label="Manufacturing scope boundary">
+          <span class="sb-label">Honest Manufacturing Scope Boundary</span>
+          <p><strong>What Huizhou Midas supplies:</strong> Build-to-print custom deep-drawn metal housings, canisters, conical shells, and bell housings with in-house secondary CNC flange facing, O-ring bore turning, threading, and bolt-circle drilling—backed by EN 10204 3.1 sheet/coil certs and 2.5D CMM FAI reports.</p>
+          <p><strong>What Huizhou Midas does NOT supply:</strong> We are not an off-the-shelf catalog pump/filter brand and do not issue ASME U-Stamp / PED Category III–IV pressure-vessel certification in-house. Hydrostatic burst testing and regulatory vessel stamping remain with your OEM assembly and certification partner.</p>
+        </div>
+      </div>
+
+      <aside class="proof-card">
+        <img src="/assets/real/part-500t-flanged-housing.jpg" alt="Real 500T hydraulic deep-drawn flanged pump housing with CNC machined bolt circle at Huizhou Midas" width="640" height="480">
+        <div class="proof-card-body">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--gold2);letter-spacing:.08em">REAL SHOP-FLOOR PROOF · 500T DRAW + CNC FLANGE</div>
+          <div class="proof-kv">
+            <div class="kv-item"><small>Press Fleet</small><b>500T · 250T · 3×125T</b></div>
+            <div class="kv-item"><small>Secondary CNC</small><b>±0.02 mm Bore/Face</b></div>
+            <div class="kv-item"><small>Typical ROI</small><b>800–1,500 pcs/yr</b></div>
+            <div class="kv-item"><small>Die Ownership</small><b>100% Client IP</b></div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Section 01 · Process Comparison</span>
+        <h2>500T Deep Draw + CNC vs. Billet CNC vs. <span class="serif-gold">Investment Casting</span></h2>
+        <p>Select the right manufacturing route based on wall thickness, porosity tolerance, and annual volume before committing tooling capital.</p>
+      </div>
+      <div class="table-wrap">
+        <table class="spec-table">
+          <thead>
+            <tr>
+              <th>Decision Factor</th>
+              <th>Billet CNC Turning (Solid Bar)</th>
+              <th>Investment / Sand Casting + CNC</th>
+              <th>Huizhou Midas 500T Deep Draw + Secondary CNC</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Raw Material Yield</strong></td>
+              <td>Low (15%–30% yield; 70%–85% chipped into scrap)</td>
+              <td>High near-net shape, but requires riser/gate removal</td>
+              <td><strong>High (75%–85% sheet blank yield)</strong>—massive savings in 304/316L</td>
+            </tr>
+            <tr>
+              <td><strong>Pressure &amp; Porosity Integrity</strong></td>
+              <td>Wrought grain; zero casting porosity</td>
+              <td>Risk of gas micro-porosity &amp; inclusions weeping under pressure</td>
+              <td><strong>100% wrought sheet grain structure</strong>—zero cast porosity, uniform wall flow</td>
+            </tr>
+            <tr>
+              <td><strong>Tooling NRE &amp; Break-Even</strong></td>
+              <td>Minimal fixture NRE; best below 500 pcs/yr</td>
+              <td>Moderate wax/pattern mold; higher unit machining &amp; scrap rate</td>
+              <td><strong>Custom draw die pays back at ~800–1,500 pcs</strong>; 40%–65% cheaper at scale</td>
+            </tr>
+            <tr>
+              <td><strong>Sealing Face &amp; Bore Accuracy</strong></td>
+              <td>±0.01–0.02 mm</td>
+              <td>±0.02–0.05 mm after heavy datum skim cuts</td>
+              <td><strong>±0.02 mm on CNC-finished flanges, O-ring bores &amp; bolt circles</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Section 02 · Real Hybrid Housing Examples</span>
+        <h2>Shop-Floor Proof: <span class="serif-gold">Deep-Drawn + CNC</span> Metal Housings</h2>
+      </div>
+      <div class="grid-3">
+        <figure class="photo-card">
+          <img src="/assets/real/part-500t-flanged-housing.jpg" alt="500T hydraulic deep drawn flanged metal pump housing with precision CNC bolt circle" loading="lazy" width="600" height="450">
+          <figcaption><b>Flanged Pump / Filter Housing</b><span>Deep-drawn on our 500T hydraulic press, then CNC-faced and bolt-circle drilled in one single-roof workflow.</span></figcaption>
+        </figure>
+        <figure class="photo-card">
+          <img src="/assets/real/part-500t-conical-housing.jpg" alt="Multi-stage hydraulic deep-drawn conical industrial housing shell" loading="lazy" width="600" height="450">
+          <figcaption><b>Multi-Stage Conical Bell Housing</b><span>Controlled blank-holder force prevents flange wrinkling and sidewall tearing across multi-step draws.</span></figcaption>
+        </figure>
+        <figure class="photo-card">
+          <img src="/assets/real/vid-12-doublewall-threaded-housing.jpg" alt="Precision CNC threaded double-wall cylindrical housing machined at Huizhou Midas" loading="lazy" width="600" height="450">
+          <figcaption><b>Secondary CNC Threaded &amp; Stepped Shell</b><span>Precision external/internal threads and concentric sealing grooves cut directly after forming.</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Section 03 · DFM Rules &amp; Tolerance Window</span>
+        <h2>4 DFM Moves Before Cutting Your <span class="serif-gold">500T Draw Die</span></h2>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>1. Specify Generous Bottom &amp; Flange Corner Radii (≥ 3×–5× Wall)</h3>
+          <p>Sharp interior bottom corners cause punch tearing in austenitic 304/316L stainless. Designing bottom radii ≥ 4× sheet thickness lowers draw stages and trims die NRE by 20%–30%.</p>
+        </div>
+        <div class="card">
+          <h3>2. Separate As-Drawn Zones from CNC-Finished Zones on the 2D PDF</h3>
+          <p>Leave non-mating exterior walls at standard drawn tolerance (±0.20–0.30 mm) and reserve ±0.02 mm exclusively for the CNC-machined flange face, O-ring gland, and pilot bore.</p>
+        </div>
+        <div class="card">
+          <h3>3. Plan Inter-Stage Annealing for Deep 304/316L Shells</h3>
+          <p>Austenitic stainless work-hardens rapidly during deep drawing. Calling out deep-drawing quality (DDQ) 304/316L sheet and appropriate anneal points prevents delayed stress cracking.</p>
+        </div>
+        <div class="card">
+          <h3>4. Prototype via Billet CNC First, Lock 500T Die After Design Freeze</h3>
+          <p>Need 10–30 validation housings next week? Machine prototypes on our CNC lathes first, verify fluid/assembly fit, then release the 500T draw die only when the drawing is frozen.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Technical FAQ</span>
+        <h2>500T Deep-Drawn Housing <span class="serif-gold">Buyer Questions</span></h2>
+      </div>
+      <div class="faq-list">
+        <details open><summary>At what annual volume does 500T deep drawing beat solid-bar billet CNC turning?</summary><p>For Ø80–250 mm cylindrical or conical stainless/carbon steel pump and filter housings, billet CNC wastes 70%–85% of raw bar as chips. Typically, once annual volume crosses 800–1,500 pieces, amortizing a client-owned deep-drawing die pays back quickly and delivers 40%–65% lower unit cost compared to solid-bar machining.</p></details>
+        <details><summary>Can a deep-drawn housing hold tight ±0.02 mm flange, O-ring bore, and bolt-circle tolerances?</summary><p>As-drawn stampings typically hold ±0.15–0.30 mm. Because Huizhou Midas runs both 500T/250T hydraulic presses and 100+ CNC lathes/mill-turn centers under one roof, we deep-draw the near-net shell and immediately CNC-finish critical sealing faces, bores (±0.02 mm), threads, and bolt circles without shipping blanks between two vendors.</p></details>
+        <details><summary>Who owns the deep-drawing tooling die and how is it maintained?</summary><p>Custom deep-drawing dies paid by the OEM remain 100% client-owned property, stored and maintained exclusively for your releases inside Huizhou Midas under Mutual NDA—never used for third parties.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="rfq">
+    <div class="container rfq-grid">
+      <div>
+        <span class="eyebrow">Direct Huizhou Engineering Desk</span>
+        <h2 style="font-size:clamp(26px,3.2vw,36px);line-height:1.18;margin-bottom:12px">Compare Billet CNC vs. <span class="serif-gold">500T Deep Draw</span> on Your Housing Drawing.</h2>
+        <p style="color:var(--muted);margin-bottom:18px">Send STEP + 2D PDF with annual volume. Within 12 hours we quote both the fast CNC prototype route and the serial 500T deep-draw + secondary CNC route side by side.</p>
+        <div class="hero-ctas">
+          <a href="/solutions/500t-deep-drawing-vs-cnc-turning-cost/" class="btn btn-ghost">Interactive 500T ROI Calculator</a>
+          <a href="/solutions/dfm-teardown/" class="btn btn-ghost">48h 60s DFM Teardown Video</a>
+        </div>
+      </div>
+
+      <form class="rfq-form js-sol-rfq" data-solution="500t-deep-drawn-pump-housings-sourcing-guide" enctype="multipart/form-data" novalidate>
+        <h3>Request Side-by-Side 500T + CNC Quote</h3>
+        <p class="sub">Upload STEP / IGES / DWG / PDF (up to 8 MB direct attachment)</p>
+        <label class="dropzone">
+          <b>Click to attach housing CAD / PDF drawing</b>
+          <small>STEP · IGES · DWG · PDF · ZIP</small>
+          <span class="file-name"></span>
+          <input type="file" name="drawing" multiple>
+        </label>
+        <div class="field-row">
+          <input class="input" name="name" placeholder="Full Name *" required>
+          <input class="input" type="email" name="email" placeholder="Work Email *" required>
+        </div>
+        <div class="field-row">
+          <input class="input" name="company" placeholder="Company Name">
+          <input class="input" name="country" placeholder="Country">
+        </div>
+        <div class="field-row">
+          <input class="input" name="material" placeholder="Sheet Alloy (e.g. 304, 316L, SPCC)">
+          <input class="input" name="qty" placeholder="Est. Annual Qty (e.g. 2,500 pcs/yr)">
+        </div>
+        <div class="field">
+          <textarea class="input" name="message" placeholder="Housing OD, draw depth, wall thickness, critical CNC flange/bore tolerances, or NDA request…"></textarea>
+        </div>
+        <button type="submit" class="btn btn-gold" style="width:100%">Request Free DFM &amp; 12h Quote →</button>
+        <div class="form-status" aria-live="polite"></div>
+      </form>
+    </div>
+  </section>
+
+  <section class="sec" style="border-bottom:none">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Related Engineering Guides</span>
+        <h2>Continue Exploring <span class="serif-gold">IIK × Midas</span></h2>
+      </div>
+      <div class="related-grid">
+        <a class="rel-link" href="/solutions/500t-deep-drawn-pump-housings/">
+          <small>PRODUCTION CAPABILITY</small>
+          <b>500T Deep Drawn Pump &amp; Filter Housings</b>
+          <span>Full press specs, tolerances &amp; shop-floor proof →</span>
+        </a>
+        <a class="rel-link" href="/solutions/500t-deep-drawing-vs-cnc-turning-cost/">
+          <small>INTERACTIVE TOOL</small>
+          <b>500T Deep Drawing vs. Billet CNC Calculator</b>
+          <span>Model die payback &amp; unit savings in 15 seconds →</span>
+        </a>
+        <a class="rel-link" href="/solutions/dfm-teardown/">
+          <small>ASYNC VIDEO REVIEW</small>
+          <b>48h 60-Second DFM Teardown Video</b>
+          <span>Send 1 drawing for an itemized cost teardown — no sales call →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="sol-foot">
+  <div class="container">
+    <div class="sol-foot-top">
+      <div>
+        <strong style="color:#fff">IIK (IIKUNM Industrial Co., Ltd.)</strong> · Official Global Commercial Division of <strong>Huizhou Midas Industrial Co., Ltd.</strong><br>
+        Huizhou, Guangdong, China (60 min from Shenzhen Port) · Email: <a href="mailto:ayuzhuo8@iikunm.online" style="color:var(--gold2)">ayuzhuo8@iikunm.online</a> · WhatsApp: <a href="https://wa.me/8613760460848" target="_blank" rel="noopener" style="color:var(--gold2)">+86 137 6046 0848</a>
+      </div>
+      <div class="sol-foot-links">
+        <a href="/">Homepage</a>
+        <a href="/solutions/">Solutions Hub</a>
+        <a href="/solutions/dfm-teardown/">48h DFM Teardown</a>
+        <a href="/sample-drop/">316L Sample Box</a>
+        <a href="/llms.txt">llms.txt</a>
+      </div>
+    </div>
+    <div>© 2026 IIK × Huizhou Midas Industrial Co., Ltd. All rights reserved. · Sourcing guide published December 15, 2026.</div>
+  </div>
+</footer>
+<script src="/solutions/solutions.js" defer></script>
+</body>
+</html>

@@ -61,6 +61,11 @@
   function pageKey(path) {
     if (path === "/" || path === "/index.html") return "pg_home";
     if (path.includes("lp.html")) return "pg_lp";
+    if (path.includes("dfm-teardown")) return "pg_dfm_teardown";
+    if (path.includes("sample-drop")) return "pg_sample_drop";
+    if (path.includes("500t-deep-drawn-pump-housings-sourcing-guide")) return "pg_500t_guide";
+    if (path.includes("hydraulic-cylinder-barrel-long-shaft-sourcing-guide")) return "pg_hyd_guide";
+    if (path.includes("316l-qdc-cnc-machining-cost-guide")) return "pg_qdc_cost";
     if (path.includes("uqd-uqdb-quick-disconnect-cnc-machining")) return "pg_uqd_guide";
     if (path.includes("316l-quick-disconnect-uqd-liquid-cooling")) return "pg_qdc_uqd";
     if (path.includes("hydraulic-cylinder-barrels")) return "pg_hydraulics";

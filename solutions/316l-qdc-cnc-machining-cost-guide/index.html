@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>316L QDC CNC Machining Cost Guide — Open-Book Drivers &amp; DFM Savings | IIK × Midas</title>
+<meta name="description" content="Open-book CNC machining cost guide for custom 316L quick-disconnect (QDC/UQD) components: gang-tool vs. 4-axis mill-turn, Ra 0.4–0.8 seals, FAI NRE &amp; DFM savings.">
+<link rel="canonical" href="https://www.iikunm.online/solutions/316l-qdc-cnc-machining-cost-guide/">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<meta name="theme-color" content="#06070a">
+<meta property="og:type" content="article">
+<meta property="og:title" content="316L QDC CNC Machining Cost Guide — Open-Book Drivers &amp; DFM Savings">
+<meta property="og:description" content="What actually drives unit cost on build-to-print 316L/17-4PH quick-disconnect bodies, monoblock 90° elbows, poppet stems &amp; cages—and 5 DFM levers to cut 15%–35%.">
+<meta property="og:url" content="https://www.iikunm.online/solutions/316l-qdc-cnc-machining-cost-guide/">
+<meta property="og:image" content="https://www.iikunm.online/assets/real/part-qdc-90deg-elbow-front.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="316L QDC CNC Machining Cost Guide | IIK × Midas">
+<meta name="twitter:description" content="Open-book breakdown of bar yield, 4-axis vs. gang-tool routing, deburring, passivation, FAI NRE &amp; blister packing for 316L QDC parts.">
+<meta name="twitter:image" content="https://www.iikunm.online/assets/real/part-qdc-90deg-elbow-front.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/solutions/solutions.css">
+<style>
+.scope-boundary{
+  background:#fffbeb;border:1px solid #f59e0b;border-left:4px solid #b45309;
+  border-radius:8px;padding:18px 20px;margin:20px 0 0;
+}
+.scope-boundary .sb-label{
+  font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.08em;
+  text-transform:uppercase;color:#92400e;font-weight:700;display:block;margin-bottom:6px;
+}
+.scope-boundary p{font-size:14.2px;color:#334155;line-height:1.65;margin-bottom:8px}
+.scope-boundary p:last-child{margin-bottom:0}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.iikunm.online/#organization",
+      "name": "IIK (IIKUNM Industrial Co., Ltd.) — Global Commercial Division of Huizhou Midas Industrial Co., Ltd.",
+      "alternateName": ["IIK", "IIK × MIDAS", "Huizhou Midas Industrial Co., Ltd."],
+      "url": "https://www.iikunm.online/",
+      "logo": "https://www.iikunm.online/assets/favicon.svg",
+      "email": "ayuzhuo8@iikunm.online",
+      "telephone": "+86-137-6046-0848",
+      "address": { "@type": "PostalAddress", "addressLocality": "Huizhou", "addressRegion": "Guangdong", "addressCountry": "CN" }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.iikunm.online/solutions/316l-qdc-cnc-machining-cost-guide/",
+      "url": "https://www.iikunm.online/solutions/316l-qdc-cnc-machining-cost-guide/",
+      "name": "316L QDC CNC Machining Cost Guide — Open-Book Drivers & DFM Savings | IIK × Midas",
+      "description": "Open-book engineering cost guide explaining raw bar yield, 53 gang-tool vs. 20 four-axis mill-turn cycle time, Ra 0.4–0.8 seal finishing, deburring, FAI setup NRE, and DFM cost-reduction moves for custom 316L quick-disconnect components.",
+      "datePublished": "2026-12-15",
+      "dateModified": "2026-12-15",
+      "inLanguage": "en",
+      "isPartOf": { "@id": "https://www.iikunm.online/#website" },
+      "about": { "@id": "https://www.iikunm.online/#organization" }
+    },
+    {
+      "@type": "Service",
+      "name": "316L Quick-Disconnect Component Build-to-Print CNC Machining & Cost Engineering",
+      "serviceType": "Build-to-Print 316L Stainless CNC Component Machining",
+      "provider": { "@id": "https://www.iikunm.online/#organization" },
+      "areaServed": ["US", "DE", "CH", "NL", "IT", "GB", "SE", "AT", "EU"],
+      "description": "Direct Huizhou factory operating 53 gang-tool CNC lathes and 20 four-axis live-tool mill-turn centers for custom 316L/17-4PH QDC metal components machined to customer CAD drawings.",
+      "image": "https://www.iikunm.online/assets/real/part-qdc-90deg-elbow-front.jpg",
+      "url": "https://www.iikunm.online/solutions/316l-qdc-cnc-machining-cost-guide/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.iikunm.online/" },
+        { "@type": "ListItem", "position": 2, "name": "Engineering Solutions", "item": "https://www.iikunm.online/solutions/" },
+        { "@type": "ListItem", "position": 3, "name": "316L QDC CNC Machining Cost Guide", "item": "https://www.iikunm.online/solutions/316l-qdc-cnc-machining-cost-guide/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why do quotes for the same 316L QDC component vary by 2x between online brokers and a direct Huizhou plant?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Online CNC brokers add 20%–35% platform margin and often route simple turned sleeves onto expensive multi-axis milling centers. A specialized direct plant splits the BOM intelligently: high-speed straight nipples, sleeves, and nuts run on bar-fed gang-tool lathes (53 in-house at Huizhou Midas), reserving 4-axis mill-turn centers (20 in-house) strictly for monoblock 90-degree elbows, sculpted poppet stems, and radial-slotted cages."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the typical FAI prototype setup cost and is it credited toward production?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Huizhou Midas requires zero prototype MOQ. First-article (FAI) programming, soft-jaw/collet setup, and 2.5D CMM inspection NRE typically ranges from USD 350 to USD 950 depending on geometry complexity, ships in 3–7 business days, and is credited 100% back on serial production orders of USD 10,000 or more."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which single drawing callout adds the most hidden cost on 316L quick-disconnect components?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Unnecessary sharp internal O-ring groove corners (R < 0.10 mm) and deep >10×D micro cross-holes in gummy 316L stainless. Allowing R0.15–R0.30 mm groove corner radii and stepping upstream fluid bores eliminates frequent carbide insert chipping and broken-drill scrap, cutting cycle cost by 15%–25%."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="sol-nav">
+  <div class="container sol-nav-inner">
+    <a href="/" class="sol-logo">
+      <span class="sol-logo-mark">IIK</span>
+      <span>IIK × MIDAS<small>EXPORT DIV. · HUIZHOU MIDAS PLANT</small></span>
+    </a>
+    <nav class="sol-links" aria-label="Main navigation">
+      <a href="/">Home</a>
+      <a href="/solutions/" style="color:var(--gold2)">All Solutions</a>
+      <a href="/solutions/dfm-teardown/">48h DFM Video</a>
+      <a href="/sample-drop/">316L Sample Box</a>
+      <a href="/solutions/uqd-uqdb-quick-disconnect-cnc-machining/">UQD Guide</a>
+    </nav>
+    <div class="sol-actions">
+      <a href="/solutions/dfm-teardown/" class="btn btn-ghost">48h DFM Video</a>
+      <a href="#rfq" class="btn btn-gold">Quote in 12h →</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="container">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a><span class="sep">/</span>
+      <a href="/solutions/">Solutions</a><span class="sep">/</span>
+      <span>316L QDC CNC Machining Cost Guide</span>
+    </nav>
+  </div>
+
+  <section class="sol-hero">
+    <div class="container sol-hero-grid">
+      <div>
+        <span class="eyebrow">Open-Book Cost Engineering · 73 Dedicated Stainless CNCs</span>
+        <h1>316L QDC CNC Machining <span class="serif-gold">Cost Guide</span>: What Drives Unit Price &amp; How to Cut 15%–35%</h1>
+        <div class="answer-box">
+          <span class="label">Engineering Direct Answer · 7 Cost Levers Explained</span>
+          <p>When quoting build-to-print <strong>AISI 316L (1.4404)</strong> and <strong>17-4PH</strong> quick-disconnect coupling components, unit price is governed by seven transparent shop-floor factors: <strong>bar-stock yield</strong>, <strong>gang-tool vs. 4-axis mill-turn machine routing</strong>, <strong>Ra 0.4–0.8 μm seal-seat finishing</strong>, <strong>cross-hole deburring &amp; passivation</strong>, <strong>FAI setup amortization</strong>, <strong>volume tier</strong>, and <strong>zero-nick blister packing</strong>. Splitting a 19-part QDC BOM properly across our <strong>53 gang-tool lathes</strong> and <strong>20 four-axis mill-turn centers</strong> routinely saves 20%–35% versus single-rate CNC brokers.</p>
+        </div>
+        <div class="spec-pills">
+          <span class="pill gold">53 Gang-Tool + 20 Mill-Turn</span>
+          <span class="pill">USD 350–950 FAI NRE (100% Credited ≥ $10k)</span>
+          <span class="pill">3–7 Day FAI</span>
+          <span class="pill">EN 10204 3.1 + 2.5D CMM</span>
+        </div>
+        <div class="hero-ctas">
+          <a href="/solutions/dfm-teardown/" class="btn btn-gold">Get 48h 60s Cost Teardown Video →</a>
+          <a href="/sample-drop/" class="btn btn-ghost">Request Physical 316L Sample Box</a>
+          <a href="#rfq" class="btn btn-ghost">Upload CAD for 12h Quote</a>
+        </div>
+        <div class="scope-boundary" role="note" aria-label="Manufacturing scope boundary">
+          <span class="sb-label">Honest Cost-Guide Scope Boundary</span>
+          <p>This guide covers <strong>custom build-to-print CNC metal components</strong> machined to OEM-owned CAD drawings (bodies, monoblock 90° elbows, poppet stems, cages, sleeves, plug nipples). It is <em>not</em> catalog pricing for off-the-shelf OCP-certified finished couplings, elastomers, or cleanroom assembly.</p>
+        </div>
+      </div>
+
+      <aside class="proof-card">
+        <img src="/assets/real/part-qdc-90deg-elbow-front.jpg" alt="Solid-bar zero-weld 90-degree 316L stainless quick-disconnect elbow machined at Huizhou Midas" width="640" height="480">
+        <div class="proof-card-body">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--gold2);letter-spacing:.08em">REAL COST-ENGINEERING BENCHMARK · 316L MONOBLOCK ELBOW</div>
+          <div class="proof-kv">
+            <div class="kv-item"><small>High-Volume Cell</small><b>53 Gang-Tool Lathes</b></div>
+            <div class="kv-item"><small>Complex Cell</small><b>20 Four-Axis Mill-Turn</b></div>
+            <div class="kv-item"><small>FAI Credit Rule</small><b>100% Back ≥ USD 10k</b></div>
+            <div class="kv-item"><small>Quote Speed</small><b>12h Itemized Sheet</b></div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Section 01 · The 7 Cost Drivers</span>
+        <h2>Where Every Dollar Goes on a <span class="serif-gold">316L QDC Component</span></h2>
+      </div>
+      <div class="table-wrap">
+        <table class="spec-table">
+          <thead>
+            <tr>
+              <th>Cost Driver</th>
+              <th>Typical Cost Impact</th>
+              <th>What Inflates Price Unnecessarily</th>
+              <th>Direct-Factory Optimization at Huizhou Midas</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1. Alloy &amp; Bar-Stock Yield</strong></td>
+              <td>20%–32% of unit cost</td>
+              <td>Milling hex wrench flats from oversize round bar; ordering non-standard bar OD</td>
+              <td>Use standard EN 12164 / DIN hex bar where geometry allows; optimize bar-feeder cutoff pitch</td>
+            </tr>
+            <tr>
+              <td><strong>2. Machine Cell Routing</strong></td>
+              <td>30%–45% of unit cost</td>
+              <td>Running simple straight plug nipples &amp; nuts on expensive 5-axis machines</td>
+              <td>Route straight parts to <strong>53 bar-fed gang-tool lathes</strong>; reserve <strong>20 four-axis mill-turns</strong> for elbows/poppets/cages</td>
+            </tr>
+            <tr>
+              <td><strong>3. Seal Finish &amp; Tolerances</strong></td>
+              <td>10%–18% of unit cost</td>
+              <td>Applying Ra 0.4 or ±0.005 mm globally across non-functional outer diameters</td>
+              <td>Hold <strong>±0.01 mm &amp; Ra 0.4–0.8 μm</strong> strictly on O-ring glands/poppet seats; keep external grip surfaces ISO 2768-m</td>
+            </tr>
+            <tr>
+              <td><strong>4. Deburring &amp; Passivation</strong></td>
+              <td>8%–14% of unit cost</td>
+              <td>Deep &gt;10×D intersecting micro-holes trapping heavy 316L exit burrs</td>
+              <td>In-machine chamfer cycles + microscopic deburring + batch ultrasonic wash &amp; ASTM A967 passivation</td>
+            </tr>
+            <tr>
+              <td><strong>5. FAI Tooling &amp; Setup NRE</strong></td>
+              <td>Fixed NRE (USD 350–950)</td>
+              <td>Hidden amortizations rolled into serial unit price forever by brokers</td>
+              <td>Transparent one-time FAI setup NRE—<strong>100% credited on serial POs ≥ USD 10,000</strong></td>
+            </tr>
+            <tr>
+              <td><strong>6. Batch &amp; Release Volume</strong></td>
+              <td>35%–55% unit drop from 50 → 5,000 pcs</td>
+              <td>Frequent tiny 100-pc changeovers on 4-axis live-tool setups</td>
+              <td>Annual blanket PO with quarterly scheduled releases locks serial gang-tool pricing</td>
+            </tr>
+            <tr>
+              <td><strong>7. Protective Packing &amp; Freight</strong></td>
+              <td>8%–14% combined</td>
+              <td>Air-freighting bulk steel when ocean LCL works; loose bulk bags causing thread dings</td>
+              <td>Air courier for 3–7 day FAI; blister-tray zero-nick trays + FOB Shenzhen sea freight for serial lots</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Section 02 · Visual Cost-Routing Comparison</span>
+        <h2>Gang-Tool vs. 4-Axis Mill-Turn: <span class="serif-gold">Real 316L Parts</span></h2>
+      </div>
+      <div class="grid-3">
+        <figure class="photo-card">
+          <img src="/assets/real/part-qdc-male-plug-nipple.jpg" alt="316L stainless male plug nipple ideal for high-speed gang-tool CNC lathe" loading="lazy" width="600" height="450">
+          <figcaption><b>Gang-Tool Fast Runner: Male Plug Nipple</b><span>Bar-fed turning + mirror sealing nose + hex flats — optimized for 5,000–100,000+ pcs on our 53 gang-tool lathes.</span></figcaption>
+        </figure>
+        <figure class="photo-card">
+          <img src="/assets/real/part-qdc-poppet-valve-stem.jpg" alt="4-port sculpted 316L stainless poppet valve stem machined on 4-axis mill-turn" loading="lazy" width="600" height="450">
+          <figcaption><b>4-Axis Mill-Turn: 4-Port Poppet Stem</b><span>Sculpted crown flow windows + concentric conical valve seat finished in one clamping with zero secondary fixture error.</span></figcaption>
+        </figure>
+        <figure class="photo-card">
+          <img src="/assets/real/part-qdc-radial-slotted-cage.jpg" alt="Radial oblong-port 316L cartridge valve cage" loading="lazy" width="600" height="450">
+          <figcaption><b>4-Axis Mill-Turn: Slotted Cartridge Cage</b><span>Indexed C-axis oval ports and precision guide bore verified via ±0.002 mm pneumatic air gauge.</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Technical FAQ</span>
+        <h2>316L QDC Cost &amp; Quoting <span class="serif-gold">Questions</span></h2>
+      </div>
+      <div class="faq-list">
+        <details open><summary>Why do quotes for the same 316L QDC component vary by 2x between online brokers and a direct Huizhou plant?</summary><p>Online CNC brokers add 20%–35% platform margin and often route simple turned sleeves onto expensive multi-axis milling centers. A specialized direct plant splits the BOM intelligently: high-speed straight nipples, sleeves, and nuts run on bar-fed gang-tool lathes (53 in-house at Huizhou Midas), reserving 4-axis mill-turn centers (20 in-house) strictly for monoblock 90° elbows, sculpted poppet stems, and radial-slotted cages.</p></details>
+        <details><summary>What is the typical FAI prototype setup cost and is it credited toward production?</summary><p>Huizhou Midas requires zero prototype MOQ. First-article (FAI) programming, soft-jaw/collet setup, and 2.5D CMM inspection NRE typically ranges from USD 350 to USD 950 depending on geometry complexity, ships in 3–7 business days, and is credited 100% back on serial production orders of USD 10,000 or more.</p></details>
+        <details><summary>Which single drawing callout adds the most hidden cost on 316L quick-disconnect components?</summary><p>Unnecessary sharp internal O-ring groove corners (R &lt; 0.10 mm) and deep &gt;10×D micro cross-holes in gummy 316L stainless. Allowing R0.15–R0.30 mm groove corner radii and stepping upstream fluid bores eliminates frequent carbide insert chipping and broken-drill scrap, cutting cycle cost by 15%–25%.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="rfq">
+    <div class="container rfq-grid">
+      <div>
+        <span class="eyebrow">Open-Book Benchmark Desk</span>
+        <h2 style="font-size:clamp(26px,3.2vw,36px);line-height:1.18;margin-bottom:12px">Benchmark Your Current <span class="serif-gold">316L QDC Cost</span> in 12 Hours.</h2>
+        <p style="color:var(--muted);margin-bottom:18px">Send one STEP + 2D PDF drawing with annual volume. We return an itemized quote (FAI / 1k / 10k / 50k tiers) plus concrete DFM cost-down notes—or pick our 48h 60-second teardown video.</p>
+        <div class="hero-ctas">
+          <a href="/solutions/dfm-teardown/" class="btn btn-ghost">48h 60s DFM Teardown Video</a>
+          <a href="/sample-drop/" class="btn btn-ghost">Request 316L Sample Box</a>
+        </div>
+      </div>
+
+      <form class="rfq-form js-sol-rfq" data-solution="316l-qdc-cnc-machining-cost-guide" enctype="multipart/form-data" novalidate>
+        <h3>Request Open-Book 12h Quote</h3>
+        <p class="sub">Upload STEP / IGES / DWG / PDF (up to 8 MB direct attachment)</p>
+        <label class="dropzone">
+          <b>Click to attach 316L QDC CAD / PDF drawing</b>
+          <small>STEP · IGES · DWG · PDF · ZIP</small>
+          <span class="file-name"></span>
+          <input type="file" name="drawing" multiple>
+        </label>
+        <div class="field-row">
+          <input class="input" name="name" placeholder="Full Name *" required>
+          <input class="input" type="email" name="email" placeholder="Work Email *" required>
+        </div>
+        <div class="field-row">
+          <input class="input" name="company" placeholder="Company Name">
+          <input class="input" name="country" placeholder="Country">
+        </div>
+        <div class="field-row">
+          <input class="input" name="material" placeholder="Alloy (e.g. 316L, 17-4PH, 304)">
+          <input class="input" name="qty" placeholder="Target Volume Tiers (e.g. 500 / 10k)">
+        </div>
+        <div class="field">
+          <textarea class="input" name="message" placeholder="Component type, target cost benchmark, Ra/concentricity callouts, or NDA request…"></textarea>
+        </div>
+        <button type="submit" class="btn btn-gold" style="width:100%">Request Free DFM &amp; 12h Quote →</button>
+        <div class="form-status" aria-live="polite"></div>
+      </form>
+    </div>
+  </section>
+
+  <section class="sec" style="border-bottom:none">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Related Engineering Guides</span>
+        <h2>Continue Exploring <span class="serif-gold">IIK × Midas</span></h2>
+      </div>
+      <div class="related-grid">
+        <a class="rel-link" href="/solutions/uqd-uqdb-quick-disconnect-cnc-machining/">
+          <small>ENGINEERING SOURCING GUIDE</small>
+          <b>UQD &amp; UQDB Quick-Disconnect CNC Guide</b>
+          <span>UQD vs. UQDB geometry, 316L/17-4PH seals &amp; RFQ checklist →</span>
+        </a>
+        <a class="rel-link" href="/solutions/dfm-teardown/">
+          <small>ASYNC VIDEO REVIEW</small>
+          <b>48h 60-Second DFM Teardown Video</b>
+          <span>Send 1 drawing for an itemized cost breakdown — zero sales call →</span>
+        </a>
+        <a class="rel-link" href="/sample-drop/">
+          <small>PHYSICAL BENCHMARK KIT</small>
+          <b>316L QDC Micro Sample Box Drop</b>
+          <span>Inspect our sectioned 90° elbow, 4-port poppet &amp; 0.5 mm liner in hand →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="sol-foot">
+  <div class="container">
+    <div class="sol-foot-top">
+      <div>
+        <strong style="color:#fff">IIK (IIKUNM Industrial Co., Ltd.)</strong> · Official Global Commercial Division of <strong>Huizhou Midas Industrial Co., Ltd.</strong><br>
+        Huizhou, Guangdong, China (60 min from Shenzhen Port) · Email: <a href="mailto:ayuzhuo8@iikunm.online" style="color:var(--gold2)">ayuzhuo8@iikunm.online</a> · WhatsApp: <a href="https://wa.me/8613760460848" target="_blank" rel="noopener" style="color:var(--gold2)">+86 137 6046 0848</a>
+      </div>
+      <div class="sol-foot-links">
+        <a href="/">Homepage</a>
+        <a href="/solutions/">Solutions Hub</a>
+        <a href="/solutions/dfm-teardown/">48h DFM Teardown</a>
+        <a href="/sample-drop/">316L Sample Box</a>
+        <a href="/llms.txt">llms.txt</a>
+      </div>
+    </div>
+    <div>© 2026 IIK × Huizhou Midas Industrial Co., Ltd. All rights reserved. · Cost guide published December 15, 2026.</div>
+  </div>
+</footer>
+<script src="/solutions/solutions.js" defer></script>
+</body>
+</html>
