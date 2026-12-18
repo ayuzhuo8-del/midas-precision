@@ -14,12 +14,12 @@ Official public web platform of **IIK (`IIKUNM Industrial Co., Ltd.`)**, the int
 
 | Process Group | Fleet Size | Core Capability & Work Envelope | Typical Tolerance |
 | :--- | :---: | :--- | :---: |
-| **4-Axis Live-Tool Mill-Turn** | **20** | Indexed multi-face turning + C-axis live milling (simple 5-axis capable): 316L monoblock 90° elbows, 4-port poppet stems, radial-slotted cages, 3-jaw clutches | `±0.01 mm` · `Ra 0.4–0.8 μm` |
-| **Gang-Tool Turn-Mill & Lathes** | **53** | 25 turn-mill + 28 bar-fed lathes for high-volume 316L/17-4PH fittings, sleeves, bushings, thin-wall liners, brass nozzles | `±0.01 mm` |
-| **Precision Turret Lathes** | **5** | Bearing rings, precision discs, flanges, threaded end caps | `±0.01 mm` |
+| **4-Axis Live-Tool Mill-Turn** | **20** | Indexed multi-face turning + C-axis live milling (simple 5-axis capable): 316L monoblock 90° elbows, 4-port poppet stems, radial-slotted cages, 3-jaw clutches | `±0.005 mm` · `Ra 0.4–0.8 μm` |
+| **Gang-Tool Turn-Mill & Lathes** | **53** | 25 turn-mill + 28 bar-fed lathes for high-volume 316L/17-4PH fittings, sleeves, bushings, thin-wall liners, brass nozzles | `±0.005 mm` |
+| **Precision Turret Lathes** | **5** | Bearing rings, precision discs, flanges, threaded end caps | `±0.005 mm` |
 | **Long-Shaft & Heavy Turning** | **10** | 4× 500L tailstock, 2× dual-channel CNC, 4× 6150 flat-bed: up to **Ø500 mm OD × 1,500 mm length** | `±0.02 mm` (`±0.03 mm` large) |
 | **Hydraulic Deep Draw & Forming** | **9** | **500T** & **250T** hydraulic presses + 3× 125T pneumatic presses + 4× hydraulic thread rollers | Hybrid press + secondary CNC |
-| **Surface Finishing** | **2** | Double-disc surface grinders for high-flatness wear plates & bearing rings | `±0.005–0.01 mm` parallelism |
+| **Surface Finishing** | **2** | Double-disc surface grinders for high-flatness wear plates & bearing rings | `±0.005 mm` parallelism |
 
 - **6-Gate Quality Control & Metrology:** Incoming `EN 10204 3.1` heat-lot verification, ballooned First-Article Inspection (FAI), 1-hour supervised launch, 30-minute full-dimension patrol with lot quarantine, 2.5D vision CMM, optical profile projector, custom pneumatic air gauges (`±0.002 mm` repeatability), roughness & hardness testers, ultrasonic wash, and blister-tray / VCI export packaging.
 - **Turnaround & Commercial Terms:** 12-hour engineer quote + free DFM review · 3–7 business day FAI prototypes (zero prototype MOQ; setup NRE credited on serial POs `≥ USD 10,000`) · Worldwide `EXW / FOB Shenzhen / DDP`.
@@ -42,7 +42,7 @@ Official public web platform of **IIK (`IIKUNM Industrial Co., Ltd.`)**, the int
 | :-: | :--- | :--- | :--- |
 | 1 | **UQD & UQDB Quick-Disconnect CNC & DFM Sourcing Guide** | Build-to-print guide for AI liquid-cooling & hydraulic QDC metal components, UQD vs. UQDB geometry, 316L/17-4PH tolerances & RFQ checklist | [/solutions/uqd-uqdb-quick-disconnect-cnc-machining/](https://www.iikunm.online/solutions/uqd-uqdb-quick-disconnect-cnc-machining/) |
 | 2 | **316L Quick-Disconnect (QDC/UQD) & Zero-Weld Elbows** | 9 unretouched 316L macro proofs: solid-bar monoblock 90° elbows, 4-port poppet stems, cages & locking sleeves | [/solutions/316l-quick-disconnect-uqd-liquid-cooling/](https://www.iikunm.online/solutions/316l-quick-disconnect-uqd-liquid-cooling/) |
-| 3 | **Hydraulic Cylinder Barrels & Spool Valves** | Heavy turning up to `Ø500 × 1,500 mm`, hollow piston rods, threaded glands & `±0.01 mm` cartridge spools | [/solutions/hydraulic-cylinder-barrels-machining/](https://www.iikunm.online/solutions/hydraulic-cylinder-barrels-machining/) |
+| 3 | **Hydraulic Cylinder Barrels & Spool Valves** | Heavy turning up to `Ø500 × 1,500 mm`, hollow piston rods, threaded glands & `±0.005 mm` cartridge spools | [/solutions/hydraulic-cylinder-barrels-machining/](https://www.iikunm.online/solutions/hydraulic-cylinder-barrels-machining/) |
 | 4 | **500T Deep Drawn Pump & Filter Housings** | In-house 500T/250T hydraulic deep drawing + secondary CNC flange/bore turning under one roof | [/solutions/500t-deep-drawn-pump-housings/](https://www.iikunm.online/solutions/500t-deep-drawn-pump-housings/) |
 | 5 | **4-Axis Mill-Turn Shafts, Clutches & Manifolds** | 20 four-axis live-tool centers (simple 5-axis capable) for 3-jaw clutches, torque hubs & multi-port bodies | [/solutions/4-axis-mill-turn-shafts-manifolds/](https://www.iikunm.online/solutions/4-axis-mill-turn-shafts-manifolds/) |
 | 6 | **Mining DTH Hammer & Rock Drill Parts** | Heavy `42CrMo4` / `20CrNiMo` / `35CrMo` wear sleeves, drive chucks, air cylinders & API/buttress threads | [/solutions/mining-dth-hammer-cnc-parts/](https://www.iikunm.online/solutions/mining-dth-hammer-cnc-parts/) |

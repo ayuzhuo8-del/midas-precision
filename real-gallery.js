@@ -6,13 +6,13 @@
   const COPY = {
     en: {
       nav_gal: "Real Parts",
-      eyebrow: "VERIFIED SHOP-FLOOR PROOF (19 REAL ASSETS)",
+      eyebrow: "VERIFIED SHOP-FLOOR PROOF (20 REAL ASSETS)",
       h2: 'Real machined parts &amp; <span class="serif gold">mass-production</span> videos.',
-      sub: "100% watermark-free workshop panorama, authentic factory photos and batch production videos from our Huizhou base (IIKUNM Industrial / MIDAS Precision) — covering ±0.01 mm mill-turn spools, thin-wall mirror sleeves, 3-jaw couplings, 680 mm hollow shafts, 500T deep-drawn steel housings, and custom blister-packed brass parts.",
+      sub: "100% watermark-free workshop panorama, authentic factory photos and batch production videos from our Huizhou base (IIKUNM Industrial / MIDAS Precision) — covering ±0.005 mm mill-turn spools, thin-wall mirror sleeves, 3-jaw couplings, 680 mm hollow shafts, 500T deep-drawn steel housings, and custom blister-packed brass parts.",
       tabs: [
-        { id: "all", label: "All Real Proof (19)" },
+        { id: "all", label: "All Real Proof (20)" },
         { id: "millturn", label: "Workshop, Mill-Turn & Thin-Wall (9)" },
-        { id: "turning", label: "680mm Tubes, Liners & Brass (8)" },
+        { id: "turning", label: "680mm Tubes, Liners & Brass (9)" },
         { id: "stamping", label: "500T Deep Drawing + CNC (2)" }
       ],
       photoTag: "REAL PHOTO",
@@ -20,13 +20,13 @@
     },
     zh: {
       nav_gal: "实拍样件",
-      eyebrow: "惠州实厂真实交付证据（19 项车间、实拍样件与量产视频）",
+      eyebrow: "惠州实厂真实交付证据（20 项车间、实拍样件与量产视频）",
       h2: '真实精密成品与<span class="serif gold">大批量生产</span>车间实拍',
-      sub: "100% 惠州实体车间全景、成品实拍图与量产短视频（IIKUNM Industrial / 迈达斯制造基地）——覆盖 100+ 台 CNC 机台、±0.01mm 车铣复合阀芯、防变形薄壁镜面缸套、双层同心螺纹阀壳、680mm 超长空心筒、500T 深拉伸壳体及吸塑托盘黄铜球阀件。",
+      sub: "100% 惠州实体车间全景、成品实拍图与量产短视频（IIKUNM Industrial / 迈达斯制造基地）——覆盖 100+ 台 CNC 机台、±0.005mm 车铣复合阀芯、防变形薄壁镜面缸套、双层同心螺纹阀壳、680mm 超长空心筒、500T 深拉伸壳体及吸塑托盘黄铜球阀件。",
       tabs: [
-        { id: "all", label: "全部真实样件 (19)" },
+        { id: "all", label: "全部真实样件 (20)" },
         { id: "millturn", label: "车间全景、车铣复合与薄壁件 (9)" },
-        { id: "turning", label: "680mm长筒、薄壁套与黄铜批量 (8)" },
+        { id: "turning", label: "680mm长筒、薄壁套与黄铜批量 (9)" },
         { id: "stamping", label: "500T重型深拉伸+精车 (2)" }
       ],
       photoTag: "实拍成品",
@@ -34,13 +34,13 @@
     },
     ru: {
       nav_gal: "Реальные детали",
-      eyebrow: "РЕАЛЬНЫЕ ФОТО ЦЕХА И ВИДЕО СЕРИЙНЫХ ПАРТИЙ (19 МАТЕРИАЛОВ)",
+      eyebrow: "РЕАЛЬНЫЕ ФОТО ЦЕХА И ВИДЕО СЕРИЙНЫХ ПАРТИЙ (20 МАТЕРИАЛОВ)",
       h2: 'Реальные детали и <span class="serif gold">серийные партии</span> из цеха.',
-      sub: "Панорама цеха, подлинные фото и видео серийного производства нашего завода в Хуэйчжоу (IIKUNM Industrial / MIDAS) — от золотников ±0,01 мм, тонкостенных гильз и кулачковых муфт до глубокой вытяжки 500Т и латунных шаровых деталей в блистерных лотках.",
+      sub: "Панорама цеха, подлинные фото и видео серийного производства нашего завода в Хуэйчжоу (IIKUNM Industrial / MIDAS) — от золотников ±0,005 мм, тонкостенных гильз и кулачковых муфт до глубокой вытяжки 500Т и латунных шаровых деталей в блистерных лотках.",
       tabs: [
-        { id: "all", label: "Все образцы (19)" },
+        { id: "all", label: "Все образцы (20)" },
         { id: "millturn", label: "Цех, токарно-фрезерные и тонкостенные (9)" },
-        { id: "turning", label: "Трубы 680 мм, гильзы и латунь (8)" },
+        { id: "turning", label: "Трубы 680 мм, гильзы и латунь (9)" },
         { id: "stamping", label: "Вытяжка 500Т + ЧПУ (2)" }
       ],
       photoTag: "ФОТО ИЗ ЦЕХА",
@@ -58,7 +58,7 @@
     },
     {
       cat: "millturn", type: "photo", src: "assets/real/part-spool-valve.jpg",
-      spec: "±0.01 mm · LIVE-TOOL MILL-TURN",
+      spec: "±0.005 mm · LIVE-TOOL MILL-TURN",
       en: ["Hydraulic Cartridge Valve Spool & Sleeve", "Multi-groove hydraulic spool with milled radial ports and concentric O-ring lands finished in one setup."],
       zh: ["精密车铣复合液压滑阀 / 阀芯", "动力刀塔一次装夹完成多道油槽、侧铣腰孔与阶梯外圆精加工，同心度极高。"],
       ru: ["Прецизионный золотник гидроклапана", "Многоканавочный золотник с боковыми окнами за один установ на токарно-фрезерном ЧПУ."]
@@ -114,7 +114,7 @@
     },
     {
       cat: "turning", type: "video", src: "assets/real/vid-02-bearing-rings.mp4", poster: "assets/real/vid-02-bearing-rings.jpg",
-      spec: "BATCH TURNING · ±0.01 mm",
+      spec: "BATCH TURNING · ±0.005 mm",
       en: ["Precision Turned Steel Bearing Rings & Sleeves", "Uniform chamfered heavy-wall rings and precision bushings with mirror-grade inner bore finish."],
       zh: ["大批量精密钢制轴承环 / 厚壁衬套", "镜面内孔与统一 45° 倒角，批次一致性极高，专供轴承与工程机械底盘件。"],
       ru: ["Серийные стальные кольца и втулки", "Высокоточные толстостенные втулки с зеркальной чистотой внутреннего диаметра."]
@@ -181,6 +181,13 @@
       en: ["500T Heavy-Wall Conical Flanged Steel Housings", "Deep-drawn conical steel reducers/bell cones with punched mounting flanges for ag & heavy machinery."],
       zh: ["500T 重型厚壁锥形深拉伸法兰罩", "大吨位一次成型厚壁锥壳与法兰切边冲孔，专供农机减速箱罩、工程机械与工业风机。"],
       ru: ["Конические стальные кожухи (пресс 500Т)", "Толстостенная глубокая вытяжка конических фланцевых кожухов для сельхоз- и спецтехники."]
+    },
+    {
+      cat: "turning", type: "video", src: "assets/real/vid-20-cross-drilled-stainless-sleeves.mp4", poster: "assets/real/vid-20-cross-drilled-stainless-sleeves.jpg",
+      spec: "±0.005 mm · CROSS-DRILLED THIN-WALL TUBES",
+      en: ["Cross-Drilled Thin-Wall Stainless Cylinder Tubes", "Racks of mirror-ground thin-wall stainless pneumatic/hydraulic barrels with clean deburred radial cross-holes held to ±0.005 mm."],
+      zh: ["径向精密打孔薄壁镜面不锈钢缸筒（整架实拍）", "数百支精磨不锈钢薄壁缸筒整架排产，端部径向横孔无毛刺钻铰成型，尺寸公差 ±0.005 mm。"],
+      ru: ["Тонкостенные гильзы из нержавейки с радиальными отверстиями", "Стеллажи прецизионных тонкостенных труб с чистыми поперечными отверстиями и допуском ±0,005 мм."]
     }
   ];
 

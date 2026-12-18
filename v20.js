@@ -169,9 +169,9 @@
 
     const l = lang();
     const lines = {
-      ru: ["20× Токарно-фрезерные (±0,01)", "53× Линейные ЧПУ (±0,01)", "10× Длинные валы 500L (±0,02)", "5× Прессы до 500Т + шлифовка"],
-      zh: ["20台 动力刀塔车铣复合 (±0.01)", "53台 排刀车铣/车床 (±0.01)", "10台 500L长轴/双通道 (±0.02)", "5台 冲床/500T油压 + 磨床"],
-      en: ["20× Live-Tool Mill-Turn (±0.01)", "53× Gang-Tool CNC (±0.01)", "10× Long-Shaft 500L (±0.02)", "5× Presses to 500T + Grinders"]
+      ru: ["20× Токарно-фрезерные (±0,005)", "53× Линейные ЧПУ (±0,005)", "10× Длинные валы 500L (±0,02)", "5× Прессы до 500Т + шлифовка"],
+      zh: ["20台 动力刀塔车铣复合 (±0.005)", "53台 排刀车铣/车床 (±0.005)", "10台 500L长轴/双通道 (±0.02)", "5台 冲床/500T油压 + 磨床"],
+      en: ["20× Live-Tool Mill-Turn (±0.005)", "53× Gang-Tool CNC (±0.005)", "10× Long-Shaft 500L (±0.02)", "5× Presses to 500T + Grinders"]
     };
     const baseFai = [5, 3, 6, 7][estState.proc] + (estState.mat===4 ? 2 : 0) + (estState.tol===2 ? 1 : 0);
     const serialMin = [7, 10, 14, 18][estState.qty] + (estState.proc===3 ? 4 : 0);
@@ -313,7 +313,7 @@
       // Engineering GD&T Callouts
       if(cadMode === "dim" || cadMode === "solid"){
         const callouts = [
-          { p: proj(0, -62, 18, w, h), dx: -72, dy: -46, t: "Ø32 H7 · ±0.01" },
+          { p: proj(0, -62, 18, w, h), dx: -72, dy: -46, t: "Ø32 H7 · ±0.005" },
           { p: proj(0, 36, 95, w, h), dx: 54, dy: 42, t: "M16×1.5 · 6g" },
           { p: hole, dx: -82, dy: 44, t: "Ø6 CROSS-HOLE · Ra 0.8" }
         ];
